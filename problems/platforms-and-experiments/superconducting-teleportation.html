@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleportation in superconducting circuits · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=superconducting-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Platforms &amp; experiments</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Platforms &amp; experiments</div>
+<h1>Teleportation in superconducting circuits</h1>
+<p class="claim">Superconducting circuits have teleported qubit states deterministically with complete Bell measurements and real-time feed-forward.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Superconducting circuits offer fast gates and readout, enabling teleportation with real-time classical feed-forward at high rates. The 2013 experiment showed all elements on-chip. Teleportation in these processors is now a building block for gate teleportation and modular designs.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Steffen et al. (2013) teleported states between transmon qubits 6 mm apart on a chip, with full Bell measurement and feed-forward, at about 10^4 teleportations per second. Fidelities exceeded classical limits.</p>
+<blockquote>Steffen et al. teleport between systems 6 mm apart at a rate of about 10^4 per second (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2004</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Deterministic teleportation is first demonstrated with trapped ions.</p>
+<div class="src">Riebe, Häffner, Roos et al. (2004). <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener"><i>Deterministic quantum teleportation with atoms</i></a>. Nature 429, 734 (2004)</div>
+</div></li>
+<li>
+<div class="yr">2013</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Steffen et al. teleport deterministically on a superconducting chip with feed-forward at about 10^4 per second.</p>
+<div class="src">Steffen, Salathe, Oppliger et al. (2013). <a href="https://doi.org/10.1038/nature12422" target="_blank" rel="noopener"><i>Deterministic quantum teleportation with feed-forward in a solid state system</i></a>. Nature 500, 319 (2013) · arXiv:1302.5621</div>
+</div></li>
+<li>
+<div class="yr">2014</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Solid-state spins teleport unconditionally between separate setups, a comparable remote result.</p>
+<div class="src">Pfaff, Hensen, Bernien et al. (2014). <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener"><i>Unconditional quantum teleportation between distant solid-state quantum bits</i></a>. Science 345, 532 (2014) · arXiv:1404.4369</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Teleporting between separate cryostats or chips via microwave or optical links with high fidelity, and integrating teleportation into error-corrected logical operations, is ongoing.</p>
+<p class="note"><span class="lbl">What would move it</span> High-fidelity teleportation between separate superconducting modules over cryogenic or optical links would move the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Focus on inter-module links and integration with error correction.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Teleport between cryostats</h3><span class=kind>Experiment</span></div>
+<p>Use microwave links or microwave-to-optical transducers to teleport between superconducting processors in separate cryostats. Fidelity above classical bounds would enable modular scaling.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nature12422" target="_blank" rel="noopener">Superconducting teleportation</a> (2013)</div>
+</li>
+<li>
+<div class="dhead"><h3>Teleport encoded states on chip</h3><span class=kind>Experiment</span></div>
+<p>Teleport logical qubits encoded in surface or bosonic codes within a processor. Logical fidelity exceeding physical would show error-protected teleportation.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nature12422" target="_blank" rel="noopener">Superconducting teleportation</a> (2013)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/teleported-gate-experiments.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleported gates between separated modules</span><small>Computation &amp; foundations</small></a></li>
+<li><a href="../computation-and-foundations/logical-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Teleporting encoded logical qubits</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Steffen, Salathe, Oppliger et al. (2013). <a href="https://doi.org/10.1038/nature12422" target="_blank" rel="noopener"><i>Deterministic quantum teleportation with feed-forward in a solid state system</i></a>. Nature 500, 319 (2013) · arXiv:1302.5621</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

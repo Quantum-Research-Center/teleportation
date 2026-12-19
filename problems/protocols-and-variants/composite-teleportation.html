@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleporting composite systems · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=composite-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Protocols &amp; variants</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Protocols &amp; variants</div>
+<h1>Teleporting composite systems</h1>
+<p class="claim">The joint quantum state of a composite system, including entangled states of two qubits, can be teleported.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Teleporting a composite system tests whether teleportation preserves internal entanglement as well as single-particle states. It is required for moving multiqubit registers or entangled resources around a network. In photonics it is limited by the number of photons that can be produced and detected together.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Zhang et al. (2006) teleported two-qubit composite photonic states, including entangled ones, with a six-photon interferometer; fidelities exceeded the 0.40 classical limit for two-qubit states.</p>
+<blockquote>Zhang et al. report teleportation of a two-qubit composite system with a six-photon interferometer (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1993</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Teleportation of any finite-dimensional system is possible in principle, including composite ones.</p>
+<div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1998</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Single-qubit photonic teleportation is established.</p>
+<div class="src">Boschi, Branca, De Martini, Hardy, Popescu (1998). <a href="https://doi.org/10.1103/PhysRevLett.80.1121" target="_blank" rel="noopener"><i>Experimental Realization of Teleporting an Unknown Pure Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels</i></a>. Phys. Rev. Lett. 80, 1121 (1998)</div>
+</div></li>
+<li>
+<div class="yr">2006</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Zhang et al. teleport two-qubit composite states with a six-photon interferometer.</p>
+<div class="src">Zhang, Goebel, Wagenknecht et al. (2006). <a href="https://doi.org/10.1038/nphys417" target="_blank" rel="noopener"><i>Experimental quantum teleportation of a two-qubit composite system</i></a>. Nat. Phys. 2, 678 (2006)</div>
+</div></li>
+<li>
+<div class="yr">2015</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Multiple degrees of freedom of one photon are teleported, a related composite-system result.</p>
+<div class="src">Wang, Cai, Su et al. (2015). <a href="https://doi.org/10.1038/nature14246" target="_blank" rel="noopener"><i>Quantum teleportation of multiple degrees of freedom of a single photon</i></a>. Nature 518, 516 (2015) · arXiv:1409.7769</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Scaling composite teleportation to more qubits with useful rates, and doing so in matter systems as a routine operation, is still developing.</p>
+<p class="note"><span class="lbl">What would move it</span> Composite teleportation of three or more qubits, or between matter registers, would extend the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Effort best goes into larger registers and matter-based composite teleportation.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Teleport multi-qubit registers between processors</h3><span class=kind>Experiment</span></div>
+<p>Teleport two- or three-qubit entangled states between trapped-ion or superconducting modules. Fidelity above classical bounds for entangled inputs would show register transfer.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nphys417" target="_blank" rel="noopener">Two-qubit composite teleportation</a> (2006); <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener">Innsbruck ion teleportation</a> (2004)</div>
+</li>
+<li>
+<div class="dhead"><h3>Model scaling of photonic composite teleportation</h3><span class=kind>Computation</span></div>
+<p>Estimate how rates fall with number of teleported qubits given realistic sources and detectors. This would show where photonic approaches stop being practical.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nphys417" target="_blank" rel="noopener">Two-qubit composite teleportation</a> (2006)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/multi-dof-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleporting several degrees of freedom</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../networks-and-distance/entanglement-swapping.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Entanglement swapping</span><small>Networks &amp; long distance</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Zhang, Goebel, Wagenknecht et al. (2006). <a href="https://doi.org/10.1038/nphys417" target="_blank" rel="noopener"><i>Experimental quantum teleportation of a two-qubit composite system</i></a>. Nat. Phys. 2, 678 (2006)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

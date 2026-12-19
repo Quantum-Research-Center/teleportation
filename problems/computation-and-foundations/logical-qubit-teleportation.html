@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleporting encoded logical qubits · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=logical-qubit-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Teleporting encoded logical qubits</h1>
+<p class="claim">An error-corrected logical qubit can be teleported fault-tolerantly with fidelity exceeding that of unencoded operations.</p>
+<div class="meta-row"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span><span class="hint">A proposal or recent result, not yet independently confirmed.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Fault-tolerant computers will teleport logical qubits for error correction, gate injection and communication between code patches. Doing so requires encoded Bell pairs, logical Bell measurements and corrections decoded in real time. Recent trapped-ion results claim the first fault-tolerant logical teleportation.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Ryan-Anderson et al. (2024) teleported a Steane-code logical qubit on Quantinuum&#x27;s H2 trapped-ion processor with real-time decoding, reporting logical process fidelity 0.975(2) for transversal teleportation and 0.851(9) via lattice surgery. A Knill-style error-correction teleportation circuit gave 0.989(2).</p>
+<blockquote>Transversal logical teleportation with process fidelity 0.975(2) (Ryan-Anderson et al., abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span> <span class="arr">→</span> <span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span></p>
+<ol class="traj">
+<li>
+<div class="yr">2005</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Knill proposed error correction performed by teleportation through encoded resource states.</p>
+<div class="src">Knill (2005). <a href="https://doi.org/10.1038/nature03350" target="_blank" rel="noopener"><i>Quantum computing with realistically noisy devices</i></a>. Nature 434, 39 (2005)</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Chou et al. teleported a gate between bosonically encoded qubits, showing teleportation on encoded information.</p>
+<div class="src">Chou, Blumoff, Wang et al. (2018). <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener"><i>Deterministic teleportation of a quantum gate between two logical qubits</i></a>. Nature 561, 368 (2018) · arXiv:1801.05283</div>
+</div></li>
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Claimed</div>
+<p>Ryan-Anderson et al. teleported a Steane-code logical qubit fault-tolerantly with process fidelity up to 0.975.</p>
+<div class="src">Ryan-Anderson, Brown, Baldwin et al. (2024). <a href="https://doi.org/10.1126/science.adp6016" target="_blank" rel="noopener"><i>High-fidelity teleportation of a logical qubit using transversal gates and lattice surgery</i></a>. Science 385, 1327 (2024) · arXiv:2404.16728</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Results come from one platform with a small distance-3 code and partly within a single device; independent replication, larger codes and inter-module logical teleportation are open.</p>
+<p class="note"><span class="lbl">What would move it</span> Logical teleportation with larger-distance codes, or between separate modules, with fidelity above physical teleportation, would confirm this node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Replicate on other platforms and extend to larger codes and remote modules.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Teleport a logical qubit between modules</h3><span class=kind>Experiment</span></div>
+<p>Use remote entanglement to create an encoded Bell pair across two modules and teleport a logical qubit. Report logical fidelity against the physical teleportation baseline.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.adp6016" target="_blank" rel="noopener">Logical-qubit teleportation</a> (2024); <a href="https://doi.org/10.1038/s41586-024-08404-x" target="_blank" rel="noopener">Distributed ion QC over photonic link</a> (2025)</div>
+</li>
+<li>
+<div class="dhead"><h3>Scale code distance</h3><span class=kind>Experiment</span></div>
+<p>Repeat logical teleportation at distance 5 or above and show logical error decreasing with distance. This would confirm the fault-tolerance claim.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.adp6016" target="_blank" rel="noopener">Logical-qubit teleportation</a> (2024)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/magic-state-injection.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Magic-state injection</span><small>Computation &amp; foundations</small></a></li>
+<li><a href="../computation-and-foundations/teleported-gate-experiments.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleported gates between separated modules</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Knill (2005). <a href="https://doi.org/10.1038/nature03350" target="_blank" rel="noopener"><i>Quantum computing with realistically noisy devices</i></a>. Nature 434, 39 (2005)</li>
+<li>Chou, Blumoff, Wang et al. (2018). <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener"><i>Deterministic teleportation of a quantum gate between two logical qubits</i></a>. Nature 561, 368 (2018) · arXiv:1801.05283</li>
+<li>Ryan-Anderson, Brown, Baldwin et al. (2024). <a href="https://doi.org/10.1126/science.adp6016" target="_blank" rel="noopener"><i>High-fidelity teleportation of a logical qubit using transversal gates and lattice surgery</i></a>. Science 385, 1327 (2024) · arXiv:2404.16728</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

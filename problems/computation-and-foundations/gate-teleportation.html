@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gate teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=gate-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Gate teleportation</h1>
+<p class="claim">Quantum gates can be applied by teleporting qubits through suitably prepared entangled states, reducing computation to Bell measurements, single-qubit operations and offline resources.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Gate teleportation moves the hard part of a gate into the offline preparation of an entangled resource state, which can be checked before use. Teleportation then applies the gate with only Bell measurements and simple corrections. It is the bridge between teleportation as communication and teleportation as computation.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Gottesman and Chuang (1999) showed that a Clifford gate such as CNOT can be applied by teleporting through an entangled resource with the gate pre-applied, with corrections that stay within the Pauli or Clifford group. This underpins KLM linear-optics computing, teleportation-based error correction, magic-state injection and modular architectures.</p>
+<blockquote>Gates created by teleporting qubits through special entangled states (Gottesman and Chuang, abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1993</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Standard teleportation showed that a state can be moved using entanglement, a Bell measurement and Pauli corrections.</p>
+<div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1999</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Gottesman and Chuang showed teleportation through gate-modified resources is a universal computational primitive.</p>
+<div class="src">Gottesman, Chuang (1999). <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener"><i>Demonstrating the viability of universal quantum computation using teleportation and single-qubit operations</i></a>. Nature 402, 390 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Knill, Laflamme and Milburn used gate teleportation to make linear-optics computation near-deterministic.</p>
+<div class="src">Knill, Laflamme, Milburn (2001). <a href="https://doi.org/10.1038/35051009" target="_blank" rel="noopener"><i>A scheme for efficient quantum computation with linear optics</i></a>. Nature 409, 46 (2001)</div>
+</div></li>
+<li>
+<div class="yr">2005</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Knill built a fault-tolerant architecture around teleportation-based error correction with verified resource states.</p>
+<div class="src">Knill (2005). <a href="https://doi.org/10.1038/nature03350" target="_blank" rel="noopener"><i>Quantum computing with realistically noisy devices</i></a>. Nature 434, 39 (2005)</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Chou et al. realised deterministic gate teleportation between logical qubits in superconducting cavities.</p>
+<div class="src">Chou, Blumoff, Wang et al. (2018). <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener"><i>Deterministic teleportation of a quantum gate between two logical qubits</i></a>. Nature 561, 368 (2018) · arXiv:1801.05283</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The resource overhead of preparing high-fidelity gate resources at scale, and its optimisation in specific architectures, is still being worked out.</p>
+<p class="note"><span class="lbl">What would move it</span> Resource-efficient constructions that lower the overhead of teleported non-Clifford gates in a fault-tolerant setting would advance the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The principle is settled; work on resource overhead and hardware integration.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Reduce resource-state overhead</h3><span class=kind>Computation</span></div>
+<p>Compare resource-state costs for teleported Clifford and non-Clifford gates across leading codes. Output concrete counts of qubits and time steps per teleported gate.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener">Gate teleportation</a> (1999); <a href="https://doi.org/10.1038/nature03350" target="_blank" rel="noopener">Teleportation-based fault tolerance</a> (2005); <a href="https://doi.org/10.1103/PhysRevA.71.022316" target="_blank" rel="noopener">Magic-state distillation</a> (2005)</div>
+</li>
+<li>
+<div class="dhead"><h3>Teleport non-Clifford gates between modules</h3><span class=kind>Experiment</span></div>
+<p>Demonstrate teleportation of a non-Clifford gate between separate modules using a verified resource state. Report process fidelity against a locally applied gate.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener">Teleported CNOT in cavities</a> (2018); <a href="https://doi.org/10.1038/s41586-024-08404-x" target="_blank" rel="noopener">Distributed ion QC over photonic link</a> (2025)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/standard-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Standard qubit teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../limits-and-no-go/klm-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Near-deterministic teleportation with linear optics</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../computation-and-foundations/measurement-based-qc.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Measurement-based computation as teleportation</span><small>Computation &amp; foundations</small></a></li>
+<li><a href="../computation-and-foundations/magic-state-injection.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Magic-state injection</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Gottesman, Chuang (1999). <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener"><i>Demonstrating the viability of universal quantum computation using teleportation and single-qubit operations</i></a>. Nature 402, 390 (1999)</li>
+<li>Knill (2005). <a href="https://doi.org/10.1038/nature03350" target="_blank" rel="noopener"><i>Quantum computing with realistically noisy devices</i></a>. Nature 434, 39 (2005)</li>
+<li>Chou, Blumoff, Wang et al. (2018). <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener"><i>Deterministic teleportation of a quantum gate between two logical qubits</i></a>. Nature 561, 368 (2018) · arXiv:1801.05283</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

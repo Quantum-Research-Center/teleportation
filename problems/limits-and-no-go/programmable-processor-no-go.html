@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No universal programmable processor · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=programmable-processor-no-go">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Limits &amp; no-go results</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Limits &amp; no-go results</div>
+<h1>No universal programmable processor</h1>
+<p class="claim">A fixed quantum processor can deterministically and exactly implement any unitary specified by a finite-dimensional quantum program.</p>
+<div class="meta-row"><span class="st st-refuted"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg> No-go</span><span class="hint">Shown impossible, or the naive statement is false.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">A programmable processor would store an operation in a quantum state and apply it on demand. The no-programming theorem forbids doing this exactly with finite resources. Teleportation, particularly port-based teleportation, provides the best known approximate and probabilistic workarounds.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Nielsen and Chuang proved in 1997 that distinct unitaries require orthogonal program states, so no finite register can program all unitaries exactly and deterministically. Probabilistic processors and approximate ones, notably port-based teleportation, evade the theorem. Program size for error ε scales about as ((d^2-1)/2) log(1/ε) qubits at best.</p>
+<blockquote>Distinct unitaries need orthogonal programs (Nielsen and Chuang 1997, main result).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1997</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Origin · No-go</div>
+<p>Nielsen and Chuang proved the no-programming theorem and gave a probabilistic teleportation-based processor.</p>
+<div class="src">Nielsen, Chuang (1997). <a href="https://doi.org/10.1103/PhysRevLett.79.321" target="_blank" rel="noopener"><i>Programmable Quantum Gate Arrays</i></a>. Phys. Rev. Lett. 79, 321 (1997)</div>
+</div></li>
+<li>
+<div class="yr">2002</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Development · No-go</div>
+<p>Vidal, Masanes and Cirac gave stochastic programmable gates with success approaching one as the program grows.</p>
+<div class="src">Vidal, Masanes, Cirac (2002). <a href="https://doi.org/10.1103/PhysRevLett.88.047905" target="_blank" rel="noopener"><i>Storing Quantum Dynamics in Quantum States: A Stochastic Programmable Gate</i></a>. Phys. Rev. Lett. 88, 047905 (2002)</div>
+</div></li>
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Development · No-go</div>
+<p>Port-based teleportation was introduced as an approximate universal programmable processor.</p>
+<div class="src">Ishizaka, Hiroshima (2008). <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener"><i>Asymptotic Teleportation Scheme as a Universal Programmable Quantum Processor</i></a>. Phys. Rev. Lett. 101, 240501 (2008)</div>
+</div></li>
+<li>
+<div class="yr">2019</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Development · No-go</div>
+<p>Quantitative no-programming bounds were improved exponentially using Banach-space methods.</p>
+<div class="src">Kubicki, Palazuelos, Pérez-García (2019). <a href="https://doi.org/10.1103/PhysRevLett.122.080505" target="_blank" rel="noopener"><i>Resource Quantification for the No-Programing Theorem</i></a>. Phys. Rev. Lett. 122, 080505 (2019) · arXiv:1805.00756</div>
+</div></li>
+<li>
+<div class="yr">2020</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · No-go</div>
+<p>Optimal program cost for approximate unitary programming was identified at small error.</p>
+<div class="src">Yang, Renner, Chiribella (2020). <a href="https://doi.org/10.1103/PhysRevLett.125.210501" target="_blank" rel="noopener"><i>Optimal Universal Programming of Unitary Gates</i></a>. Phys. Rev. Lett. 125, 210501 (2020) · arXiv:2007.10363</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Exact optimal resource trade-offs between error, success probability and program size are not fully known for general dimensions.</p>
+<p class="note"><span class="lbl">What would move it</span> Matching upper and lower bounds on program size across all error regimes and dimensions would complete the quantitative theory.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The no-go is settled; effort should go to tight resource trade-offs and practical approximate processors.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Close program-size bounds at moderate error</h3><span class=kind>Theory</span></div>
+<p>Find matching bounds on program dimension for approximate universal processors when ε is not small. A complete trade-off curve would settle the quantitative no-programming question.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.122.080505" target="_blank" rel="noopener">Quantitative no-programming</a> (2019); <a href="https://doi.org/10.1103/PhysRevLett.125.210501" target="_blank" rel="noopener">Optimal unitary programming</a> (2020)</div>
+</li>
+<li>
+<div class="dhead"><h3>Benchmark PBT against optimal programming</h3><span class=kind>Computation</span></div>
+<p>Compare port-based teleportation with optimal programming protocols in program qubits for fixed error and dimension. This would show when teleportation-based processors are near-optimal.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.125.210501" target="_blank" rel="noopener">Optimal unitary programming</a> (2020); <a href="https://doi.org/10.1007/s00220-020-03884-0" target="_blank" rel="noopener">Asymptotic PBT performance</a> (2021); <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener">Port-based teleportation proposed</a> (2008)</div>
+</li>
+<li>
+<div class="dhead"><h3>Demonstrate a small programmable processor</h3><span class=kind>Experiment</span></div>
+<p>Implement a probabilistic or port-based processor for single-qubit unitaries on a trapped-ion or superconducting device and measure fidelity versus program size. Data would test the predicted trade-offs.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.79.321" target="_blank" rel="noopener">No-programming theorem</a> (1997); <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener">Port-based teleportation proposed</a> (2008)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/port-based-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Port-based teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../limits-and-no-go/pbt-convergence.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>How fast port-based teleportation converges</span><small>Limits &amp; no-go results</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Nielsen, Chuang (1997). <a href="https://doi.org/10.1103/PhysRevLett.79.321" target="_blank" rel="noopener"><i>Programmable Quantum Gate Arrays</i></a>. Phys. Rev. Lett. 79, 321 (1997)</li>
+<li>Ishizaka, Hiroshima (2008). <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener"><i>Asymptotic Teleportation Scheme as a Universal Programmable Quantum Processor</i></a>. Phys. Rev. Lett. 101, 240501 (2008)</li>
+<li>Kubicki, Palazuelos, Pérez-García (2019). <a href="https://doi.org/10.1103/PhysRevLett.122.080505" target="_blank" rel="noopener"><i>Resource Quantification for the No-Programing Theorem</i></a>. Phys. Rev. Lett. 122, 080505 (2019) · arXiv:1805.00756</li>
+<li>Yang, Renner, Chiribella (2020). <a href="https://doi.org/10.1103/PhysRevLett.125.210501" target="_blank" rel="noopener"><i>Optimal Universal Programming of Unitary Gates</i></a>. Phys. Rev. Lett. 125, 210501 (2020) · arXiv:2007.10363</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

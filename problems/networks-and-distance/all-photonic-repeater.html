@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All-photonic repeaters · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=all-photonic-repeater">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Networks &amp; long distance</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Networks &amp; long distance</div>
+<h1>All-photonic repeaters</h1>
+<p class="claim">Quantum repeaters can in principle work without matter memories, using photonic graph states and loss-tolerant measurements.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Memories are the hardest part of conventional repeaters. All-photonic repeaters replace storage with large photonic graph states, so a Bell measurement can be retried across many parallel branches. They rely on efficient photon sources and near-deterministic Bell measurements, linking repeaters to photonic computing hardware.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Azuma, Tamaki and Lo (2015) showed that repeater graph states of photons, with loss-tolerant measurements and fast feed-forward, give polynomial scaling without matter memories. Li et al. (2019) demonstrated a simplified 2x2 version using a four-photon GHZ state and passive selective Bell measurement.</p>
+<blockquote>Matter quantum memories shown unnecessary for quantum repeaters (Azuma et al., abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-conjectured"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg> Conjectured</span> <span class="arr">→</span> <span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span></p>
+<ol class="traj">
+<li>
+<div class="yr">2015</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Conjectured</div>
+<p>Azuma et al. proposed all-photonic repeaters based on repeater graph states with polynomial scaling.</p>
+<div class="src">Azuma, Tamaki, Lo (2015). <a href="https://doi.org/10.1038/ncomms7787" target="_blank" rel="noopener"><i>All-photonic quantum repeaters</i></a>. Nat. Commun. 6, 6787 (2015) · arXiv:1309.7207</div>
+</div></li>
+<li>
+<div class="yr">2019</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Partial</div>
+<p>Li et al. realised a simplified all-photonic repeater with a GHZ state in a 2x2 parallel configuration.</p>
+<div class="src">Li, Zhang, Yin et al. (2019). <a href="https://doi.org/10.1038/s41566-019-0468-5" target="_blank" rel="noopener"><i>Experimental quantum repeater without quantum memory</i></a>. Nat. Photonics 13, 644 (2019) · arXiv:1908.05351</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Fusion-based architectures developed tools for loss-tolerant fusion of photonic resource states relevant to the same hardware.</p>
+<div class="src">Bartolucci, Birchall, Bombín et al. (2023). <a href="https://doi.org/10.1038/s41467-023-36493-1" target="_blank" rel="noopener"><i>Fusion-based quantum computation</i></a>. Nat. Commun. 14, 912 (2023) · arXiv:2101.09310</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Full repeater graph states require many photons from efficient deterministic sources and very low loss; no all-photonic repeater has beaten direct transmission.</p>
+<p class="note"><span class="lbl">What would move it</span> An all-photonic repeater segment that outperforms the corresponding direct-transmission rate would establish this node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Progress depends on deterministic photonic graph-state sources and higher-efficiency Bell measurements.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Generate repeater graph states deterministically</h3><span class=kind>Experiment</span></div>
+<p>Use a single quantum emitter to produce photonic graph states of the size needed for a minimal repeater, and report state fidelity and photon efficiency. Progress means scaling beyond a few photons without post-selection.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/ncomms7787" target="_blank" rel="noopener">All-photonic repeater proposal</a> (2015); <a href="https://doi.org/10.1038/s41566-019-0468-5" target="_blank" rel="noopener">All-photonic repeater demo</a> (2019)</div>
+</li>
+<li>
+<div class="dhead"><h3>Set hardware thresholds</h3><span class=kind>Computation</span></div>
+<p>Compute the photon-source efficiency, detector efficiency and Bell-measurement success required for an all-photonic segment to beat direct transmission. Compare with current quantum-dot source data.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/ncomms7787" target="_blank" rel="noopener">All-photonic repeater proposal</a> (2015)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/quantum-repeater.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation-based quantum repeaters</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../limits-and-no-go/ancilla-assisted-bsm.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Beating 50% with ancilla photons</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../platforms-and-experiments/quantum-dot-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Teleportation with quantum-dot photon sources</span><small>Platforms &amp; experiments</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Azuma, Tamaki, Lo (2015). <a href="https://doi.org/10.1038/ncomms7787" target="_blank" rel="noopener"><i>All-photonic quantum repeaters</i></a>. Nat. Commun. 6, 6787 (2015) · arXiv:1309.7207</li>
+<li>Li, Zhang, Yin et al. (2019). <a href="https://doi.org/10.1038/s41566-019-0468-5" target="_blank" rel="noopener"><i>Experimental quantum repeater without quantum memory</i></a>. Nat. Photonics 13, 644 (2019) · arXiv:1908.05351</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

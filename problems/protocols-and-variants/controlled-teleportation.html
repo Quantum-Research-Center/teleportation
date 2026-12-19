@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controlled and multiparty teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=controlled-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Protocols &amp; variants</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Protocols &amp; variants</div>
+<h1>Controlled and multiparty teleportation</h1>
+<p class="claim">With multipartite entanglement such as GHZ states, teleportation can be made conditional on cooperation of controllers or directed to a destination chosen afterwards.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Controlled teleportation adds parties whose measurements gate the transfer. It turns teleportation into a multiparty primitive for secret sharing and network routing. It relies on multipartite entanglement, which is harder to produce and distribute than pairs.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Karlsson and Bourennane (1998) and Hillery, Bužek and Berthiaume (1999) showed that three-party GHZ states let a third party control whether a teleported state can be recovered, which underlies quantum secret sharing. In 2004 Zhao et al. used five-photon entanglement to teleport a qubit into a superposition over three receivers with the destination chosen later.</p>
+<blockquote>Zhao et al. report open-destination teleportation using five-photon entanglement (Title and Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1998</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Karlsson and Bourennane show a GHZ state lets a qubit be teleported to one of two parties under a third party&#x27;s control.</p>
+<div class="src">Karlsson, Bourennane (1998). <a href="https://doi.org/10.1103/PhysRevA.58.4394" target="_blank" rel="noopener"><i>Quantum teleportation using three-particle entanglement</i></a>. Phys. Rev. A 58, 4394 (1998)</div>
+</div></li>
+<li>
+<div class="yr">1999</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Hillery, Bužek and Berthiaume use GHZ states for quantum secret sharing, where the state is recovered only if parties cooperate.</p>
+<div class="src">Hillery, Bužek, Berthiaume (1999). <a href="https://doi.org/10.1103/PhysRevA.59.1829" target="_blank" rel="noopener"><i>Quantum secret sharing</i></a>. Phys. Rev. A 59, 1829 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2004</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Zhao et al. demonstrate five-photon entanglement and open-destination teleportation in a linear-optics experiment.</p>
+<div class="src">Zhao, Chen, Zhang, Yang, Briegel, Pan (2004). <a href="https://doi.org/10.1038/nature02643" target="_blank" rel="noopener"><i>Experimental demonstration of five-photon entanglement and open-destination teleportation</i></a>. Nature 430, 54 (2004)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Efficient multiparty schemes over lossy networks, and security proofs for quantum secret sharing against general attacks with realistic devices, are still being developed.</p>
+<p class="note"><span class="lbl">What would move it</span> Demonstrations over deployed multi-node networks with memories would move the node toward application.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Focus on scaling multipartite resources and integrating controlled teleportation with network protocols.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Demonstrate controlled teleportation across network nodes</h3><span class=kind>Experiment</span></div>
+<p>Distribute GHZ states among three memory nodes and teleport under a controller&#x27;s measurement. Success would be fidelity above classical bounds conditional on cooperation and below them otherwise.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.58.4394" target="_blank" rel="noopener">GHZ controlled teleportation</a> (1998); <a href="https://doi.org/10.1038/nature02643" target="_blank" rel="noopener">Open-destination teleportation</a> (2004)</div>
+</li>
+<li>
+<div class="dhead"><h3>Analyse secret-sharing security with real devices</h3><span class=kind>Theory</span></div>
+<p>Develop finite-key security proofs for teleportation-based quantum secret sharing with lossy and noisy devices. This would establish practical rates.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.59.1829" target="_blank" rel="noopener">Quantum secret sharing</a> (1999)</div>
+</li>
+<li>
+<div class="dhead"><h3>Survey multiparty variants</h3><span class=kind>Synthesis</span></div>
+<p>Collect the many proposed controlled and multiparty schemes and classify by resource and success probability. A synthesis would show which variants offer real advantages.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.58.4394" target="_blank" rel="noopener">GHZ controlled teleportation</a> (1998); <a href="https://doi.org/10.1103/PhysRevA.59.1829" target="_blank" rel="noopener">Quantum secret sharing</a> (1999); <a href="https://doi.org/10.1038/nature02643" target="_blank" rel="noopener">Open-destination teleportation</a> (2004)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/entanglement-swapping.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Entanglement swapping</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../networks-and-distance/quantum-internet-vision.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>A teleportation-based quantum internet</span><small>Networks &amp; long distance</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Karlsson, Bourennane (1998). <a href="https://doi.org/10.1103/PhysRevA.58.4394" target="_blank" rel="noopener"><i>Quantum teleportation using three-particle entanglement</i></a>. Phys. Rev. A 58, 4394 (1998)</li>
+<li>Hillery, Bužek, Berthiaume (1999). <a href="https://doi.org/10.1103/PhysRevA.59.1829" target="_blank" rel="noopener"><i>Quantum secret sharing</i></a>. Phys. Rev. A 59, 1829 (1999)</li>
+<li>Zhao, Chen, Zhang, Yang, Briegel, Pan (2004). <a href="https://doi.org/10.1038/nature02643" target="_blank" rel="noopener"><i>Experimental demonstration of five-photon entanglement and open-destination teleportation</i></a>. Nature 430, 54 (2004)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

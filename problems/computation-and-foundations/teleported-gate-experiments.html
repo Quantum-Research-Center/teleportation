@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleported gates between separated modules · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=teleported-gate-experiments">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Teleported gates between separated modules</h1>
+<p class="claim">Entangling gates have been teleported deterministically between qubits in separate modules or zones.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Modular architectures need two-qubit gates between qubits that cannot interact directly. Gate teleportation supplies these using shared entanglement, local operations and classical feed-forward. Experiments in superconducting cavities and trapped ions have shown deterministic teleported gates, recently across an optical network link.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Chou et al. (2018) teleported a CNOT between logical qubits in two superconducting cavities. Wan et al. (2019) teleported a CNOT between ions in separate trap zones with entanglement fidelity 0.845-0.872. Main et al. (2025) teleported a CZ with 86% fidelity between ion modules about 2 m apart linked photonically, and ran a distributed Grover search with 71% success.</p>
+<blockquote>Main et al. teleported a controlled-Z between modules with 86% fidelity (Abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-conjectured"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg> Conjectured</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
+<ol class="traj">
+<li>
+<div class="yr">1999</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Conjectured</div>
+<p>Gottesman and Chuang proposed teleporting gates using entanglement and local operations.</p>
+<div class="src">Gottesman, Chuang (1999). <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener"><i>Demonstrating the viability of universal quantum computation using teleportation and single-qubit operations</i></a>. Nature 402, 390 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Chou et al. teleported a CNOT deterministically between logical cavity qubits.</p>
+<div class="src">Chou, Blumoff, Wang et al. (2018). <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener"><i>Deterministic teleportation of a quantum gate between two logical qubits</i></a>. Nature 561, 368 (2018) · arXiv:1801.05283</div>
+</div></li>
+<li>
+<div class="yr">2019</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Wan et al. teleported a CNOT between separated trap zones with fidelity 0.845-0.872.</p>
+<div class="src">Wan, Kienzler, Erickson et al. (2019). <a href="https://doi.org/10.1126/science.aaw9415" target="_blank" rel="noopener"><i>Quantum gate teleportation between separated qubits in a trapped-ion processor</i></a>. Science 364, 875 (2019) · arXiv:1902.02891</div>
+</div></li>
+<li>
+<div class="yr">2025</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Main et al. teleported gates between photonically linked ion modules and ran a distributed algorithm.</p>
+<div class="src">Main, Drmota, Nadlinger et al. (2025). <a href="https://doi.org/10.1038/s41586-024-08404-x" target="_blank" rel="noopener"><i>Distributed quantum computing across an optical network link</i></a>. Nature 638, 383 (2025) · arXiv:2407.00835</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Gate fidelities remain below local-gate fidelities, and remote entanglement rates limit circuit depth; scaling to many modules is open.</p>
+<p class="note"><span class="lbl">What would move it</span> Teleported gates between modules at fidelities and rates comparable to local gates would make modular computing competitive.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Raise remote-entanglement rate and fidelity to match local gates.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Close the gap to local gate fidelity</h3><span class=kind>Experiment</span></div>
+<p>Improve remote entanglement fidelity and feed-forward so that teleported two-qubit gates exceed 99% fidelity. Report the error budget separating link, local and memory errors.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41586-024-08404-x" target="_blank" rel="noopener">Distributed ion QC over photonic link</a> (2025); <a href="https://doi.org/10.1126/science.aaw9415" target="_blank" rel="noopener">Ion-trap gate teleportation</a> (2019)</div>
+</li>
+<li>
+<div class="dhead"><h3>Scale to multiple modules</h3><span class=kind>Experiment</span></div>
+<p>Link three or more modules and run a circuit that needs teleported gates across all pairs. Report circuit fidelity and the scheduling overhead of remote entanglement.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41586-024-08404-x" target="_blank" rel="noopener">Distributed ion QC over photonic link</a> (2025)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/gate-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gate teleportation</span><small>Computation &amp; foundations</small></a></li>
+<li><a href="../platforms-and-experiments/trapped-ion-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Deterministic teleportation with trapped ions</span><small>Platforms &amp; experiments</small></a></li>
+<li><a href="../platforms-and-experiments/superconducting-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation in superconducting circuits</span><small>Platforms &amp; experiments</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Chou, Blumoff, Wang et al. (2018). <a href="https://doi.org/10.1038/s41586-018-0470-y" target="_blank" rel="noopener"><i>Deterministic teleportation of a quantum gate between two logical qubits</i></a>. Nature 561, 368 (2018) · arXiv:1801.05283</li>
+<li>Wan, Kienzler, Erickson et al. (2019). <a href="https://doi.org/10.1126/science.aaw9415" target="_blank" rel="noopener"><i>Quantum gate teleportation between separated qubits in a trapped-ion processor</i></a>. Science 364, 875 (2019) · arXiv:1902.02891</li>
+<li>Main, Drmota, Nadlinger et al. (2025). <a href="https://doi.org/10.1038/s41586-024-08404-x" target="_blank" rel="noopener"><i>Distributed quantum computing across an optical network link</i></a>. Nature 638, 383 (2025) · arXiv:2407.00835</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

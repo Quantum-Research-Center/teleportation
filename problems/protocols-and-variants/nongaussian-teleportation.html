@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleporting non-Gaussian states · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=nongaussian-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Protocols &amp; variants</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Protocols &amp; variants</div>
+<h1>Teleporting non-Gaussian states</h1>
+<p class="claim">Strongly non-Gaussian states, such as optical cat states with negative Wigner functions, can be teleported with continuous-variable teleporters while preserving their negativity.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Non-Gaussian states are essential for universal CV quantum computing and are fragile under loss. Teleporting them shows that CV teleporters can act as quantum channels for computational resources, not just coherent states. Wigner negativity is a demanding witness because modest added noise erases it.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Lee et al. (2011) teleported cat-like superpositions of coherent states through a broadband CV teleporter, with the output retaining a negative Wigner function. Preserving negativity needs fidelity well beyond the coherent-state benchmark, so it is a stringent test of the teleporter.</p>
+<blockquote>Lee et al. report the teleported output keeps a negative Wigner function (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1998</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>CV teleportation is shown for Gaussian coherent states.</p>
+<div class="src">Furusawa, Sørensen, Braunstein, Fuchs, Kimble, Polzik (1998). <a href="https://doi.org/10.1126/science.282.5389.706" target="_blank" rel="noopener"><i>Unconditional Quantum Teleportation</i></a>. Science 282, 706 (1998)</div>
+</div></li>
+<li>
+<div class="yr">2006</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>CV teleportation onto atoms extends the technique but still with Gaussian inputs.</p>
+<div class="src">Sherson, Krauter, Olsson et al. (2006). <a href="https://doi.org/10.1038/nature05136" target="_blank" rel="noopener"><i>Quantum teleportation between light and matter</i></a>. Nature 443, 557 (2006) · arXiv:quant-ph/0605095</div>
+</div></li>
+<li>
+<div class="yr">2011</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Lee et al. teleport cat-like states with preserved Wigner negativity.</p>
+<div class="src">Lee, Benichi, Takeno et al. (2011). <a href="https://doi.org/10.1126/science.1201034" target="_blank" rel="noopener"><i>Teleportation of Nonclassical Wave Packets of Light</i></a>. Science 332, 330 (2011)</div>
+</div></li>
+<li>
+<div class="yr">2013</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The same broadband teleporter teleports photonic qubits deterministically.</p>
+<div class="src">Takeda, Mizuta, Fuwa, van Loock, Furusawa (2013). <a href="https://doi.org/10.1038/nature12366" target="_blank" rel="noopener"><i>Deterministic quantum teleportation of photonic quantum bits by a hybrid technique</i></a>. Nature 500, 315 (2013) · arXiv:1402.4895</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Teleporting larger cat states or GKP states with high fidelity, as needed for bosonic error correction, has not been achieved.</p>
+<p class="note"><span class="lbl">What would move it</span> Teleporting larger cat or GKP states with retained negativity would move the node toward bosonic codes.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Higher squeezing and broadband operation are prerequisites for teleporting computational non-Gaussian states.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Teleport GKP states</h3><span class=kind>Experiment</span></div>
+<p>Prepare optical or microwave GKP states and teleport them with a CV teleporter. Retaining the grid structure would show a fault-tolerance-relevant primitive.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.1201034" target="_blank" rel="noopener">Cat-state teleportation</a> (2011)</div>
+</li>
+<li>
+<div class="dhead"><h3>Quantify negativity survival</h3><span class=kind>Computation</span></div>
+<p>Compute the minimum squeezing for preserving Wigner negativity for cat states of increasing size under realistic loss. These curves would guide experiments.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.1201034" target="_blank" rel="noopener">Cat-state teleportation</a> (2011); <a href="https://doi.org/10.1103/PhysRevLett.80.869" target="_blank" rel="noopener">Braunstein-Kimble CV protocol</a> (1998)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/cv-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Continuous-variable teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../limits-and-no-go/cv-finite-squeezing.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Finite squeezing caps CV fidelity</span><small>Limits &amp; no-go results</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Lee, Benichi, Takeno et al. (2011). <a href="https://doi.org/10.1126/science.1201034" target="_blank" rel="noopener"><i>Teleportation of Nonclassical Wave Packets of Light</i></a>. Science 332, 330 (2011)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

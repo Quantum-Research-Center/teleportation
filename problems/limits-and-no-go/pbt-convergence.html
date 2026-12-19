@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How fast port-based teleportation converges · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=pbt-convergence">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Limits &amp; no-go results</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Limits &amp; no-go results</div>
+<h1>How fast port-based teleportation converges</h1>
+<p class="claim">The fidelity of port-based teleportation converges to one as the number of ports N grows, as 1 - Θ(1/N^2) with optimal resources and 1 - Θ(1/N) with maximally entangled ports.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Port-based teleportation avoids correction operations by delivering the state to one of N ports, at the cost of being approximate. How quickly it approaches perfect teleportation determines its usefulness for programmable processors, non-local computation and channel simulation. Exact scaling results were obtained over 2008 to 2021.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Fidelity and success probabilities are known for any dimension and port number via representation theory (2017), with jointly optimised schemes characterised in 2018. Christandl et al. proved optimal deterministic fidelity 1 - Θ(1/N^2) for fixed dimension. Multi-port variants improve performance per port.</p>
+<blockquote>Optimal fidelity 1 - Θ(1/N^2) for fixed dimension (Christandl et al. 2021, abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Ishizaka and Hiroshima introduced port-based teleportation and showed fidelity approaches one as N grows.</p>
+<div class="src">Ishizaka, Hiroshima (2008). <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener"><i>Asymptotic Teleportation Scheme as a Universal Programmable Quantum Processor</i></a>. Phys. Rev. Lett. 101, 240501 (2008)</div>
+</div></li>
+<li>
+<div class="yr">2009</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Detailed qubit analysis gave fidelities and success probabilities for deterministic and probabilistic variants.</p>
+<div class="src">Ishizaka, Hiroshima (2009). <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener"><i>Quantum teleportation scheme by selecting one of multiple output ports</i></a>. Phys. Rev. A 79, 042306 (2009)</div>
+</div></li>
+<li>
+<div class="yr">2011</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Beigi and König used PBT for instantaneous non-local computation, motivating precise resource scaling.</p>
+<div class="src">Beigi, König (2011). <a href="https://doi.org/10.1088/1367-2630/13/9/093036" target="_blank" rel="noopener"><i>Simplified instantaneous non-local quantum computation with applications to position-based cryptography</i></a>. New J. Phys. 13, 093036 (2011)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Partial</div>
+<p>Studziński et al. obtained performance formulas in arbitrary dimension.</p>
+<div class="src">Studziński, Strelchuk, Mozrzymas, Horodecki (2017). <a href="https://doi.org/10.1038/s41598-017-10051-4" target="_blank" rel="noopener"><i>Port-based teleportation in arbitrary dimension</i></a>. Sci. Rep. 7, 10871 (2017) · arXiv:1612.09260</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Partial</div>
+<p>Jointly optimised PBT was characterised through the teleportation matrix.</p>
+<div class="src">Mozrzymas, Studziński, Strelchuk, Horodecki (2018). <a href="https://doi.org/10.1088/1367-2630/aab8e7" target="_blank" rel="noopener"><i>Optimal port-based teleportation</i></a>. New J. Phys. 20, 053006 (2018) · arXiv:1707.08456</div>
+</div></li>
+<li>
+<div class="yr">2021</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Optimal deterministic fidelity was shown to scale as 1 - Θ(1/N^2) for fixed dimension.</p>
+<div class="src">Christandl, Leditzky, Majenz, Smith, Speelman, Walter (2021). <a href="https://doi.org/10.1007/s00220-020-03884-0" target="_blank" rel="noopener"><i>Asymptotic Performance of Port-Based Teleportation</i></a>. Commun. Math. Phys. 381, 379 (2021) · arXiv:1809.10751</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Exact constants and behaviour when dimension and port number grow together are not fully known, and efficient circuits for optimal schemes are still being developed.</p>
+<p class="note"><span class="lbl">What would move it</span> Exact asymptotics in the joint limit of large dimension and port number, plus efficient circuits, would settle the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Fixed-dimension scaling is known; open problems are joint scaling, constants, and efficient implementations.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Determine joint dimension-port scaling</h3><span class=kind>Theory</span></div>
+<p>Find the asymptotic fidelity when d and N grow together, as needed for non-local computation bounds. Tight results would sharpen position-based cryptography attacks.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1007/s00220-020-03884-0" target="_blank" rel="noopener">Asymptotic PBT performance</a> (2021); <a href="https://doi.org/10.1088/1367-2630/13/9/093036" target="_blank" rel="noopener">PBT for non-local computation</a> (2011)</div>
+</li>
+<li>
+<div class="dhead"><h3>Build efficient PBT circuits</h3><span class=kind>Computation</span></div>
+<p>Design polynomial-size circuits for the optimal PBT measurement using Schur-Weyl structure. Such circuits would make PBT experiments feasible beyond a few ports.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41598-017-10051-4" target="_blank" rel="noopener">PBT in arbitrary dimension</a> (2017); <a href="https://doi.org/10.1088/1367-2630/aab8e7" target="_blank" rel="noopener">Optimal PBT</a> (2018)</div>
+</li>
+<li>
+<div class="dhead"><h3>Demonstrate PBT with several ports</h3><span class=kind>Experiment</span></div>
+<p>Implement deterministic PBT with three or more ports on a small processor and compare measured fidelity with predicted scaling. This would give the first test of convergence behaviour.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener">Port-based teleportation analysis</a> (2009); <a href="https://doi.org/10.1088/1367-2630/aab8e7" target="_blank" rel="noopener">Optimal PBT</a> (2018)</div>
+</li>
+<li>
+<div class="dhead"><h3>Exploit multi-port schemes</h3><span class=kind>Theory</span></div>
+<p>Analyse multi-port PBT for channel simulation and programming tasks, quantifying the gains per port. Results would show where multi-port variants are preferable.</p>
+<div class="src">Start from: <a href="https://doi.org/10.22331/q-2021-06-17-477" target="_blank" rel="noopener">Multi-port PBT</a> (2021); <a href="https://doi.org/10.1038/s41534-019-0162-y" target="_blank" rel="noopener">PBT channel simulation</a> (2019)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/port-based-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Port-based teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../limits-and-no-go/programmable-processor-no-go.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No universal programmable processor</span><small>Limits &amp; no-go results</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Ishizaka, Hiroshima (2009). <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener"><i>Quantum teleportation scheme by selecting one of multiple output ports</i></a>. Phys. Rev. A 79, 042306 (2009)</li>
+<li>Studziński, Strelchuk, Mozrzymas, Horodecki (2017). <a href="https://doi.org/10.1038/s41598-017-10051-4" target="_blank" rel="noopener"><i>Port-based teleportation in arbitrary dimension</i></a>. Sci. Rep. 7, 10871 (2017) · arXiv:1612.09260</li>
+<li>Mozrzymas, Studziński, Strelchuk, Horodecki (2018). <a href="https://doi.org/10.1088/1367-2630/aab8e7" target="_blank" rel="noopener"><i>Optimal port-based teleportation</i></a>. New J. Phys. 20, 053006 (2018) · arXiv:1707.08456</li>
+<li>Christandl, Leditzky, Majenz, Smith, Speelman, Walter (2021). <a href="https://doi.org/10.1007/s00220-020-03884-0" target="_blank" rel="noopener"><i>Asymptotic Performance of Port-Based Teleportation</i></a>. Commun. Math. Phys. 381, 379 (2021) · arXiv:1809.10751</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 50% Bell-measurement limit · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=linear-optics-bsm-limit">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Limits &amp; no-go results</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Limits &amp; no-go results</div>
+<h1>The 50% Bell-measurement limit</h1>
+<p class="claim">A complete Bell-state measurement on two photonic qubits is possible with linear optics alone, without ancillas.</p>
+<div class="meta-row"><span class="st st-refuted"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg> No-go</span><span class="hint">Shown impossible, or the naive statement is false.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Photonic teleportation needs a Bell-state measurement, and the simplest tools are beam splitters and detectors. These can identify only two of the four Bell states, capping success at 50%. The no-go result explains why photonic teleportation is probabilistic and drives the search for ancilla-assisted and nonlinear alternatives.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>With linear optics, vacuum ancillas and photon counting, no Bell measurement distinguishes all four Bell states, and the maximum success probability is 1/2. The standard beam-splitter analyser reaches this bound, so photonic teleportation with linear optics succeeds half the time. Complete measurements need nonlinearity (demonstrated inefficiently in 2001) or extra photons.</p>
+<blockquote>Linear-optics Bell analysers succeed with probability at most 1/2 (Calsamiglia and Lütkenhaus 2001, abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-open"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg> Open</span> <span class="arr">→</span> <span class="st st-refuted"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg> No-go</span></p>
+<ol class="traj">
+<li>
+<div class="yr">1995</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Braunstein and Mann proposed the beam-splitter Bell analyser that identifies two of four Bell states.</p>
+<div class="src">Braunstein, Mann (1995). <a href="https://doi.org/10.1103/PhysRevA.51.R1727" target="_blank" rel="noopener"><i>Measurement of the Bell operator and quantum teleportation</i></a>. Phys. Rev. A 51, R1727 (1995)</div>
+</div></li>
+<li>
+<div class="yr">1997</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Open</div>
+<p>The first photonic teleportation used such a partial Bell measurement, succeeding for one Bell state.</p>
+<div class="src">Bouwmeester, Pan, Mattle, Eibl, Weinfurter, Zeilinger (1997). <a href="https://doi.org/10.1038/37539" target="_blank" rel="noopener"><i>Experimental quantum teleportation</i></a>. Nature 390, 575 (1997) · arXiv:1901.11004</div>
+</div></li>
+<li>
+<div class="yr">1999</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Origin · No-go</div>
+<p>Lütkenhaus, Calsamiglia and Suominen proved that a never-failing linear-optics Bell measurement is impossible.</p>
+<div class="src">Lütkenhaus, Calsamiglia, Suominen (1999). <a href="https://doi.org/10.1103/PhysRevA.59.3295" target="_blank" rel="noopener"><i>Bell measurements for teleportation</i></a>. Phys. Rev. A 59, 3295 (1999)</div>
+</div></li>
+<li>
+<div class="yr">1999</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Development · No-go</div>
+<p>Vaidman and Yoran independently analysed limits on reliable Bell measurement with linear elements.</p>
+<div class="src">Vaidman, Yoran (1999). <a href="https://doi.org/10.1103/PhysRevA.59.116" target="_blank" rel="noopener"><i>Methods for reliable teleportation</i></a>. Phys. Rev. A 59, 116 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Development · No-go</div>
+<p>Calsamiglia and Lütkenhaus proved the maximum success probability is 1/2 without auxiliary photons.</p>
+<div class="src">Calsamiglia, Lütkenhaus (2001). <a href="https://doi.org/10.1007/s003400000484" target="_blank" rel="noopener"><i>Maximum efficiency of a linear-optical Bell-state analyzer</i></a>. Appl. Phys. B 72, 67 (2001)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-4.0,-4.0L4.0,4.0M4.0,-4.0L-4.0,4.0" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · No-go</div>
+<p>A complete Bell measurement was demonstrated with nonlinear optics, at very low efficiency.</p>
+<div class="src">Kim, Kulik, Shih (2001). <a href="https://doi.org/10.1103/PhysRevLett.86.1370" target="_blank" rel="noopener"><i>Quantum Teleportation of a Polarization State with a Complete Bell State Measurement</i></a>. Phys. Rev. Lett. 86, 1370 (2001)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Exact optimal success probabilities for specific ancilla resources and encodings are not all known.</p>
+<p class="note"><span class="lbl">What would move it</span> The no-go is settled; the node would only change if efficient photon-photon nonlinearities made complete measurements practical.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The 50% bound is proved; effort is best spent on circumventing it with ancillas, squeezing, encodings or efficient nonlinearities.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Tabulate optimal success for given resources</h3><span class=kind>Computation</span></div>
+<p>Compute the maximal Bell-measurement success probability for each combination of ancilla photons, squeezing and detector resolution, using numerical optimisation over linear interferometers. A table of bounds would show which resources give the largest gain per photon.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1007/s003400000484" target="_blank" rel="noopener">50% bound for linear optics</a> (2001); <a href="https://doi.org/10.1103/PhysRevA.98.042323" target="_blank" rel="noopener">Optimality of ancilla BSMs</a> (2018)</div>
+</li>
+<li>
+<div class="dhead"><h3>Pursue efficient photon-photon nonlinearities</h3><span class=kind>Experiment</span></div>
+<p>Develop cavity- or Rydberg-mediated photon-photon gates that perform deterministic Bell measurements with efficiencies above 50%. A heralded efficiency above one half would bypass the linear-optics bound entirely.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.86.1370" target="_blank" rel="noopener">Nonlinear complete BSM</a> (2001); <a href="https://doi.org/10.1103/PhysRevA.59.3295" target="_blank" rel="noopener">No complete linear-optics BSM</a> (1999)</div>
+</li>
+<li>
+<div class="dhead"><h3>Exploit encodings that ease the bound</h3><span class=kind>Theory</span></div>
+<p>Study Bell measurements on multi-photon or hyperentangled encodings, where linear optics can do better per logical qubit. Results would identify encodings that make teleportation near-deterministic without nonlinearity.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.59.3295" target="_blank" rel="noopener">No complete linear-optics BSM</a> (1999); <a href="https://doi.org/10.1007/s003400000484" target="_blank" rel="noopener">50% bound for linear optics</a> (2001)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../limits-and-no-go/ancilla-assisted-bsm.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Beating 50% with ancilla photons</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../limits-and-no-go/klm-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Near-deterministic teleportation with linear optics</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../platforms-and-experiments/first-photonic-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>First photonic teleportation</span><small>Platforms &amp; experiments</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Braunstein, Mann (1995). <a href="https://doi.org/10.1103/PhysRevA.51.R1727" target="_blank" rel="noopener"><i>Measurement of the Bell operator and quantum teleportation</i></a>. Phys. Rev. A 51, R1727 (1995)</li>
+<li>Lütkenhaus, Calsamiglia, Suominen (1999). <a href="https://doi.org/10.1103/PhysRevA.59.3295" target="_blank" rel="noopener"><i>Bell measurements for teleportation</i></a>. Phys. Rev. A 59, 3295 (1999)</li>
+<li>Vaidman, Yoran (1999). <a href="https://doi.org/10.1103/PhysRevA.59.116" target="_blank" rel="noopener"><i>Methods for reliable teleportation</i></a>. Phys. Rev. A 59, 116 (1999)</li>
+<li>Calsamiglia, Lütkenhaus (2001). <a href="https://doi.org/10.1007/s003400000484" target="_blank" rel="noopener"><i>Maximum efficiency of a linear-optical Bell-state analyzer</i></a>. Appl. Phys. B 72, 67 (2001)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

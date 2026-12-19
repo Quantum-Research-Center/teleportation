@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coherent-state benchmarks: 1/2 and 2/3 · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=cv-fidelity-benchmark">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Resources &amp; benchmarks</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Resources &amp; benchmarks</div>
+<h1>Coherent-state benchmarks: 1/2 and 2/3</h1>
+<p class="claim">For coherent-state inputs, continuous-variable teleportation beats any classical scheme when fidelity exceeds 1/2, and exceeds 2/3 only if the receiver holds the best possible copy.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Continuous-variable teleportation can never be perfect with finite squeezing, so experiments need a threshold that separates quantum from classical transmission. For coherent states the measure-and-prepare limit is 1/2, while 2/3 marks the point beyond which the output is the best remaining copy of the input. These two numbers organise the history of CV teleportation experiments.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>For coherent states drawn from a flat Gaussian distribution, the best classical (measure-and-prepare) average fidelity is 1/2, a bound proved over all classical strategies by Hammerer et al. in 2005. A fidelity above 2/3 rules out any other party holding an equally good copy. Experiments reached 0.58 (1998), 0.70 (2005, first above 2/3) and 0.83 (2008).</p>
+<blockquote>Fidelity 0.70 ± 0.02 surpassed the no-cloning limit of 2/3 (Takei et al. 2005, abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
+<ol class="traj">
+<li>
+<div class="yr">1998</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>The first unconditional CV teleportation reached fidelity 0.58 ± 0.02 and was judged against the 1/2 classical limit.</p>
+<div class="src">Furusawa, Sørensen, Braunstein, Fuchs, Kimble, Polzik (1998). <a href="https://doi.org/10.1126/science.282.5389.706" target="_blank" rel="noopener"><i>Unconditional Quantum Teleportation</i></a>. Science 282, 706 (1998)</div>
+</div></li>
+<li>
+<div class="yr">2000</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Braunstein, Fuchs and Kimble formalised the 1/2 criterion for coherent states drawn from a broad Gaussian ensemble.</p>
+<div class="src">Braunstein, Fuchs, Kimble (2000). <a href="https://doi.org/10.1080/09500340008244041" target="_blank" rel="noopener"><i>Criteria for continuous-variable quantum teleportation</i></a>. J. Mod. Opt. 47, 267 (2000)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Grosshans and Grangier tied the 2/3 threshold to optimal cloning, giving it an operational meaning as a secure-transfer limit.</p>
+<div class="src">Grosshans, Grangier (2001). <a href="https://doi.org/10.1103/PhysRevA.64.010301" target="_blank" rel="noopener"><i>Quantum cloning and teleportation criteria for continuous quantum variables</i></a>. Phys. Rev. A 64, 010301(R) (2001)</div>
+</div></li>
+<li>
+<div class="yr">2005</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Hammerer and colleagues proved that the 1/2 bound holds against all classical strategies, not only Gaussian ones.</p>
+<div class="src">Hammerer, Wolf, Polzik, Cirac (2005). <a href="https://doi.org/10.1103/PhysRevLett.94.150503" target="_blank" rel="noopener"><i>Quantum Benchmark for Storage and Transmission of Coherent States</i></a>. Phys. Rev. Lett. 94, 150503 (2005)</div>
+</div></li>
+<li>
+<div class="yr">2005</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Takei et al. reported 0.70 ± 0.02, the first CV teleportation above the no-cloning limit.</p>
+<div class="src">Takei, Yonezawa, Aoki, Furusawa (2005). <a href="https://doi.org/10.1103/PhysRevLett.94.220502" target="_blank" rel="noopener"><i>High-Fidelity Teleportation beyond the No-Cloning Limit and Entanglement Swapping for Continuous Variables</i></a>. Phys. Rev. Lett. 94, 220502 (2005)</div>
+</div></li>
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Benchmarks were extended to squeezed-state ensembles, broadening the set of inputs that can be certified.</p>
+<div class="src">Adesso, Chiribella (2008). <a href="https://doi.org/10.1103/PhysRevLett.100.170503" target="_blank" rel="noopener"><i>Quantum Benchmark for Teleportation and Storage of Squeezed States</i></a>. Phys. Rev. Lett. 100, 170503 (2008)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Benchmarks for broader input sets (squeezed, non-Gaussian, finite-width distributions) are only partly worked out, and practical experiments use narrow input ranges that change the relevant threshold.</p>
+<p class="note"><span class="lbl">What would move it</span> General, finite-ensemble benchmarks for non-Gaussian inputs would allow certifying CV teleportation of the states actually needed for computation.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The coherent-state thresholds are settled; the gaps are benchmarks for realistic finite input ranges and non-Gaussian states.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Derive benchmarks for finite input ranges</h3><span class=kind>Computation</span></div>
+<p>Compute the classical fidelity limit for coherent states drawn from the narrow Gaussian distributions actually used in experiments. Publishing the threshold as a function of distribution width would remove ambiguity in claims made with small input amplitudes.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.94.150503" target="_blank" rel="noopener">Rigorous coherent-state benchmark</a> (2005); <a href="https://doi.org/10.1080/09500340008244041" target="_blank" rel="noopener">CV fidelity criterion 1/2</a> (2000)</div>
+</li>
+<li>
+<div class="dhead"><h3>Extend benchmarks to non-Gaussian inputs</h3><span class=kind>Theory</span></div>
+<p>Find classical limits for teleporting cat states, Fock states and GKP-type states using semidefinite programming over measure-and-prepare channels. This would give a sound way to judge non-Gaussian and hybrid teleportation experiments.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.100.170503" target="_blank" rel="noopener">Squeezed-state benchmark</a> (2008); <a href="https://doi.org/10.1103/PhysRevLett.94.150503" target="_blank" rel="noopener">Rigorous coherent-state benchmark</a> (2005)</div>
+</li>
+<li>
+<div class="dhead"><h3>Push coherent-state fidelity above 0.9 over a network link</h3><span class=kind>Experiment</span></div>
+<p>Combine high squeezing, low-loss detection and fibre transmission to demonstrate CV teleportation above 0.9 between separate setups. Success would show the 2/3 threshold can be cleared with margin outside a single optical table.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.77.022314" target="_blank" rel="noopener">CV fidelity 0.83</a> (2008); <a href="https://doi.org/10.1103/PhysRevLett.94.220502" target="_blank" rel="noopener">CV beyond no-cloning limit</a> (2005)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/cv-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Continuous-variable teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../limits-and-no-go/cv-finite-squeezing.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Finite squeezing caps CV fidelity</span><small>Limits &amp; no-go results</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Braunstein, Fuchs, Kimble (2000). <a href="https://doi.org/10.1080/09500340008244041" target="_blank" rel="noopener"><i>Criteria for continuous-variable quantum teleportation</i></a>. J. Mod. Opt. 47, 267 (2000)</li>
+<li>Grosshans, Grangier (2001). <a href="https://doi.org/10.1103/PhysRevA.64.010301" target="_blank" rel="noopener"><i>Quantum cloning and teleportation criteria for continuous quantum variables</i></a>. Phys. Rev. A 64, 010301(R) (2001)</li>
+<li>Hammerer, Wolf, Polzik, Cirac (2005). <a href="https://doi.org/10.1103/PhysRevLett.94.150503" target="_blank" rel="noopener"><i>Quantum Benchmark for Storage and Transmission of Coherent States</i></a>. Phys. Rev. Lett. 94, 150503 (2005)</li>
+<li>Takei, Yonezawa, Aoki, Furusawa (2005). <a href="https://doi.org/10.1103/PhysRevLett.94.220502" target="_blank" rel="noopener"><i>High-Fidelity Teleportation beyond the No-Cloning Limit and Entanglement Swapping for Continuous Variables</i></a>. Phys. Rev. Lett. 94, 220502 (2005)</li>
+<li>Yukawa, Benichi, Furusawa (2008). <a href="https://doi.org/10.1103/PhysRevA.77.022314" target="_blank" rel="noopener"><i>High-fidelity continuous-variable quantum teleportation toward multistep quantum operations</i></a>. Phys. Rev. A 77, 022314 (2008) · arXiv:0710.0242</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

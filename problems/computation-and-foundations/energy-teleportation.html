@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum energy teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=energy-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Quantum energy teleportation</h1>
+<p class="claim">Local measurement plus classical communication can let a distant party extract energy from an entangled ground state (quantum energy teleportation).</p>
+<div class="meta-row"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span><span class="hint">A proposal or recent result, not yet independently confirmed.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Quantum energy teleportation borrows the teleportation structure of local measurement, classical message and local correction, but the quantity activated is energy rather than a state. Energy does not travel through the channel; ground-state entanglement lets information unlock energy locally. It tests how entanglement, information and energy constraints interact.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Hotta (2008) showed that in an entangled ground state, Alice&#x27;s measurement outcome sent classically lets Bob apply a local operation that extracts positive energy, although Bob&#x27;s site is locally passive. NMR (2023) and IBM superconducting-hardware (2023) experiments report small-system demonstrations.</p>
+<blockquote>First realisation of a quantum energy teleportation protocol using NMR (Rodríguez-Briones et al., abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-conjectured"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg> Conjectured</span> <span class="arr">→</span> <span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span></p>
+<ol class="traj">
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Conjectured</div>
+<p>Hotta proposed energy extraction from local vacuum using a distant measurement outcome.</p>
+<div class="src">Hotta (2008). <a href="https://doi.org/10.1103/PhysRevD.78.045006" target="_blank" rel="noopener"><i>Quantum measurement information as a key to energy extraction from local vacuums</i></a>. Phys. Rev. D 78, 045006 (2008)</div>
+</div></li>
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg></div>
+<div class="body">
+<div class="stage">Development · Conjectured</div>
+<p>Hotta extended the protocol to multiple users with secret keys.</p>
+<div class="src">Hotta (2008). <a href="https://doi.org/10.1016/j.physleta.2008.07.007" target="_blank" rel="noopener"><i>A protocol for quantum energy distribution</i></a>. Phys. Lett. A 372, 5671 (2008) · arXiv:0803.1512</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Claimed</div>
+<p>Rodríguez-Briones et al. reported local energy activation in NMR, presented as the first QET realisation.</p>
+<div class="src">Rodríguez-Briones, Katiyar, Martín-Martínez, Laflamme (2023). <a href="https://doi.org/10.1103/PhysRevLett.130.110801" target="_blank" rel="noopener"><i>Experimental activation of strong local passive states with quantum information</i></a>. Phys. Rev. Lett. 130, 110801 (2023) · arXiv:2203.16269</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Claimed</div>
+<p>Ikeda reported QET on IBM superconducting processors with error mitigation.</p>
+<div class="src">Ikeda (2023). <a href="https://doi.org/10.1103/PhysRevApplied.20.024051" target="_blank" rel="noopener"><i>Demonstration of quantum energy teleportation on superconducting quantum hardware</i></a>. Phys. Rev. Applied 20, 024051 (2023) · arXiv:2301.02666</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Energy is not transported faster than the classical message and extracted amounts are small; whether demonstrations go beyond few-qubit systems, and whether QET has practical uses, is open.</p>
+<p class="note"><span class="lbl">What would move it</span> Larger-system demonstrations with independent replication and full energy accounting, including measurement costs, would establish the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Careful energy accounting and larger systems matter more than new proposals.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Publish full energy accounting</h3><span class=kind>Theory</span></div>
+<p>For an implemented QET protocol, account for energy injected by Alice&#x27;s measurement, Bob&#x27;s operation and control fields, and show where the extracted energy comes from. This would clarify what is being claimed.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevD.78.045006" target="_blank" rel="noopener">QET in local vacuums</a> (2008); <a href="https://doi.org/10.1103/PhysRevLett.130.110801" target="_blank" rel="noopener">NMR quantum energy teleportation</a> (2023)</div>
+</li>
+<li>
+<div class="dhead"><h3>Demonstrate QET in a many-body chain</h3><span class=kind>Experiment</span></div>
+<p>Implement QET on a spin chain of at least ten sites and measure how extractable energy falls with distance. Compare with ground-state entanglement bounds.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevApplied.20.024051" target="_blank" rel="noopener">QET on IBM hardware</a> (2023); <a href="https://doi.org/10.1016/j.physleta.2008.07.007" target="_blank" rel="noopener">Quantum energy distribution</a> (2008)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/information-flow-interpretation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Where does the information travel?</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Hotta (2008). <a href="https://doi.org/10.1103/PhysRevD.78.045006" target="_blank" rel="noopener"><i>Quantum measurement information as a key to energy extraction from local vacuums</i></a>. Phys. Rev. D 78, 045006 (2008)</li>
+<li>Hotta (2008). <a href="https://doi.org/10.1016/j.physleta.2008.07.007" target="_blank" rel="noopener"><i>A protocol for quantum energy distribution</i></a>. Phys. Lett. A 372, 5671 (2008) · arXiv:0803.1512</li>
+<li>Rodríguez-Briones, Katiyar, Martín-Martínez, Laflamme (2023). <a href="https://doi.org/10.1103/PhysRevLett.130.110801" target="_blank" rel="noopener"><i>Experimental activation of strong local passive states with quantum information</i></a>. Phys. Rev. Lett. 130, 110801 (2023) · arXiv:2203.16269</li>
+<li>Ikeda (2023). <a href="https://doi.org/10.1103/PhysRevApplied.20.024051" target="_blank" rel="noopener"><i>Demonstration of quantum energy teleportation on superconducting quantum hardware</i></a>. Phys. Rev. Applied 20, 024051 (2023) · arXiv:2301.02666</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

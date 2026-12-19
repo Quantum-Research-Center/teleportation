@@ -1,0 +1,2252 @@
+{
+ "standard-qubit-teleportation": {
+  "overview": "Standard teleportation is the reference protocol of the field: a shared maximally entangled pair plus two classical bits replaces sending the quantum system itself. It respects no-cloning, because the Bell measurement destroys the original, and no-signalling, because the receiver's state is useless until the classical bits arrive. Every other variant on this map either generalises it or relaxes one of its ingredients.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bennett, Brassard, Crépeau, Jozsa, Peres and Wootters introduce the protocol and its d-dimensional generalisation. The scheme gives unit fidelity for ideal resources.",
+    "status": "established"
+   },
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The Innsbruck group teleports photon polarisation with a beam-splitter Bell measurement that identifies one of the four Bell states. Success is post-selected on detection coincidences.",
+    "status": "established"
+   },
+   {
+    "year": 1998,
+    "paper": "boschi1998",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The Rome experiment teleports a state prepared on one photon of a momentum-entangled pair, distinguishing all four Bell states but without an independent input photon.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "riebe2004",
+    "ref": null,
+    "stage": "development",
+    "text": "Trapped-ion experiments in Innsbruck and Boulder perform deterministic teleportation with complete Bell measurements and corrections, with fidelities of 75-78%.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "pfaff2014",
+    "ref": null,
+    "stage": "current",
+    "text": "Unconditional teleportation between solid-state spins 3 m apart shows the full protocol, including feed-forward, running on every attempt across separate nodes.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Progress now means rate, distance and fidelity together: complete Bell measurements on photonic links and memories that hold the received state until corrections arrive."
+ },
+ "cv-teleportation": {
+  "overview": "Continuous-variable teleportation replaces the Bell pair with a two-mode squeezed state and the Bell measurement with two homodyne measurements of joint quadratures. It works on every shot, which makes it deterministic in a way photonic qubit schemes are not. Its weakness is that ideal performance needs infinite squeezing, so fidelity is always below one.",
+  "steps": [
+   {
+    "year": 1994,
+    "paper": "vaidman1994",
+    "ref": null,
+    "stage": "origin",
+    "text": "Vaidman shows that EPR-type position-momentum correlations permit teleportation of continuous-variable states.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1998,
+    "paper": "braunstein-kimble1998",
+    "ref": null,
+    "stage": "development",
+    "text": "Braunstein and Kimble propose the optical scheme with squeezed light, homodyne detection and displacement, and analyse fidelity with finite squeezing.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1998,
+    "paper": "furusawa1998",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Furusawa et al. teleport coherent states unconditionally with fidelity 0.58, beating the 1/2 benchmark.",
+    "status": "established"
+   },
+   {
+    "year": 2006,
+    "paper": "sherson2006",
+    "ref": null,
+    "stage": "development",
+    "text": "Light-to-atomic-ensemble teleportation shows the CV protocol can deliver states into matter.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "lee2011",
+    "ref": null,
+    "stage": "current",
+    "text": "Broadband CV teleportation of cat-like states preserves Wigner negativity, extending CV teleportation to strongly non-Gaussian inputs.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Higher squeezing integrated with low-loss detection, and CV teleporters operating as gates within error-corrected bosonic codes, would advance the node."
+ },
+ "qudit-teleportation": {
+  "overview": "Many physical carriers have more than two levels, and teleporting a whole particle means teleporting all of them. The qudit protocol needs a high-dimensional Bell measurement, which for photons cannot be done deterministically with linear optics and needs auxiliary photons. Demonstrations so far stop at three dimensions.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "origin",
+    "text": "The original paper generalises teleportation to d-level systems with a d-dimensional entangled state and 2 log2 d bits.",
+    "status": "established"
+   },
+   {
+    "year": 2015,
+    "paper": "wang2015",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Teleportation of two degrees of freedom of one photon effectively handles a four-dimensional composite state.",
+    "status": "partial"
+   },
+   {
+    "year": 2019,
+    "paper": "luo2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A scalable multiport scheme teleports a photonic qutrit with fidelity 0.75, above both the qutrit and qubit-only limits.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "hu2020",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A six-photon experiment teleports spatial-mode qutrits with process fidelity 0.596, certified as genuinely three-dimensional.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Teleportation of d of 4 or more with fidelity well above 2/(d+1), or a matter-based qudit teleportation, would move the node."
+ },
+ "port-based-teleportation": {
+  "overview": "Port-based teleportation trades extra entanglement for the removal of the receiver's correction step. Because the receiver's action commutes with any unitary applied to the ports, it can be used to apply gates before the classical message arrives. It is mainly a theoretical tool, notably for programmable processors and instantaneous non-local computation.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": null,
+    "ref": {
+     "title": "Programmable Quantum Gate Arrays",
+     "authors": "Nielsen, Chuang",
+     "venue": "Phys. Rev. Lett. 79, 321 (1997)",
+     "year": 1997,
+     "url": "https://doi.org/10.1103/PhysRevLett.79.321"
+    },
+    "stage": "precursor",
+    "text": "The no-programming theorem shows no finite device can deterministically and exactly implement all unitaries from a quantum program, motivating approximate schemes.",
+    "status": "refuted"
+   },
+   {
+    "year": 2008,
+    "paper": "ishizaka2008",
+    "ref": null,
+    "stage": "origin",
+    "text": "Ishizaka and Hiroshima propose port-based teleportation as an asymptotically universal programmable processor.",
+    "status": "established"
+   },
+   {
+    "year": 2009,
+    "paper": "ishizaka2009",
+    "ref": null,
+    "stage": "development",
+    "text": "Detailed analysis gives deterministic and probabilistic qubit versions with fidelity converging to one as the number of ports grows.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "beigi-konig2011",
+    "ref": null,
+    "stage": "development",
+    "text": "Beigi and König use port-based teleportation for instantaneous non-local computation, with applications to position-based cryptography.",
+    "status": "established"
+   }
+  ],
+  "outlook": "An experimental demonstration with a few ports, or tight resource bounds in general dimension, would move the node."
+ },
+ "probabilistic-teleportation": {
+  "overview": "Real entanglement is rarely maximal. Probabilistic teleportation shows that a weaker resource can still deliver perfect transfer, at the price of sometimes failing in a known way. This trades fidelity for success probability, an alternative to deterministic teleportation with reduced fidelity.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The original protocol assumes a maximally entangled pair; partial entanglement gives reduced average fidelity.",
+    "status": "partial"
+   },
+   {
+    "year": 2000,
+    "paper": "li2000prob",
+    "ref": null,
+    "stage": "origin",
+    "text": "Li, Li and Guo show perfect teleportation is possible with some probability using a partially entangled pure state and a receiver-side ancilla operation.",
+    "status": "established"
+   },
+   {
+    "year": 2002,
+    "paper": "agrawal-pati2002",
+    "ref": null,
+    "stage": "development",
+    "text": "Agrawal and Pati measure in a non-maximally entangled basis matched to the channel, giving heralded unit-fidelity teleportation.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Demonstrations comparing heralded perfect transfer against deterministic imperfect transfer on the same noisy hardware would clarify practical value."
+ },
+ "controlled-teleportation": {
+  "overview": "Controlled teleportation adds parties whose measurements gate the transfer. It turns teleportation into a multiparty primitive for secret sharing and network routing. It relies on multipartite entanglement, which is harder to produce and distribute than pairs.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "karlsson1998",
+    "ref": null,
+    "stage": "origin",
+    "text": "Karlsson and Bourennane show a GHZ state lets a qubit be teleported to one of two parties under a third party's control.",
+    "status": "established"
+   },
+   {
+    "year": 1999,
+    "paper": "hillery1999",
+    "ref": null,
+    "stage": "development",
+    "text": "Hillery, Bužek and Berthiaume use GHZ states for quantum secret sharing, where the state is recovered only if parties cooperate.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "zhao2004",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Zhao et al. demonstrate five-photon entanglement and open-destination teleportation in a linear-optics experiment.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Demonstrations over deployed multi-node networks with memories would move the node toward application."
+ },
+ "remote-state-preparation": {
+  "overview": "Remote state preparation asks what changes if the sender knows the state classically rather than holding an unknown copy. Knowledge of the state reduces the classical communication needed, which separates the cost of teleportation into parts due to ignorance of the state. It clarifies why teleportation needs two bits.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Teleportation of an unknown qubit uses two classical bits, which are necessary when the sender has no knowledge of the state.",
+    "status": "established"
+   },
+   {
+    "year": 2000,
+    "paper": "lo2000",
+    "ref": null,
+    "stage": "origin",
+    "text": "Lo shows special ensembles can be prepared remotely with less communication than teleportation, and conjectures two bits are needed in general.",
+    "status": "partial"
+   },
+   {
+    "year": 2001,
+    "paper": "bennett2001rsp",
+    "ref": null,
+    "stage": "development",
+    "text": "Bennett et al. show that asymptotically one bit per qubit suffices given enough entanglement, and analyse trade-offs.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A complete single-shot characterisation of entanglement-communication trade-offs would settle the remaining questions."
+ },
+ "multi-dof-teleportation": {
+  "overview": "A real particle carries information in several degrees of freedom at once. Teleporting a photon fully requires transferring all of them, not just polarisation. Multi-degree-of-freedom teleportation is a step toward teleporting a particle in full.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Early photonic teleportation transfers polarisation only.",
+    "status": "partial"
+   },
+   {
+    "year": 2006,
+    "paper": "zhang2006",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Teleporting a two-qubit composite system shows multi-qubit states can be transferred.",
+    "status": "partial"
+   },
+   {
+    "year": 2015,
+    "paper": "wang2015",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Wang et al. teleport spin and orbital angular momentum of one photon simultaneously, above the classical limit.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "luo2019",
+    "ref": null,
+    "stage": "development",
+    "text": "Qutrit teleportation extends teleportation to higher dimension within a single degree of freedom.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Teleporting three or more degrees of freedom, or higher fidelity two-degree teleportation with efficient Bell measurement, would move the node."
+ },
+ "composite-teleportation": {
+  "overview": "Teleporting a composite system tests whether teleportation preserves internal entanglement as well as single-particle states. It is required for moving multiqubit registers or entangled resources around a network. In photonics it is limited by the number of photons that can be produced and detected together.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Teleportation of any finite-dimensional system is possible in principle, including composite ones.",
+    "status": "established"
+   },
+   {
+    "year": 1998,
+    "paper": "boschi1998",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Single-qubit photonic teleportation is established.",
+    "status": "partial"
+   },
+   {
+    "year": 2006,
+    "paper": "zhang2006",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Zhang et al. teleport two-qubit composite states with a six-photon interferometer.",
+    "status": "established"
+   },
+   {
+    "year": 2015,
+    "paper": "wang2015",
+    "ref": null,
+    "stage": "development",
+    "text": "Multiple degrees of freedom of one photon are teleported, a related composite-system result.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Composite teleportation of three or more qubits, or between matter registers, would extend the node."
+ },
+ "hybrid-teleportation": {
+  "overview": "Linear optics cannot perform a complete Bell measurement on photonic qubits, so qubit teleportation with photons is usually probabilistic. Hybrid teleportation instead uses a CV teleporter, whose homodyne measurements always succeed. The cost is a fidelity limited by squeezing, which links the two approaches' strengths and weaknesses.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "furusawa1998",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Unconditional CV teleportation of coherent states is demonstrated.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "lee2011",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Broadband CV teleportation of non-Gaussian cat-like states shows the teleporter can handle photon-level nonclassical states.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "takeda2013",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Takeda et al. teleport time-bin qubits deterministically with a CV teleporter, beating 2/3.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Hybrid teleportation with fidelity above 0.9 or embedded in a hybrid error-correction scheme would advance the node."
+ },
+ "nongaussian-teleportation": {
+  "overview": "Non-Gaussian states are essential for universal CV quantum computing and are fragile under loss. Teleporting them shows that CV teleporters can act as quantum channels for computational resources, not just coherent states. Wigner negativity is a demanding witness because modest added noise erases it.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "furusawa1998",
+    "ref": null,
+    "stage": "precursor",
+    "text": "CV teleportation is shown for Gaussian coherent states.",
+    "status": "partial"
+   },
+   {
+    "year": 2006,
+    "paper": "sherson2006",
+    "ref": null,
+    "stage": "precursor",
+    "text": "CV teleportation onto atoms extends the technique but still with Gaussian inputs.",
+    "status": "partial"
+   },
+   {
+    "year": 2011,
+    "paper": "lee2011",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Lee et al. teleport cat-like states with preserved Wigner negativity.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "takeda2013",
+    "ref": null,
+    "stage": "development",
+    "text": "The same broadband teleporter teleports photonic qubits deterministically.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Teleporting larger cat or GKP states with retained negativity would move the node toward bosonic codes."
+ },
+ "first-photonic-teleportation": {
+  "overview": "The 1997 and 1998 photonic experiments turned teleportation from a theoretical protocol into a laboratory reality. Each relaxed a different requirement: one had an independent input but an incomplete Bell measurement, the other a complete measurement but no independent input. These trade-offs foreshadowed the later 50% Bell-measurement limit for linear optics.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "origin",
+    "text": "The teleportation protocol is proposed.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Innsbruck teleports photon polarisation with a post-selected partial Bell measurement.",
+    "status": "established"
+   },
+   {
+    "year": 1998,
+    "paper": "boschi1998",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Rome teleports a state using two photons and a complete Bell analysis, without an independent input.",
+    "status": "established"
+   },
+   {
+    "year": 1998,
+    "paper": "furusawa1998",
+    "ref": null,
+    "stage": "development",
+    "text": "Caltech demonstrates unconditional CV teleportation, a complementary approach.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The historical claim is settled; relevant follow-ups are photonic teleportation with high efficiency and no post-selection."
+ },
+ "nmr-teleportation": {
+  "overview": "NMR offered the first complete implementation of the teleportation circuit including corrections. However, its highly mixed ensemble states admit no entanglement, so the experiment reproduces the dynamics without the nonclassical resource. It is therefore a partial demonstration.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "nielsen1998",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Nielsen, Knill and Laflamme run the complete teleportation circuit in liquid NMR.",
+    "status": "claimed"
+   },
+   {
+    "year": 1999,
+    "paper": "braunstein1999nmr",
+    "ref": null,
+    "stage": "setback",
+    "text": "Braunstein et al. show liquid-state NMR states are separable, so the experiment involved no entanglement.",
+    "status": "partial"
+   },
+   {
+    "year": 2004,
+    "paper": "riebe2004",
+    "ref": null,
+    "stage": "development",
+    "text": "Trapped-ion teleportation with genuine entanglement and complete circuits provides the deterministic demonstration NMR could not.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "The node would move only with a clear classification of what ensemble experiments demonstrate, or with entangled NMR-like spin systems."
+ },
+ "trapped-ion-teleportation": {
+  "overview": "Trapped ions offer high-fidelity gates and measurements, so they implement the full protocol deterministically. The 2004 experiments were the first on-demand teleportation of matter qubits. Photonic interconnects later took ion teleportation between separate traps, the basis of modular ion architectures.",
+  "steps": [
+   {
+    "year": 2004,
+    "paper": "riebe2004",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Innsbruck teleports between calcium ions with 75% fidelity.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "barrett2004",
+    "ref": null,
+    "stage": "evidence",
+    "text": "NIST teleports between beryllium ions with 78% fidelity.",
+    "status": "established"
+   },
+   {
+    "year": 2009,
+    "paper": "olmschenk2009",
+    "ref": null,
+    "stage": "development",
+    "text": "Ytterbium ions about 1 m apart are linked by heralded entanglement and teleportation with 90% fidelity.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Fast, high-fidelity teleportation between remote ion traps at rates useful for distributed computing would move the node."
+ },
+ "atomic-ensemble-teleportation": {
+  "overview": "Atomic ensembles act as quantum memories, so teleporting into them connects flying and stationary qubits. Ensembles enhance light-matter coupling collectively, enabling efficient interfaces without cavities. They were central to repeater proposals and demonstrations.",
+  "steps": [
+   {
+    "year": 2006,
+    "paper": "sherson2006",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Coherent states of light are teleported onto a caesium ensemble beating the classical benchmark.",
+    "status": "established"
+   },
+   {
+    "year": 2012,
+    "paper": "bao2012",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A qubit is teleported between rubidium memories linked by 150 m of fibre, with 88% fidelity.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "krauter2013",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Deterministic CV teleportation between distant room-temperature ensembles is demonstrated, including time-varying states.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Ensemble teleportation over kilometres with long storage and efficient retrieval would advance repeater use."
+ },
+ "superconducting-teleportation": {
+  "overview": "Superconducting circuits offer fast gates and readout, enabling teleportation with real-time classical feed-forward at high rates. The 2013 experiment showed all elements on-chip. Teleportation in these processors is now a building block for gate teleportation and modular designs.",
+  "steps": [
+   {
+    "year": 2004,
+    "paper": "riebe2004",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Deterministic teleportation is first demonstrated with trapped ions.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "steffen2013",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Steffen et al. teleport deterministically on a superconducting chip with feed-forward at about 10^4 per second.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "pfaff2014",
+    "ref": null,
+    "stage": "development",
+    "text": "Solid-state spins teleport unconditionally between separate setups, a comparable remote result.",
+    "status": "established"
+   }
+  ],
+  "outlook": "High-fidelity teleportation between separate superconducting modules over cryogenic or optical links would move the node."
+ },
+ "nv-teleportation": {
+  "overview": "NV centres combine optically addressable electron spins with long-lived nuclear-spin memories. Pfaff et al. showed that this allows unconditional teleportation between separate nodes, avoiding post-selection. This made NV centres a leading platform for network demonstrations.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "steffen2013",
+    "ref": null,
+    "stage": "precursor",
+    "text": "On-chip deterministic teleportation in superconducting circuits shows feed-forward teleportation in solids.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "pfaff2014",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Pfaff et al. teleport unconditionally between NV spins 3 m apart with fidelity above 2/3.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "bussieres2014",
+    "ref": null,
+    "stage": "development",
+    "text": "Light-to-solid-state-memory teleportation over 25 km of fibre shows solid-state network links.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Faster heralding and teleportation across metropolitan distances with NV or similar defects would move the node."
+ },
+ "integrated-photonic-teleportation": {
+  "overview": "Integrated photonics promises compact, stable, mass-producible devices for photonic quantum technology. On-chip teleportation is a key primitive for linear-optics and fusion-based computing. Demonstrations show the components work together, though loss remains the main barrier.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Bulk-optics photonic teleportation is demonstrated.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "metcalf2014",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Metcalf et al. perform teleportation entirely on a reconfigurable chip.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "llewellyn2020",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Llewellyn et al. teleport within and between silicon chips with integrated sources.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Chip-to-chip teleportation with integrated detectors and near-deterministic sources would move the node."
+ },
+ "solid-state-memory-teleportation": {
+  "overview": "Rare-earth-doped crystals offer multimode, potentially long-lived memories compatible with telecom photons via suitable sources. Teleporting telecom photons into them is a key step for repeaters. Multiplexing helps overcome the rate penalty from classical signalling delays.",
+  "steps": [
+   {
+    "year": 2012,
+    "paper": "bao2012",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Teleportation between atomic-ensemble memories over 150 m shows memory-based teleportation.",
+    "status": "established"
+   },
+   {
+    "year": 2014,
+    "paper": "bussieres2014",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Telecom-to-crystal teleportation stays above the classical limit with 25 km fibre.",
+    "status": "established"
+   },
+   {
+    "year": 2023,
+    "paper": "lago-rivera2023",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Multiplexed teleportation with active feed-forward into a remote solid-state memory is demonstrated.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Teleportation into solid-state memories with on-demand retrieval and storage exceeding link delays at metropolitan distances would advance the node."
+ },
+ "quantum-dot-teleportation": {
+  "overview": "Down-conversion sources are probabilistic, so multiphoton teleportation suffers from multi-pair noise and low rates. Quantum dots can emit single photons and entangled pairs on demand, which could make photonic teleportation more efficient. Demonstrations are promising but not yet with fully independent sources at network scale.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Photonic teleportation is shown with probabilistic down-conversion sources.",
+    "status": "established"
+   },
+   {
+    "year": 2018,
+    "paper": "reindl2018",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A single quantum dot supplies all photons for teleportation, beating the classical limit.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "llewellyn2020",
+    "ref": null,
+    "stage": "development",
+    "text": "Integrated microresonator sources offer an alternative bright source for on-chip teleportation.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Teleportation between photons from two independent remote quantum dots with high fidelity would move the node to established."
+ },
+ "optomechanical-teleportation": {
+  "overview": "Mechanical oscillators are massive systems that could serve as memories and transducers. Teleporting into them tests quantum mechanics with heavier objects and links optical and microwave systems. A post-selected discrete demonstration exists, but the original deterministic CV proposal remains open.",
+  "steps": [
+   {
+    "year": 2011,
+    "paper": "hofer2011",
+    "ref": null,
+    "stage": "origin",
+    "text": "Hofer et al. propose pulsed optomechanical teleportation into mechanical oscillators.",
+    "status": "open"
+   },
+   {
+    "year": 2013,
+    "paper": "krauter2013",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Deterministic CV teleportation into macroscopic atomic ensembles shows the approach for other macroscopic systems.",
+    "status": "open"
+   },
+   {
+    "year": 2021,
+    "paper": "fiaschi2021",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Fiaschi et al. teleport a photonic qubit onto nanomechanical resonators, heralded and post-selected.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Deterministic teleportation into a mechanical mode with fidelity above the coherent-state benchmark would move the node."
+ },
+ "classical-fidelity-bound": {
+  "overview": "Teleportation is only interesting if it does better than measuring the input and sending a classical description. For a uniformly random qubit the best measure-and-prepare strategy reaches an average fidelity of 2/3, and in dimension d it reaches 2/(d+1). This threshold is the standard test that an experiment or a noisy entangled resource actually performs quantum teleportation.",
+  "steps": [
+   {
+    "year": 1994,
+    "paper": "popescu1994",
+    "ref": null,
+    "stage": "origin",
+    "text": "Popescu used the measure-and-prepare limit of 2/3 to ask which mixed states are useful for teleportation, showing that some Werner states with local models still beat it.",
+    "status": "partial"
+   },
+   {
+    "year": 1995,
+    "paper": "massar-popescu1995",
+    "ref": null,
+    "stage": "development",
+    "text": "Massar and Popescu derived the optimal fidelity (N+1)/(N+2) for estimating a qubit from N copies, fixing 2/3 as the single-copy classical limit.",
+    "status": "established"
+   },
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The first photonic teleportation experiment was judged against the 2/3 threshold, which became the default benchmark for later experiments.",
+    "status": "established"
+   },
+   {
+    "year": 1999,
+    "paper": "horodecki1999",
+    "ref": null,
+    "stage": "development",
+    "text": "The Horodeckis related the optimal teleportation fidelity to the singlet fraction, (dF+1)/(d+1), and generalised the classical limit to 2/(d+1).",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "cavalcanti2017",
+    "ref": null,
+    "stage": "current",
+    "text": "Teleportation witnesses using full input-output data showed that average fidelity alone can miss nonclassical teleportation, refining how the benchmark is used.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The bound itself is settled; progress lies in standardised, statistically rigorous certification for restricted input sets and high dimensions."
+ },
+ "cv-fidelity-benchmark": {
+  "overview": "Continuous-variable teleportation can never be perfect with finite squeezing, so experiments need a threshold that separates quantum from classical transmission. For coherent states the measure-and-prepare limit is 1/2, while 2/3 marks the point beyond which the output is the best remaining copy of the input. These two numbers organise the history of CV teleportation experiments.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "furusawa1998",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first unconditional CV teleportation reached fidelity 0.58 ± 0.02 and was judged against the 1/2 classical limit.",
+    "status": "partial"
+   },
+   {
+    "year": 2000,
+    "paper": "braunstein-fuchs-kimble2000",
+    "ref": null,
+    "stage": "development",
+    "text": "Braunstein, Fuchs and Kimble formalised the 1/2 criterion for coherent states drawn from a broad Gaussian ensemble.",
+    "status": "partial"
+   },
+   {
+    "year": 2001,
+    "paper": "grosshans-grangier2001",
+    "ref": null,
+    "stage": "development",
+    "text": "Grosshans and Grangier tied the 2/3 threshold to optimal cloning, giving it an operational meaning as a secure-transfer limit.",
+    "status": "partial"
+   },
+   {
+    "year": 2005,
+    "paper": "hammerer2005",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Hammerer and colleagues proved that the 1/2 bound holds against all classical strategies, not only Gaussian ones.",
+    "status": "established"
+   },
+   {
+    "year": 2005,
+    "paper": "takei2005",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Takei et al. reported 0.70 ± 0.02, the first CV teleportation above the no-cloning limit.",
+    "status": "established"
+   },
+   {
+    "year": 2008,
+    "paper": "adesso2008",
+    "ref": null,
+    "stage": "current",
+    "text": "Benchmarks were extended to squeezed-state ensembles, broadening the set of inputs that can be certified.",
+    "status": "established"
+   }
+  ],
+  "outlook": "General, finite-ensemble benchmarks for non-Gaussian inputs would allow certifying CV teleportation of the states actually needed for computation."
+ },
+ "bell-violation-vs-teleportation": {
+  "overview": "Early intuition held that the nonlocality behind Bell violations is what makes teleportation work. Popescu showed that states with a local hidden-variable model can still teleport above the classical limit, separating the two notions. The result shapes how resources are compared and certified in teleportation.",
+  "steps": [
+   {
+    "year": 1989,
+    "paper": "werner1989",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Werner constructed entangled mixed states whose projective-measurement statistics admit a local model, separating entanglement from Bell nonlocality.",
+    "status": "open"
+   },
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Teleportation was introduced with a maximally entangled pair, leaving open which mixed states are useful.",
+    "status": "open"
+   },
+   {
+    "year": 1994,
+    "paper": "popescu1994",
+    "ref": null,
+    "stage": "origin",
+    "text": "Popescu showed that Werner states with local models can teleport with fidelity above 2/3, so usefulness does not require Bell violation.",
+    "status": "established"
+   },
+   {
+    "year": 1996,
+    "paper": "horodecki1996",
+    "ref": null,
+    "stage": "development",
+    "text": "The Horodeckis proved the converse direction for two qubits: any CHSH-violating state is useful for teleportation.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "cavalcanti2017",
+    "ref": null,
+    "stage": "current",
+    "text": "Teleportation witnesses extended the separation, showing all entangled states give nonclassical teleportation data regardless of Bell violation.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A complete characterisation in higher dimensions linking teleportation fidelity, steering and Bell nonlocality would close the remaining questions."
+ },
+ "all-entangled-useful": {
+  "overview": "Whether entanglement and teleportation usefulness coincide depends on what 'useful' means. Measured by average fidelity alone, bound entangled states are useless; measured by activation or by full teleportation data, every entangled state helps. The node records this split and what remains unsettled.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "horodecki1998bound",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Bound entangled states were discovered: entangled but not distillable, raising the question of whether they can teleport.",
+    "status": "open"
+   },
+   {
+    "year": 1999,
+    "paper": "horodecki1999",
+    "ref": null,
+    "stage": "setback",
+    "text": "The fidelity-singlet fraction relation implied that no bound entangled state beats the classical fidelity on its own.",
+    "status": "partial"
+   },
+   {
+    "year": 1999,
+    "paper": "horodecki1999act",
+    "ref": null,
+    "stage": "development",
+    "text": "Bound entanglement was shown to raise the conclusive teleportation fidelity of a free entangled state, an activation effect.",
+    "status": "partial"
+   },
+   {
+    "year": 2006,
+    "paper": "masanes2006",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Masanes proved that every entangled state can enhance the conclusive teleportation fidelity of some other state.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "cavalcanti2017",
+    "ref": null,
+    "stage": "current",
+    "text": "Teleportation witnesses showed every entangled state yields nonclassical teleportation data, though not necessarily higher average fidelity.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A criterion deciding which states beat 2/(d+1) after optimal LOCC preprocessing would settle the fidelity-based version of the question."
+ },
+ "classical-communication-cost": {
+  "overview": "Teleportation transmits a quantum state using shared entanglement plus a classical message, and the classical message is what makes it consistent with relativity. Two bits per qubit are sufficient and necessary for unknown states. Knowing where this cost can be reduced, for example for known states, defines the classical-communication budget of quantum networks.",
+  "steps": [
+   {
+    "year": 1992,
+    "paper": "bennett-wiesner1992",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Superdense coding showed one qubit plus an ebit carries two classical bits, the dual of teleportation.",
+    "status": "open"
+   },
+   {
+    "year": 1993,
+    "paper": "bbcjpw1993",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bennett et al. showed two classical bits and one ebit suffice to teleport a qubit, and argued fewer would violate causality.",
+    "status": "established"
+   },
+   {
+    "year": 1996,
+    "paper": "bdsw1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Bennett, DiVincenzo, Smolin and Wootters showed two-way classical communication can distil more entanglement than one-way for noisy resources, sharpening the role of classical messages.",
+    "status": "established"
+   },
+   {
+    "year": 2000,
+    "paper": "lo2000",
+    "ref": null,
+    "stage": "development",
+    "text": "Lo showed that for some ensembles of known states, remote preparation needs less classical communication than teleportation.",
+    "status": "established"
+   },
+   {
+    "year": 2001,
+    "paper": "bennett2001rsp",
+    "ref": null,
+    "stage": "current",
+    "text": "Remote state preparation was shown to approach one classical bit per qubit for known states given extra entanglement, half the teleportation cost.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Tight resource trade-offs for approximate teleportation and for network protocols with shared classical side channels would complete the picture."
+ },
+ "entanglement-purification": {
+  "overview": "Teleportation is perfect only with a maximally entangled resource, but real channels deliver noisy pairs. Purification turns many noisy pairs into fewer good ones using local operations and classical messages, restoring faithful teleportation. It is a core building block of quantum repeaters.",
+  "steps": [
+   {
+    "year": 1996,
+    "paper": "bennett1996purif",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bennett and colleagues introduced recurrence and hashing purification and showed it enables faithful teleportation through noisy channels.",
+    "status": "established"
+   },
+   {
+    "year": 1996,
+    "paper": "deutsch1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Deutsch et al. gave an improved recurrence protocol with faster convergence.",
+    "status": "established"
+   },
+   {
+    "year": 2001,
+    "paper": "pan2001purif",
+    "ref": null,
+    "stage": "development",
+    "text": "Pan and colleagues proposed a linear-optics purification scheme using polarising beam splitters instead of CNOT gates.",
+    "status": "established"
+   },
+   {
+    "year": 2003,
+    "paper": "pan2003purif",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Linear-optics purification of mixed photonic states was demonstrated, raising fidelity from 75% to about 92%.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "kalb2017",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Entanglement distillation between two solid-state network nodes was demonstrated with a nuclear-spin memory.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Repeated, memory-assisted purification across several links at useful rates would move the node from demonstration to network practice."
+ },
+ "linear-optics-bsm-limit": {
+  "overview": "Photonic teleportation needs a Bell-state measurement, and the simplest tools are beam splitters and detectors. These can identify only two of the four Bell states, capping success at 50%. The no-go result explains why photonic teleportation is probabilistic and drives the search for ancilla-assisted and nonlinear alternatives.",
+  "steps": [
+   {
+    "year": 1995,
+    "paper": "braunstein-mann1995",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Braunstein and Mann proposed the beam-splitter Bell analyser that identifies two of four Bell states.",
+    "status": "open"
+   },
+   {
+    "year": 1997,
+    "paper": "bouwmeester1997",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The first photonic teleportation used such a partial Bell measurement, succeeding for one Bell state.",
+    "status": "open"
+   },
+   {
+    "year": 1999,
+    "paper": "lutkenhaus1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Lütkenhaus, Calsamiglia and Suominen proved that a never-failing linear-optics Bell measurement is impossible.",
+    "status": "refuted"
+   },
+   {
+    "year": 1999,
+    "paper": "vaidman-yoran1999",
+    "ref": null,
+    "stage": "development",
+    "text": "Vaidman and Yoran independently analysed limits on reliable Bell measurement with linear elements.",
+    "status": "refuted"
+   },
+   {
+    "year": 2001,
+    "paper": "calsamiglia2001",
+    "ref": null,
+    "stage": "development",
+    "text": "Calsamiglia and Lütkenhaus proved the maximum success probability is 1/2 without auxiliary photons.",
+    "status": "refuted"
+   },
+   {
+    "year": 2001,
+    "paper": "kim2001",
+    "ref": null,
+    "stage": "current",
+    "text": "A complete Bell measurement was demonstrated with nonlinear optics, at very low efficiency.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "The no-go is settled; the node would only change if efficient photon-photon nonlinearities made complete measurements practical."
+ },
+ "ancilla-assisted-bsm": {
+  "overview": "The 50% bound for linear-optical Bell measurements assumes no extra photons. Ancilla photons and photon-number-resolving detectors lift it, in principle to near certainty. This matters for teleportation, entanglement swapping and fusion-based photonic computing, where Bell-measurement success sets overhead.",
+  "steps": [
+   {
+    "year": 2001,
+    "paper": "calsamiglia2001",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The 50% bound was proved only for linear optics without auxiliary photons, leaving room for ancillas.",
+    "status": "open"
+   },
+   {
+    "year": 2011,
+    "paper": "grice2011",
+    "ref": null,
+    "stage": "origin",
+    "text": "Grice showed that 2^N - 2 entangled ancilla photons raise success to 1 - 1/2^N.",
+    "status": "partial"
+   },
+   {
+    "year": 2014,
+    "paper": "ewert-vanloock2014",
+    "ref": null,
+    "stage": "development",
+    "text": "Ewert and van Loock reached 3/4 using only unentangled single-photon ancillae and static linear optics.",
+    "status": "partial"
+   },
+   {
+    "year": 2018,
+    "paper": "olivo2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Olivo and Grosshans derived upper bounds for ancilla-assisted schemes and found Grice's scheme optimal in its class.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "bayerbach2023",
+    "ref": null,
+    "stage": "evidence",
+    "text": "An ancilla-assisted Bell measurement was demonstrated at (57.9 ± 1.4)%, above 50% for the first time.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A demonstration at or above 75% with heralded, loss-tolerant operation inside a teleportation or fusion protocol would make the advantage practical."
+ },
+ "klm-teleportation": {
+  "overview": "The 50% limit seemed to rule out scalable photonic computing. KLM showed that teleportation with suitable entangled ancillas makes gates succeed with probability approaching one, turning measurement-induced nonlinearity into a scalable resource. The idea of teleporting gates through offline-prepared states underlies modern photonic architectures.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "gottesman-chuang1999",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Gottesman and Chuang showed that gates can be applied by teleportation through prepared states.",
+    "status": "open"
+   },
+   {
+    "year": 2001,
+    "paper": "klm2001",
+    "ref": null,
+    "stage": "origin",
+    "text": "KLM showed linear-optics teleportation succeeding with probability n/(n+1), enabling efficient computation.",
+    "status": "established"
+   },
+   {
+    "year": 2002,
+    "paper": "franson2002",
+    "ref": null,
+    "stage": "development",
+    "text": "Franson and colleagues improved the error scaling of teleported linear-optics gates to 1/n^2.",
+    "status": "established"
+   },
+   {
+    "year": 2005,
+    "paper": "browne2005",
+    "ref": null,
+    "stage": "development",
+    "text": "Fusion gates reduced resource costs drastically by using partial Bell measurements on cluster states.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "okamoto2011",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A KLM controlled-NOT circuit was demonstrated with heralding.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Experimental teleported gates with success well above 50% and low error, inside a fault-tolerant photonic architecture, would complete the programme."
+ },
+ "bound-entanglement-limit": {
+  "overview": "Bound entangled states are entangled yet cannot be distilled into EPR pairs. The natural question is whether they can still teleport better than classical means. They cannot on their own, which makes them the clearest example of entanglement that is useless for standard teleportation.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "horodecki1998bound",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The Horodeckis discovered bound entangled states with positive partial transpose.",
+    "status": "open"
+   },
+   {
+    "year": 1999,
+    "paper": "linden-popescu1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Linden and Popescu showed some bound entangled states cannot beat the classical teleportation fidelity.",
+    "status": "partial"
+   },
+   {
+    "year": 1999,
+    "paper": "horodecki1999",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The general fidelity-singlet fraction relation proved no bound entangled state beats 2/(d+1).",
+    "status": "refuted"
+   },
+   {
+    "year": 1999,
+    "paper": "horodecki1999act",
+    "ref": null,
+    "stage": "development",
+    "text": "Bound entanglement was shown to enhance conclusive teleportation of other states, an activation effect.",
+    "status": "refuted"
+   },
+   {
+    "year": 2006,
+    "paper": "masanes2006",
+    "ref": null,
+    "stage": "current",
+    "text": "Masanes proved every entangled state, including bound entangled ones, can enhance some other state's conclusive teleportation fidelity.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "The no-go is settled; progress would come from quantifying activation gains and resolving the NPT bound entanglement question."
+ },
+ "plob-bound": {
+  "overview": "Photon loss in fibre grows exponentially with distance, and without repeaters it sets a hard ceiling on how much entanglement or key a link can carry. The PLOB bound gives that ceiling exactly for the pure-loss channel. Teleportation-based repeaters exist precisely to beat it.",
+  "steps": [
+   {
+    "year": 2014,
+    "paper": "takeoka2014",
+    "ref": null,
+    "stage": "origin",
+    "text": "Takeoka, Guha and Wilde proved a rate-loss upper bound for any point-to-point QKD protocol.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "pirandola2017",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Pirandola and colleagues established the exact repeaterless capacity -log2(1-η) of the pure-loss channel.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "wtb2017",
+    "ref": null,
+    "stage": "development",
+    "text": "Wilde, Tomamichel and Berta gave strong-converse bounds for private communication over such channels.",
+    "status": "established"
+   },
+   {
+    "year": 2018,
+    "paper": "lucamarini2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Twin-field QKD was proposed with rate scaling as the square root of η, able to exceed the bound using an untrusted relay.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "minder2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Twin-field QKD exceeded the repeaterless secret-key capacity experimentally.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "bhaskar2020",
+    "ref": null,
+    "stage": "current",
+    "text": "A quantum memory raised a communication rate above the loss-equivalent direct-transmission bound.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A teleportation or entanglement-distribution rate exceeding the PLOB bound over real long-distance fibre with memories would be the decisive milestone."
+ },
+ "teleportation-stretching": {
+  "overview": "Teleportation can be used not only to send states but as a mathematical tool: some channels behave exactly like teleportation through a fixed noisy state. This lets any adaptive protocol over the channel be rewritten as operations on copies of that state, yielding upper bounds on capacities. It is the key step behind the repeaterless bound.",
+  "steps": [
+   {
+    "year": 1996,
+    "paper": "bdsw1996",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bennett et al. showed teleportation through a noisy state simulates certain channels, linking assisted capacities to distillable entanglement.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "pirandola2017",
+    "ref": null,
+    "stage": "development",
+    "text": "Teleportation stretching was introduced for general teleportation-covariant channels and used to derive the PLOB bound.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "wtb2017",
+    "ref": null,
+    "stage": "development",
+    "text": "Converse bounds for private communication exploiting teleportation simulation were sharpened to strong-converse form.",
+    "status": "established"
+   },
+   {
+    "year": 2018,
+    "paper": "pirandola2018qst",
+    "ref": null,
+    "stage": "development",
+    "text": "A detailed theory of channel simulation addressed bosonic channels via asymptotic simulation with energy-constrained resources.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "pirandola2019npj",
+    "ref": null,
+    "stage": "current",
+    "text": "Port-based teleportation was used to simulate arbitrary finite-dimensional channels, extending stretching beyond covariant channels at a cost in tightness.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Tight simulation-based bounds for non-covariant channels would extend the method to all practically relevant noise models."
+ },
+ "programmable-processor-no-go": {
+  "overview": "A programmable processor would store an operation in a quantum state and apply it on demand. The no-programming theorem forbids doing this exactly with finite resources. Teleportation, particularly port-based teleportation, provides the best known approximate and probabilistic workarounds.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": "nielsen-chuang1997",
+    "ref": null,
+    "stage": "origin",
+    "text": "Nielsen and Chuang proved the no-programming theorem and gave a probabilistic teleportation-based processor.",
+    "status": "refuted"
+   },
+   {
+    "year": 2002,
+    "paper": "vidal2002",
+    "ref": null,
+    "stage": "development",
+    "text": "Vidal, Masanes and Cirac gave stochastic programmable gates with success approaching one as the program grows.",
+    "status": "refuted"
+   },
+   {
+    "year": 2008,
+    "paper": "ishizaka2008",
+    "ref": null,
+    "stage": "development",
+    "text": "Port-based teleportation was introduced as an approximate universal programmable processor.",
+    "status": "refuted"
+   },
+   {
+    "year": 2019,
+    "paper": "kubicki2019",
+    "ref": null,
+    "stage": "development",
+    "text": "Quantitative no-programming bounds were improved exponentially using Banach-space methods.",
+    "status": "refuted"
+   },
+   {
+    "year": 2020,
+    "paper": "yang2020",
+    "ref": null,
+    "stage": "current",
+    "text": "Optimal program cost for approximate unitary programming was identified at small error.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "Matching upper and lower bounds on program size across all error regimes and dimensions would complete the quantitative theory."
+ },
+ "pbt-convergence": {
+  "overview": "Port-based teleportation avoids correction operations by delivering the state to one of N ports, at the cost of being approximate. How quickly it approaches perfect teleportation determines its usefulness for programmable processors, non-local computation and channel simulation. Exact scaling results were obtained over 2008 to 2021.",
+  "steps": [
+   {
+    "year": 2008,
+    "paper": "ishizaka2008",
+    "ref": null,
+    "stage": "origin",
+    "text": "Ishizaka and Hiroshima introduced port-based teleportation and showed fidelity approaches one as N grows.",
+    "status": "partial"
+   },
+   {
+    "year": 2009,
+    "paper": "ishizaka2009",
+    "ref": null,
+    "stage": "development",
+    "text": "Detailed qubit analysis gave fidelities and success probabilities for deterministic and probabilistic variants.",
+    "status": "partial"
+   },
+   {
+    "year": 2011,
+    "paper": "beigi-konig2011",
+    "ref": null,
+    "stage": "development",
+    "text": "Beigi and König used PBT for instantaneous non-local computation, motivating precise resource scaling.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "studzinski2017",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Studziński et al. obtained performance formulas in arbitrary dimension.",
+    "status": "partial"
+   },
+   {
+    "year": 2018,
+    "paper": "mozrzymas2018",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Jointly optimised PBT was characterised through the teleportation matrix.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "christandl2021",
+    "ref": null,
+    "stage": "current",
+    "text": "Optimal deterministic fidelity was shown to scale as 1 - Θ(1/N^2) for fixed dimension.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Exact asymptotics in the joint limit of large dimension and port number, plus efficient circuits, would settle the node."
+ },
+ "cv-finite-squeezing": {
+  "overview": "Continuous-variable teleportation uses squeezed-light entanglement, and the ideal EPR state needs infinite squeezing. With finite squeezing the output carries added noise, capping fidelity. This limit sets hardware requirements for CV teleportation and motivates non-Gaussian improvements.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "braunstein-kimble1998",
+    "ref": null,
+    "stage": "origin",
+    "text": "Braunstein and Kimble derived the finite-squeezing fidelity limit for coherent states.",
+    "status": "established"
+   },
+   {
+    "year": 1998,
+    "paper": "furusawa1998",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The first experiment achieved 0.58 ± 0.02 with modest squeezing.",
+    "status": "established"
+   },
+   {
+    "year": 2000,
+    "paper": "opatrny2000",
+    "ref": null,
+    "stage": "development",
+    "text": "Photon subtraction was proposed to improve fidelity at fixed squeezing.",
+    "status": "established"
+   },
+   {
+    "year": 2005,
+    "paper": "takei2005",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Fidelity of 0.70 ± 0.02 surpassed the no-cloning limit.",
+    "status": "established"
+   },
+   {
+    "year": 2008,
+    "paper": "yukawa2008",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Fidelity reached 0.83 ± 0.01 with about 6 dB squeezing.",
+    "status": "established"
+   },
+   {
+    "year": 2016,
+    "paper": "vahlbruch2016",
+    "ref": null,
+    "stage": "current",
+    "text": "15 dB squeezing was detected, implying high fidelities are possible if losses can be controlled.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A CV teleportation above 0.9 fidelity using record squeezing would show the limit can be pushed close to its ideal value."
+ },
+ "entanglement-swapping": {
+  "overview": "Entanglement swapping applies teleportation to a particle that is itself entangled, so the entanglement is transferred to a particle that never interacted with its new partner. It is the operation that joins short entangled links into long ones, and is therefore the basic step of every repeater and multi-node teleportation scheme.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": null,
+    "ref": {
+     "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+     "authors": "Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters",
+     "venue": "Phys. Rev. Lett. 70, 1895 (1993)",
+     "year": 1993,
+     "url": "https://doi.org/10.1103/PhysRevLett.70.1895"
+    },
+    "stage": "precursor",
+    "text": "The teleportation paper already noted that teleporting one member of an entangled pair transfers its entanglement to the receiver.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1993,
+    "paper": "zukowski1993",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zukowski, Zeilinger, Horne and Ekert proposed swapping explicitly as a way to obtain event-ready entangled pairs heralded by a Bell measurement.",
+    "status": "conjectured"
+   },
+   {
+    "year": 1998,
+    "paper": "pan1998",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Pan et al. demonstrated swapping with two pulsed down-conversion pairs, entangling photons that had never interacted.",
+    "status": "established"
+   },
+   {
+    "year": 2021,
+    "paper": "pompili2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Pompili et al. performed heralded entanglement swapping on the middle node of a three-node NV-centre network with memory storage.",
+    "status": "established"
+   },
+   {
+    "year": 2022,
+    "paper": "hermans2022",
+    "ref": null,
+    "stage": "current",
+    "text": "Hermans et al. used swapping on the middle node to build a teleporter between non-neighbouring nodes, connecting swapping directly to network teleportation.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Repeated swapping across several memory nodes with end-to-end fidelity above useful thresholds, at rates exceeding direct transmission, would move the frontier."
+ },
+ "quantum-repeater": {
+  "overview": "Direct transmission of photons through fibre fails exponentially with distance, and no-cloning forbids classical amplification. Quantum repeaters divide the channel into short entangled links, purify them, and join them with entanglement swapping, so that teleportation can then move a state end to end. The concept is proven; a working long-distance repeater is not.",
+  "steps": [
+   {
+    "year": 1998,
+    "paper": "briegel1998",
+    "ref": null,
+    "stage": "origin",
+    "text": "Briegel et al. introduced the nested purification and swapping repeater with polynomial scaling in distance.",
+    "status": "established"
+   },
+   {
+    "year": 2001,
+    "paper": "dlcz2001",
+    "ref": null,
+    "stage": "development",
+    "text": "DLCZ proposed heralded entanglement between atomic ensembles and linear-optics swapping, making repeaters look experimentally approachable.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": null,
+    "ref": {
+     "title": "Fundamental limits of repeaterless quantum communications",
+     "authors": "Pirandola, Laurenza, Ottaviani, Banchi",
+     "venue": "Nat. Commun. 8, 15043 (2017)",
+     "year": 2017,
+     "url": "https://doi.org/10.1038/ncomms15043"
+    },
+    "stage": "development",
+    "text": "Pirandola et al. derived the repeaterless rate-loss bound, giving a clear benchmark that a genuine repeater node must beat.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "bhaskar2020",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Bhaskar et al. used a single solid-state memory to beat loss-equivalent direct transmission in MDI-QKD by about a factor of four.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "langenfeld2021",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Langenfeld et al. showed an atom-cavity repeater node whose key rate scales with the square root of direct transmission.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A chain of two or more repeater nodes over deployed fibre that beats the repeaterless bound end to end would settle the practical question."
+ },
+ "free-space-teleportation": {
+  "overview": "Free-space channels have low absorption compared with fibre, which made them the first route to teleportation beyond about 100 km. The 2012 experiments also developed the pointing, tracking and synchronisation techniques that were then carried onto a satellite.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": null,
+    "ref": {
+     "title": "Experimental quantum teleportation",
+     "authors": "Bouwmeester, Pan, Mattle, Eibl, Weinfurter, Zeilinger",
+     "venue": "Nature 390, 575 (1997)",
+     "year": 1997,
+     "url": "https://doi.org/10.1038/37539"
+    },
+    "stage": "precursor",
+    "text": "The first photonic teleportation experiments worked over table-top distances.",
+    "status": "established"
+   },
+   {
+    "year": 2012,
+    "paper": "yin2012",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Yin et al. teleported six input states over 97 km of free space with 80.4% average fidelity.",
+    "status": "established"
+   },
+   {
+    "year": 2012,
+    "paper": "ma2012",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Ma et al. teleported over 143 km with active feed-forward of the Bell-measurement outcome, a requirement for using teleported states.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "ren2017",
+    "ref": null,
+    "stage": "development",
+    "text": "The techniques were applied to a ground-to-satellite up-link reaching 1400 km.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Further progress would come from daylight operation or teleportation into a stored memory at the end of a long free-space link."
+ },
+ "satellite-teleportation": {
+  "overview": "Most of a satellite link passes through near-vacuum, so loss grows much more slowly with ground distance than in fibre. The Micius experiments showed that teleportation and entanglement distribution work on orbital scales, a prerequisite for a global quantum internet.",
+  "steps": [
+   {
+    "year": 2012,
+    "paper": "yin2012",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Long free-space teleportation over 97 km demonstrated the tracking and loss tolerance needed for space links.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "yin2017sat",
+    "ref": null,
+    "stage": "development",
+    "text": "Micius distributed entanglement to two ground stations 1203 km apart, violating a Bell inequality.",
+    "status": "established"
+   },
+   {
+    "year": 2017,
+    "paper": "ren2017",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Ren et al. teleported qubits from ground to satellite over up to 1400 km with fidelity 0.80.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Satellite-assisted teleportation between two distant ground memories would move this node toward network use."
+ },
+ "metropolitan-fibre-teleportation": {
+  "overview": "Real fibre networks add polarisation drift, timing jitter and separated stations to the laboratory problem. Field tests in Calgary, Hefei and the Fermilab testbeds showed that teleportation works over tens of kilometres of installed telecom fibre with independent sources and active feed-forward.",
+  "steps": [
+   {
+    "year": 2016,
+    "paper": "valivarthi2016",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Valivarthi et al. teleported in the Calgary network with both Bell-measurement photons having travelled kilometres, extending distance from 818 m to 6.2 km.",
+    "status": "established"
+   },
+   {
+    "year": 2016,
+    "paper": "sun2016",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Sun et al. teleported over 30 km of fibre with independent sources and prior entanglement distribution, reaching 0.85 state fidelity.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "valivarthi2020",
+    "ref": null,
+    "stage": "development",
+    "text": "Valivarthi et al. built reproducible fibre-coupled systems with at least 90% fidelity at 1536.5 nm.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "knaut2024",
+    "ref": null,
+    "stage": "current",
+    "text": "Knaut et al. entangled two memory nodes over 35 km of deployed Boston fibre, pointing toward memory-based metropolitan teleportation.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Teleportation into a long-lived memory across deployed metropolitan fibre, with feed-forward, would be the next milestone."
+ },
+ "coexistence-teleportation": {
+  "overview": "Dedicated dark fibre is expensive, so sharing fibre with classical traffic would make quantum networks easier to deploy. The difficulty is spontaneous Raman scattering from strong classical light, which swamps single photons. A recent experiment reports that careful wavelength allocation and filtering preserve teleportation fidelity.",
+  "steps": [
+   {
+    "year": 2016,
+    "paper": "sun2016",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Field teleportation used dedicated fibres free of classical traffic.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "valivarthi2020",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Telecom-wavelength teleportation systems compatible with deployed networks reached at least 90% fidelity.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "thomas2024",
+    "ref": null,
+    "stage": "origin",
+    "text": "Thomas et al. teleported alongside 400 Gbps classical traffic over 30.2 km with about 90% fidelity.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Independent replication in a live operator network with realistic multi-channel traffic would establish the claim."
+ },
+ "network-node-teleportation": {
+  "overview": "In a network, the sender and receiver are usually not directly connected. Teleporting between non-neighbours requires remote entanglement on two links, swapping at an intermediate node and storage while waiting, all at sufficient fidelity. The Delft experiment showed this full chain for the first time.",
+  "steps": [
+   {
+    "year": 2014,
+    "paper": null,
+    "ref": {
+     "title": "Unconditional quantum teleportation between distant solid-state quantum bits",
+     "authors": "Pfaff, Hensen, Bernien et al.",
+     "venue": "Science 345, 532 (2014)",
+     "year": 2014,
+     "url": "https://doi.org/10.1126/science.1253512"
+    },
+    "stage": "precursor",
+    "text": "Pfaff et al. teleported unconditionally between two NV-centre nodes 3 m apart.",
+    "status": "established"
+   },
+   {
+    "year": 2021,
+    "paper": "pompili2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Pompili et al. built the three-node network and demonstrated entanglement swapping with memory storage.",
+    "status": "established"
+   },
+   {
+    "year": 2022,
+    "paper": "hermans2022",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Hermans et al. teleported between non-neighbouring nodes with fidelity 0.702(11).",
+    "status": "established"
+   }
+  ],
+  "outlook": "Teleportation across a multi-node network separated by kilometres, with higher rate, would move this node forward."
+ },
+ "memory-assisted-advantage": {
+  "overview": "The repeaterless bound limits the rate of any point-to-point protocol without intermediate nodes. A memory at a middle node lets each half of the link succeed independently, so the rate scales with the square root of total transmission. Showing this advantage experimentally is the first test of whether repeater hardware actually helps.",
+  "steps": [
+   {
+    "year": 2017,
+    "paper": null,
+    "ref": {
+     "title": "Fundamental limits of repeaterless quantum communications",
+     "authors": "Pirandola, Laurenza, Ottaviani, Banchi",
+     "venue": "Nat. Commun. 8, 15043 (2017)",
+     "year": 2017,
+     "url": "https://doi.org/10.1038/ncomms15043"
+    },
+    "stage": "precursor",
+    "text": "Pirandola et al. set the repeaterless rate-loss bound that any repeater must beat.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "bhaskar2020",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Bhaskar et al. reported a memory-enhanced rate exceeding loss-equivalent direct transmission.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "langenfeld2021",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Langenfeld et al. showed square-root scaling with two atoms in a cavity.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "knaut2024",
+    "ref": null,
+    "stage": "current",
+    "text": "Knaut et al. moved silicon-vacancy memory nodes onto 35 km of deployed fibre.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "An end-to-end rate above the PLOB bound over long deployed fibre, including all overheads, would make this node established."
+ },
+ "all-photonic-repeater": {
+  "overview": "Memories are the hardest part of conventional repeaters. All-photonic repeaters replace storage with large photonic graph states, so a Bell measurement can be retried across many parallel branches. They rely on efficient photon sources and near-deterministic Bell measurements, linking repeaters to photonic computing hardware.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "azuma2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Azuma et al. proposed all-photonic repeaters based on repeater graph states with polynomial scaling.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2019,
+    "paper": "li2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Li et al. realised a simplified all-photonic repeater with a GHZ state in a 2x2 parallel configuration.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "bartolucci2023",
+    "ref": null,
+    "stage": "development",
+    "text": "Fusion-based architectures developed tools for loss-tolerant fusion of photonic resource states relevant to the same hardware.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "An all-photonic repeater segment that outperforms the corresponding direct-transmission rate would establish this node."
+ },
+ "quantum-internet-vision": {
+  "overview": "A quantum internet would distribute entanglement on demand, so that teleportation can move quantum states between any two users. It would support secure communication, distributed computing and sensing. Its feasibility depends on repeaters, memories and control software, all still in development.",
+  "steps": [
+   {
+    "year": 2008,
+    "paper": "kimble2008",
+    "ref": null,
+    "stage": "origin",
+    "text": "Kimble described a quantum internet based on light-matter interfaces, entanglement distribution and teleportation.",
+    "status": "open"
+   },
+   {
+    "year": 2017,
+    "paper": "ren2017",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Satellite teleportation over 1400 km showed that global distances are reachable for single links.",
+    "status": "open"
+   },
+   {
+    "year": 2018,
+    "paper": "wehner2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Wehner et al. proposed a staged roadmap with defined functionality at each stage.",
+    "status": "open"
+   },
+   {
+    "year": 2022,
+    "paper": "hermans2022",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Teleportation between non-neighbouring nodes showed the elementary multi-node operation.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A metropolitan-scale network that teleports on demand between memory nodes via a repeater would show the vision is practical."
+ },
+ "gate-teleportation": {
+  "overview": "Gate teleportation moves the hard part of a gate into the offline preparation of an entangled resource state, which can be checked before use. Teleportation then applies the gate with only Bell measurements and simple corrections. It is the bridge between teleportation as communication and teleportation as computation.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": null,
+    "ref": {
+     "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+     "authors": "Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters",
+     "venue": "Phys. Rev. Lett. 70, 1895 (1993)",
+     "year": 1993,
+     "url": "https://doi.org/10.1103/PhysRevLett.70.1895"
+    },
+    "stage": "precursor",
+    "text": "Standard teleportation showed that a state can be moved using entanglement, a Bell measurement and Pauli corrections.",
+    "status": "established"
+   },
+   {
+    "year": 1999,
+    "paper": "gottesman-chuang1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Gottesman and Chuang showed teleportation through gate-modified resources is a universal computational primitive.",
+    "status": "established"
+   },
+   {
+    "year": 2001,
+    "paper": null,
+    "ref": {
+     "title": "A scheme for efficient quantum computation with linear optics",
+     "authors": "Knill, Laflamme, Milburn",
+     "venue": "Nature 409, 46 (2001)",
+     "year": 2001,
+     "url": "https://doi.org/10.1038/35051009"
+    },
+    "stage": "development",
+    "text": "Knill, Laflamme and Milburn used gate teleportation to make linear-optics computation near-deterministic.",
+    "status": "established"
+   },
+   {
+    "year": 2005,
+    "paper": "knill2005",
+    "ref": null,
+    "stage": "development",
+    "text": "Knill built a fault-tolerant architecture around teleportation-based error correction with verified resource states.",
+    "status": "established"
+   },
+   {
+    "year": 2018,
+    "paper": "chou2018",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Chou et al. realised deterministic gate teleportation between logical qubits in superconducting cavities.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Resource-efficient constructions that lower the overhead of teleported non-Clifford gates in a fault-tolerant setting would advance the node."
+ },
+ "measurement-based-qc": {
+  "overview": "Measurement-based computation separates entangling resources from computation: first prepare a large entangled state, then compute by measuring. Each measurement teleports the logical information one step along the cluster while applying a gate, so teleportation is the engine of the model. It is the natural model for photonic hardware.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "gottesman-chuang1999",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Gate teleportation showed computation can be driven by measurements on entangled resources.",
+    "status": "established"
+   },
+   {
+    "year": 2001,
+    "paper": "raussendorf-briegel2001",
+    "ref": null,
+    "stage": "origin",
+    "text": "Raussendorf and Briegel introduced the one-way computer on cluster states.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "nielsen2004cluster",
+    "ref": null,
+    "stage": "development",
+    "text": "Nielsen showed clusters can be built efficiently with probabilistic linear-optics gates.",
+    "status": "established"
+   },
+   {
+    "year": 2023,
+    "paper": "bartolucci2023",
+    "ref": null,
+    "stage": "development",
+    "text": "Fusion-based computation reorganised photonic measurement-based computing around small resource states and fusions.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Fault-tolerant measurement-based computation on a large photonic cluster would mark the next step."
+ },
+ "magic-state-injection": {
+  "overview": "Most error-correcting codes provide cheap Clifford gates but no fault-tolerant non-Clifford gate. Magic-state injection solves this by preparing a special state, purifying it, and teleporting it into the computation to apply the missing gate. It is one of the main uses of teleportation inside a quantum computer.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "gottesman-chuang1999",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Gate teleportation showed that resource states can supply gates via teleportation.",
+    "status": "established"
+   },
+   {
+    "year": 2005,
+    "paper": "bravyi-kitaev2005",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bravyi and Kitaev introduced magic-state distillation with explicit thresholds.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": null,
+    "ref": {
+     "title": "A game of surface codes: large-scale quantum computing with lattice surgery",
+     "authors": "Litinski",
+     "venue": "Quantum 3, 128 (2019)",
+     "year": 2019,
+     "url": "https://doi.org/10.22331/q-2019-03-05-128"
+    },
+    "stage": "development",
+    "text": "Litinski's lattice-surgery layouts made magic-state consumption the central cost in surface-code resource estimates.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "gupta2024magic",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Gupta et al. encoded a magic state with fidelity beyond the best physical magic state.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Demonstrated distillation of encoded magic states with logical error below the input, followed by injection, would advance the node."
+ },
+ "teleported-gate-experiments": {
+  "overview": "Modular architectures need two-qubit gates between qubits that cannot interact directly. Gate teleportation supplies these using shared entanglement, local operations and classical feed-forward. Experiments in superconducting cavities and trapped ions have shown deterministic teleported gates, recently across an optical network link.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "gottesman-chuang1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Gottesman and Chuang proposed teleporting gates using entanglement and local operations.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2018,
+    "paper": "chou2018",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Chou et al. teleported a CNOT deterministically between logical cavity qubits.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "wan2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Wan et al. teleported a CNOT between separated trap zones with fidelity 0.845-0.872.",
+    "status": "established"
+   },
+   {
+    "year": 2025,
+    "paper": "main2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Main et al. teleported gates between photonically linked ion modules and ran a distributed algorithm.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Teleported gates between modules at fidelities and rates comparable to local gates would make modular computing competitive."
+ },
+ "logical-qubit-teleportation": {
+  "overview": "Fault-tolerant computers will teleport logical qubits for error correction, gate injection and communication between code patches. Doing so requires encoded Bell pairs, logical Bell measurements and corrections decoded in real time. Recent trapped-ion results claim the first fault-tolerant logical teleportation.",
+  "steps": [
+   {
+    "year": 2005,
+    "paper": "knill2005",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Knill proposed error correction performed by teleportation through encoded resource states.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2018,
+    "paper": "chou2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Chou et al. teleported a gate between bosonically encoded qubits, showing teleportation on encoded information.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "ryan-anderson2024",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Ryan-Anderson et al. teleported a Steane-code logical qubit fault-tolerantly with process fidelity up to 0.975.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Logical teleportation with larger-distance codes, or between separate modules, with fidelity above physical teleportation, would confirm this node."
+ },
+ "fusion-based-qc": {
+  "overview": "Fusion is a Bell-state measurement used to stitch resource states together, so fusion-based computation is teleportation-driven measurement-based computing tailored to photons. Its appeal is that only small resource states and shallow operations are needed, with fusion failures absorbed by the code. Whether the loss thresholds can be met in hardware is the open question.",
+  "steps": [
+   {
+    "year": 2001,
+    "paper": null,
+    "ref": {
+     "title": "A scheme for efficient quantum computation with linear optics",
+     "authors": "Knill, Laflamme, Milburn",
+     "venue": "Nature 409, 46 (2001)",
+     "year": 2001,
+     "url": "https://doi.org/10.1038/35051009"
+    },
+    "stage": "precursor",
+    "text": "KLM showed linear optics can compute efficiently using teleportation with probabilistic Bell measurements.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "nielsen2004cluster",
+    "ref": null,
+    "stage": "development",
+    "text": "Nielsen showed clusters can be grown with probabilistic fusion-like gates.",
+    "status": "established"
+   },
+   {
+    "year": 2023,
+    "paper": "bartolucci2023",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bartolucci et al. formalised fusion-based quantum computation with stabilizer tools and loss thresholds.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Demonstration of a small fault-tolerant fusion network with logical error suppression would test the claim."
+ },
+ "wormhole-teleportation": {
+  "overview": "In holography, two entangled black holes are joined by a wormhole, and coupling them can make the wormhole traversable. On the quantum side, this is a teleportation protocol in a strongly scrambling system. Experiments aim to observe this protocol on quantum hardware, but whether small simulations say anything about gravity is contested.",
+  "steps": [
+   {
+    "year": 2017,
+    "paper": "gao-jafferis-wall2017",
+    "ref": null,
+    "stage": "origin",
+    "text": "Gao, Jafferis and Wall showed a double-trace coupling renders a wormhole traversable, suggesting a teleportation interpretation.",
+    "status": "established"
+   },
+   {
+    "year": 2022,
+    "paper": "jafferis2022",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Jafferis et al. reported wormhole-dynamics signatures from a learned teleportation Hamiltonian on Sycamore.",
+    "status": "claimed"
+   },
+   {
+    "year": 2023,
+    "paper": "brown2023wormhole",
+    "ref": null,
+    "stage": "development",
+    "text": "Brown et al. developed teleportation by size winding as the mechanism and proposed laboratory tests.",
+    "status": "established"
+   },
+   {
+    "year": 2023,
+    "paper": "kobrin2023",
+    "ref": null,
+    "stage": "setback",
+    "text": "Kobrin, Schuster and Yao argued the signals are generic for small commuting models and do not show gravitational dynamics.",
+    "status": "claimed"
+   },
+   {
+    "year": 2023,
+    "paper": "jafferis2023reply",
+    "ref": null,
+    "stage": "current",
+    "text": "The original authors replied that the critique agrees on size winding and scrambling and concerns counterfactual scenarios.",
+    "status": "claimed"
+   },
+   {
+    "year": 2025,
+    "paper": "jafferis2022",
+    "ref": null,
+    "stage": "current",
+    "text": "A published author correction clarified that a Fig. 3b caption refers to correlators averaged over all fermions.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Larger experiments with non-commuting Hamiltonians that show size winding and thermalisation for operators outside the training set would test the gravitational interpretation."
+ },
+ "energy-teleportation": {
+  "overview": "Quantum energy teleportation borrows the teleportation structure of local measurement, classical message and local correction, but the quantity activated is energy rather than a state. Energy does not travel through the channel; ground-state entanglement lets information unlock energy locally. It tests how entanglement, information and energy constraints interact.",
+  "steps": [
+   {
+    "year": 2008,
+    "paper": "hotta2008prd",
+    "ref": null,
+    "stage": "origin",
+    "text": "Hotta proposed energy extraction from local vacuum using a distant measurement outcome.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2008,
+    "paper": "hotta2008",
+    "ref": null,
+    "stage": "development",
+    "text": "Hotta extended the protocol to multiple users with secret keys.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2023,
+    "paper": "rodriguez-briones2023",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Rodríguez-Briones et al. reported local energy activation in NMR, presented as the first QET realisation.",
+    "status": "claimed"
+   },
+   {
+    "year": 2023,
+    "paper": "ikeda2023",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Ikeda reported QET on IBM superconducting processors with error mitigation.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Larger-system demonstrations with independent replication and full energy accounting, including measurement costs, would establish the node."
+ },
+ "postselected-ctc": {
+  "overview": "If teleportation always yielded the Bell outcome needing no correction, the output would equal the input before the input is fixed, mimicking a channel into the past. Post-selecting that outcome defines a model of time travel. It offers a testable alternative to Deutsch's fixed-point model, but only as a simulation.",
+  "steps": [
+   {
+    "year": 1991,
+    "paper": "deutsch1991ctc",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Deutsch proposed a self-consistent quantum model of closed timelike lines.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2011,
+    "paper": "svetlichny2011",
+    "ref": null,
+    "stage": "development",
+    "text": "Svetlichny compared Deutsch's model with time travel via post-selected teleportation.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2011,
+    "paper": "lloyd2011",
+    "ref": null,
+    "stage": "origin",
+    "text": "Lloyd et al. defined P-CTCs and tested the grandfather-paradox resolution in a photonic simulation.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A theoretical result showing which CTC model, if any, is consistent with quantum gravity would move this node."
+ },
+ "information-flow-interpretation": {
+  "overview": "Teleportation moves a continuum of state parameters with two classical bits and prior entanglement, which invites the question of how the information gets there. Answers range from nonlocal transfer via entanglement to fully local accounts in the Heisenberg picture. The debate clarifies what is meant by information transfer in quantum theory.",
+  "steps": [
+   {
+    "year": 1993,
+    "paper": null,
+    "ref": {
+     "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+     "authors": "Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters",
+     "venue": "Phys. Rev. Lett. 70, 1895 (1993)",
+     "year": 1993,
+     "url": "https://doi.org/10.1103/PhysRevLett.70.1895"
+    },
+    "stage": "precursor",
+    "text": "The original teleportation protocol required two classical bits plus a shared EPR pair.",
+    "status": "established"
+   },
+   {
+    "year": 2000,
+    "paper": "deutsch-hayden2000",
+    "ref": null,
+    "stage": "origin",
+    "text": "Deutsch and Hayden gave a local account in which information travels in the classical bits.",
+    "status": "open"
+   },
+   {
+    "year": 2005,
+    "paper": "timpson2005",
+    "ref": null,
+    "stage": "development",
+    "text": "Timpson argued the locality conclusion rests on interpretive assumptions.",
+    "status": "open"
+   },
+   {
+    "year": 2007,
+    "paper": "wallace-timpson2007",
+    "ref": null,
+    "stage": "development",
+    "text": "Wallace and Timpson showed the descriptors have a gauge freedom, weakening the claim.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A widely accepted criterion for when an account of information flow is physically meaningful would move this node."
+ }
+}

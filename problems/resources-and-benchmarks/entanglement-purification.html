@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purifying noisy resources for teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=entanglement-purification">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Resources &amp; benchmarks</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Resources &amp; benchmarks</div>
+<h1>Purifying noisy resources for teleportation</h1>
+<p class="claim">Many noisy entangled pairs can be purified by local operations and classical communication into fewer high-fidelity pairs, allowing faithful teleportation over noisy channels.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Teleportation is perfect only with a maximally entangled resource, but real channels deliver noisy pairs. Purification turns many noisy pairs into fewer good ones using local operations and classical messages, restoring faithful teleportation. It is a core building block of quantum repeaters.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Recurrence and hashing protocols distil nearly pure EPR pairs from noisy pairs whose singlet fraction exceeds 1/2. Linear-optics purification raised two pairs of fidelity 75% to one pair of about 92% (2003), and distillation between separate solid-state network nodes was shown in 2017. Purified pairs then teleport states faithfully.</p>
+<blockquote>One pair of fidelity 92% obtained from two pairs of 75% (Pan et al. 2003, abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1996</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Bennett and colleagues introduced recurrence and hashing purification and showed it enables faithful teleportation through noisy channels.</p>
+<div class="src">Bennett, Brassard, Popescu, Schumacher, Smolin, Wootters (1996). <a href="https://doi.org/10.1103/PhysRevLett.76.722" target="_blank" rel="noopener"><i>Purification of Noisy Entanglement and Faithful Teleportation via Noisy Channels</i></a>. Phys. Rev. Lett. 76, 722 (1996)</div>
+</div></li>
+<li>
+<div class="yr">1996</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Deutsch et al. gave an improved recurrence protocol with faster convergence.</p>
+<div class="src">Deutsch, Ekert, Jozsa, Macchiavello, Popescu, Sanpera (1996). <a href="https://doi.org/10.1103/PhysRevLett.77.2818" target="_blank" rel="noopener"><i>Quantum Privacy Amplification and the Security of Quantum Cryptography over Noisy Channels</i></a>. Phys. Rev. Lett. 77, 2818 (1996)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Pan and colleagues proposed a linear-optics purification scheme using polarising beam splitters instead of CNOT gates.</p>
+<div class="src">Pan, Simon, Brukner, Zeilinger (2001). <a href="https://doi.org/10.1038/35074041" target="_blank" rel="noopener"><i>Entanglement purification for quantum communication</i></a>. Nature 410, 1067 (2001)</div>
+</div></li>
+<li>
+<div class="yr">2003</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Linear-optics purification of mixed photonic states was demonstrated, raising fidelity from 75% to about 92%.</p>
+<div class="src">Pan, Gasparoni, Ursin, Weihs, Zeilinger (2003). <a href="https://doi.org/10.1038/nature01623" target="_blank" rel="noopener"><i>Experimental entanglement purification of arbitrary unknown states</i></a>. Nature 423, 417 (2003)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Entanglement distillation between two solid-state network nodes was demonstrated with a nuclear-spin memory.</p>
+<div class="src">Kalb, Reiserer, Humphreys et al. (2017). <a href="https://doi.org/10.1126/science.aan0070" target="_blank" rel="noopener"><i>Entanglement distillation between solid-state quantum network nodes</i></a>. Science 356, 928 (2017)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Purification yields at practical noise levels and rates, and its integration with memories and error correction in repeaters, remain far from what large networks need.</p>
+<p class="note"><span class="lbl">What would move it</span> Repeated, memory-assisted purification across several links at useful rates would move the node from demonstration to network practice.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Purification works in principle and in single-step demonstrations; effort should go to multi-round, memory-based purification at rate.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Demonstrate multi-round purification with memories</h3><span class=kind>Experiment</span></div>
+<p>Perform two or more rounds of purification on stored pairs between network nodes and show fidelity rising with each round. This would test whether memory coherence supports nested purification.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.aan0070" target="_blank" rel="noopener">Distillation between NV nodes</a> (2017); <a href="https://doi.org/10.1103/PhysRevLett.76.722" target="_blank" rel="noopener">Entanglement purification proposal</a> (1996)</div>
+</li>
+<li>
+<div class="dhead"><h3>Optimise purification for realistic noise</h3><span class=kind>Computation</span></div>
+<p>Search numerically for purification circuits tailored to dephasing-dominated or loss-heralded noise in specific platforms. Higher yields at fixed target fidelity would directly reduce repeater resource costs.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.54.3824" target="_blank" rel="noopener">Mixed-state entanglement and QEC</a> (1996); <a href="https://doi.org/10.1103/PhysRevLett.77.2818" target="_blank" rel="noopener">Quantum privacy amplification</a> (1996)</div>
+</li>
+<li>
+<div class="dhead"><h3>Compare purification with error-corrected links</h3><span class=kind>Synthesis</span></div>
+<p>Model end-to-end teleportation rates for purification-based and encoding-based repeaters under the same hardware assumptions. A clear crossover map would show where purification remains the better choice.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.76.722" target="_blank" rel="noopener">Entanglement purification proposal</a> (1996); <a href="https://doi.org/10.1103/PhysRevA.54.3824" target="_blank" rel="noopener">Mixed-state entanglement and QEC</a> (1996)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/quantum-repeater.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation-based quantum repeaters</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../protocols-and-variants/probabilistic-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Probabilistic teleportation with partial entanglement</span><small>Protocols &amp; variants</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Bennett, Brassard, Popescu, Schumacher, Smolin, Wootters (1996). <a href="https://doi.org/10.1103/PhysRevLett.76.722" target="_blank" rel="noopener"><i>Purification of Noisy Entanglement and Faithful Teleportation via Noisy Channels</i></a>. Phys. Rev. Lett. 76, 722 (1996)</li>
+<li>Bennett, DiVincenzo, Smolin, Wootters (1996). <a href="https://doi.org/10.1103/PhysRevA.54.3824" target="_blank" rel="noopener"><i>Mixed-state entanglement and quantum error correction</i></a>. Phys. Rev. A 54, 3824 (1996)</li>
+<li>Pan, Gasparoni, Ursin, Weihs, Zeilinger (2003). <a href="https://doi.org/10.1038/nature01623" target="_blank" rel="noopener"><i>Experimental entanglement purification of arbitrary unknown states</i></a>. Nature 423, 417 (2003)</li>
+<li>Kalb, Reiserer, Humphreys et al. (2017). <a href="https://doi.org/10.1126/science.aan0070" target="_blank" rel="noopener"><i>Entanglement distillation between solid-state quantum network nodes</i></a>. Science 356, 928 (2017)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

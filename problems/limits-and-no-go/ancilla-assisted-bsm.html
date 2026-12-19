@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beating 50% with ancilla photons · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=ancilla-assisted-bsm">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Limits &amp; no-go results</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Limits &amp; no-go results</div>
+<h1>Beating 50% with ancilla photons</h1>
+<p class="claim">Adding ancilla photons (entangled or unentangled) lets linear-optical Bell measurements exceed 50% success, approaching unity with more ancillas.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">The 50% bound for linear-optical Bell measurements assumes no extra photons. Ancilla photons and photon-number-resolving detectors lift it, in principle to near certainty. This matters for teleportation, entanglement swapping and fusion-based photonic computing, where Bell-measurement success sets overhead.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Grice (2011) showed 2^N - 2 entangled ancilla photons give success 1 - 1/2^N, 75% with one ancilla pair. Ewert and van Loock (2014) reached 3/4 with four unentangled single photons. In 2023 an ancilla-assisted scheme with ideal success 62.5% was demonstrated at (57.9 ± 1.4)%.</p>
+<blockquote>Measured success probability of (57.9 ± 1.4)% (Bayerbach et al. 2023, abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2001</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>The 50% bound was proved only for linear optics without auxiliary photons, leaving room for ancillas.</p>
+<div class="src">Calsamiglia, Lütkenhaus (2001). <a href="https://doi.org/10.1007/s003400000484" target="_blank" rel="noopener"><i>Maximum efficiency of a linear-optical Bell-state analyzer</i></a>. Appl. Phys. B 72, 67 (2001)</div>
+</div></li>
+<li>
+<div class="yr">2011</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Grice showed that 2^N - 2 entangled ancilla photons raise success to 1 - 1/2^N.</p>
+<div class="src">Grice (2011). <a href="https://doi.org/10.1103/PhysRevA.84.042331" target="_blank" rel="noopener"><i>Arbitrarily complete Bell-state measurement using only linear optical elements</i></a>. Phys. Rev. A 84, 042331 (2011)</div>
+</div></li>
+<li>
+<div class="yr">2014</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Ewert and van Loock reached 3/4 using only unentangled single-photon ancillae and static linear optics.</p>
+<div class="src">Ewert, van Loock (2014). <a href="https://doi.org/10.1103/PhysRevLett.113.140403" target="_blank" rel="noopener"><i>3/4-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae</i></a>. Phys. Rev. Lett. 113, 140403 (2014) · arXiv:1403.4841</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Olivo and Grosshans derived upper bounds for ancilla-assisted schemes and found Grice&#x27;s scheme optimal in its class.</p>
+<div class="src">Olivo, Grosshans (2018). <a href="https://doi.org/10.1103/PhysRevA.98.042323" target="_blank" rel="noopener"><i>Ancilla-assisted linear optical Bell measurements and their optimality</i></a>. Phys. Rev. A 98, 042323 (2018) · arXiv:1806.01243</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Partial</div>
+<p>An ancilla-assisted Bell measurement was demonstrated at (57.9 ± 1.4)%, above 50% for the first time.</p>
+<div class="src">Bayerbach, D&#x27;Aurelio, van Loock, Barz (2023). <a href="https://doi.org/10.1126/sciadv.adf4080" target="_blank" rel="noopener"><i>Bell-state measurement exceeding 50% success probability with linear optics</i></a>. Sci. Adv. 9, eadf4080 (2023) · arXiv:2208.02271</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Scaling to high success needs many high-quality, indistinguishable ancilla photons and near-ideal number-resolving detection; whether losses erase the gain in practice is unresolved.</p>
+<p class="note"><span class="lbl">What would move it</span> A demonstration at or above 75% with heralded, loss-tolerant operation inside a teleportation or fusion protocol would make the advantage practical.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The principle is shown; effort should go to higher-success demonstrations and to loss-aware resource analysis.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Demonstrate a 75% Bell measurement</h3><span class=kind>Experiment</span></div>
+<p>Implement the Grice or Ewert-van Loock scheme with high-indistinguishability photon sources and photon-number-resolving detectors. A measured success near 75% would show the scheme scales beyond the first demonstration.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.84.042331" target="_blank" rel="noopener">Entangled-ancilla Bell measurement</a> (2011); <a href="https://doi.org/10.1103/PhysRevLett.113.140403" target="_blank" rel="noopener">3/4 Bell measurement</a> (2014); <a href="https://doi.org/10.1126/sciadv.adf4080" target="_blank" rel="noopener">BSM above 50% demonstrated</a> (2023)</div>
+</li>
+<li>
+<div class="dhead"><h3>Use boosted measurements in teleportation</h3><span class=kind>Experiment</span></div>
+<p>Embed an ancilla-assisted Bell measurement in a full teleportation or swapping experiment and report the end-to-end success rate and fidelity. This would test whether the boost survives in a working protocol.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/sciadv.adf4080" target="_blank" rel="noopener">BSM above 50% demonstrated</a> (2023)</div>
+</li>
+<li>
+<div class="dhead"><h3>Quantify loss tolerance of boosted schemes</h3><span class=kind>Computation</span></div>
+<p>Model the success probability of ancilla-assisted measurements under photon loss, distinguishability and detector inefficiency to find the break-even point with the standard 50% scheme. The result would set hardware targets for useful boosting.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.99.032302" target="_blank" rel="noopener">Squeezing-boosted BSM</a> (2019); <a href="https://doi.org/10.1103/PhysRevA.98.042323" target="_blank" rel="noopener">Optimality of ancilla BSMs</a> (2018)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../limits-and-no-go/linear-optics-bsm-limit.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>The 50% Bell-measurement limit</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../computation-and-foundations/fusion-based-qc.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Fusion-based quantum computation</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Grice (2011). <a href="https://doi.org/10.1103/PhysRevA.84.042331" target="_blank" rel="noopener"><i>Arbitrarily complete Bell-state measurement using only linear optical elements</i></a>. Phys. Rev. A 84, 042331 (2011)</li>
+<li>Ewert, van Loock (2014). <a href="https://doi.org/10.1103/PhysRevLett.113.140403" target="_blank" rel="noopener"><i>3/4-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae</i></a>. Phys. Rev. Lett. 113, 140403 (2014) · arXiv:1403.4841</li>
+<li>Olivo, Grosshans (2018). <a href="https://doi.org/10.1103/PhysRevA.98.042323" target="_blank" rel="noopener"><i>Ancilla-assisted linear optical Bell measurements and their optimality</i></a>. Phys. Rev. A 98, 042323 (2018) · arXiv:1806.01243</li>
+<li>Bayerbach, D&#x27;Aurelio, van Loock, Barz (2023). <a href="https://doi.org/10.1126/sciadv.adf4080" target="_blank" rel="noopener"><i>Bell-state measurement exceeding 50% success probability with linear optics</i></a>. Sci. Adv. 9, eadf4080 (2023) · arXiv:2208.02271</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

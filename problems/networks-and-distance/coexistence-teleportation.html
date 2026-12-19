@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleportation alongside classical traffic · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=coexistence-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Networks &amp; long distance</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Networks &amp; long distance</div>
+<h1>Teleportation alongside classical traffic</h1>
+<p class="claim">Teleportation can run in optical fibre that simultaneously carries high-power classical internet traffic.</p>
+<div class="meta-row"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span><span class="hint">A proposal or recent result, not yet independently confirmed.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Dedicated dark fibre is expensive, so sharing fibre with classical traffic would make quantum networks easier to deploy. The difficulty is spontaneous Raman scattering from strong classical light, which swamps single photons. A recent experiment reports that careful wavelength allocation and filtering preserve teleportation fidelity.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Thomas et al. (Optica 2024) teleported over 30.2 km of fibre carrying 400 Gbps C-band classical traffic, with the quantum channel in the O-band and Raman noise suppressed by narrow filtering and coincidence detection. Reported average fidelity was about 90%, compared with about 91% without the long fibre.</p>
+<blockquote>Three-node teleportation over 30.2 km of fibre carrying 400 Gbps traffic (Thomas et al., abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2016</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Field teleportation used dedicated fibres free of classical traffic.</p>
+<div class="src">Sun, Mao, Chen et al. (2016). <a href="https://doi.org/10.1038/nphoton.2016.179" target="_blank" rel="noopener"><i>Quantum teleportation with independent sources and prior entanglement distribution over a network</i></a>. Nat. Photonics 10, 671 (2016) · arXiv:1602.07081</div>
+</div></li>
+<li>
+<div class="yr">2020</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Telecom-wavelength teleportation systems compatible with deployed networks reached at least 90% fidelity.</p>
+<div class="src">Valivarthi, Davis, Peña et al. (2020). <a href="https://doi.org/10.1103/PRXQuantum.1.020317" target="_blank" rel="noopener"><i>Teleportation systems toward a quantum internet</i></a>. PRX Quantum 1, 020317 (2020) · arXiv:2007.11157</div>
+</div></li>
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Claimed</div>
+<p>Thomas et al. teleported alongside 400 Gbps classical traffic over 30.2 km with about 90% fidelity.</p>
+<div class="src">Thomas, Yeh, Chen et al. (2024). <a href="https://doi.org/10.1364/OPTICA.540362" target="_blank" rel="noopener"><i>Quantum teleportation coexisting with classical communications in optical fiber</i></a>. Optica 11, 1700 (2024) · arXiv:2404.10738</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>It is a single group&#x27;s demonstration on one link; independent replication, multi-channel traffic loads and memory-based nodes are open.</p>
+<p class="note"><span class="lbl">What would move it</span> Independent replication in a live operator network with realistic multi-channel traffic would establish the claim.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Replication and scaling to realistic traffic loads are the priority.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Replicate on a live carrier network</h3><span class=kind>Experiment</span></div>
+<p>Repeat coexistence teleportation on a production network carrying many wavelength channels and report fidelity versus total classical power. This would test whether the noise budget holds beyond one channel.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1364/OPTICA.540362" target="_blank" rel="noopener">Teleportation with 400 Gbps traffic</a> (2024)</div>
+</li>
+<li>
+<div class="dhead"><h3>Map the Raman noise budget</h3><span class=kind>Computation</span></div>
+<p>Model Raman noise for various quantum and classical band allocations and fibre lengths, and predict the maximum classical power for a target fidelity. Validate against published coexistence data.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1364/OPTICA.540362" target="_blank" rel="noopener">Teleportation with 400 Gbps traffic</a> (2024)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/metropolitan-fibre-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation across metropolitan fibre</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../networks-and-distance/quantum-internet-vision.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>A teleportation-based quantum internet</span><small>Networks &amp; long distance</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Thomas, Yeh, Chen et al. (2024). <a href="https://doi.org/10.1364/OPTICA.540362" target="_blank" rel="noopener"><i>Quantum teleportation coexisting with classical communications in optical fiber</i></a>. Optica 11, 1700 (2024) · arXiv:2404.10738</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

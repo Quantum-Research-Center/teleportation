@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleportation between non-neighbouring nodes · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=network-node-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Networks &amp; long distance</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Networks &amp; long distance</div>
+<h1>Teleportation between non-neighbouring nodes</h1>
+<p class="claim">Qubits have been teleported between two network nodes that share no direct link, via entanglement swapping on an intermediate node.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">In a network, the sender and receiver are usually not directly connected. Teleporting between non-neighbours requires remote entanglement on two links, swapping at an intermediate node and storage while waiting, all at sufficient fidelity. The Delft experiment showed this full chain for the first time.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Hermans et al. (2022) teleported from Charlie to Alice in a three-node NV-centre network, heralding the teleporter by swapping at Bob and storing entanglement in a memory qubit. Teleportation fidelity was 0.702(11), above 2/3, even counting every attempt after heralding.</p>
+<blockquote>Arbitrary states teleported with fidelity above the classical bound, even with unit efficiency (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2014</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Pfaff et al. teleported unconditionally between two NV-centre nodes 3 m apart.</p>
+<div class="src">Pfaff, Hensen, Bernien et al. (2014). <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener"><i>Unconditional quantum teleportation between distant solid-state quantum bits</i></a>. Science 345, 532 (2014)</div>
+</div></li>
+<li>
+<div class="yr">2021</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Pompili et al. built the three-node network and demonstrated entanglement swapping with memory storage.</p>
+<div class="src">Pompili, Hermans, Baier et al. (2021). <a href="https://doi.org/10.1126/science.abg1919" target="_blank" rel="noopener"><i>Realization of a multinode quantum network of remote solid-state qubits</i></a>. Science 372, 259 (2021)</div>
+</div></li>
+<li>
+<div class="yr">2022</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Hermans et al. teleported between non-neighbouring nodes with fidelity 0.702(11).</p>
+<div class="src">Hermans, Pompili, Beukers, Baier, Borregaard, Hanson (2022). <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener"><i>Qubit teleportation between non-neighbouring nodes in a quantum network</i></a>. Nature 605, 663 (2022) · arXiv:2110.11373</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Rates are low (about one teleportation every two minutes) and nodes are in one building; extension to more nodes and longer distances is open.</p>
+<p class="note"><span class="lbl">What would move it</span> Teleportation across a multi-node network separated by kilometres, with higher rate, would move this node forward.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Effort should go to rate, distance and node count.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Raise rate with multiplexed links</h3><span class=kind>Experiment</span></div>
+<p>Use multiplexing or higher-efficiency photon collection to raise the teleporter preparation rate by an order of magnitude while keeping fidelity above 2/3. Report the rate-fidelity trade-off.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener">Delft non-neighbour teleportation</a> (2022)</div>
+</li>
+<li>
+<div class="dhead"><h3>Separate nodes by kilometres</h3><span class=kind>Experiment</span></div>
+<p>Repeat non-neighbour teleportation with nodes in separate buildings using telecom conversion. Report fidelity and how memory protection scales with link latency.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener">Delft non-neighbour teleportation</a> (2022); <a href="https://doi.org/10.1038/s41586-024-07252-z" target="_blank" rel="noopener">Boston SiV memory network</a> (2024)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../platforms-and-experiments/nv-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Unconditional teleportation between solid-state spins</span><small>Platforms &amp; experiments</small></a></li>
+<li><a href="../networks-and-distance/entanglement-swapping.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Entanglement swapping</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../networks-and-distance/quantum-internet-vision.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>A teleportation-based quantum internet</span><small>Networks &amp; long distance</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Pompili, Hermans, Baier et al. (2021). <a href="https://doi.org/10.1126/science.abg1919" target="_blank" rel="noopener"><i>Realization of a multinode quantum network of remote solid-state qubits</i></a>. Science 372, 259 (2021)</li>
+<li>Hermans, Pompili, Beukers, Baier, Borregaard, Hanson (2022). <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener"><i>Qubit teleportation between non-neighbouring nodes in a quantum network</i></a>. Nature 605, 663 (2022) · arXiv:2110.11373</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

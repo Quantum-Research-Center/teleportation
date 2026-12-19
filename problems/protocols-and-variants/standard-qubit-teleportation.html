@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standard qubit teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=standard-qubit-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Protocols &amp; variants</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Protocols &amp; variants</div>
+<h1>Standard qubit teleportation</h1>
+<p class="claim">An unknown qubit can be transferred perfectly using one shared Bell pair, a Bell-basis measurement and two classical bits.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Standard teleportation is the reference protocol of the field: a shared maximally entangled pair plus two classical bits replaces sending the quantum system itself. It respects no-cloning, because the Bell measurement destroys the original, and no-signalling, because the receiver&#x27;s state is useless until the classical bits arrive. Every other variant on this map either generalises it or relaxes one of its ingredients.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>The 1993 protocol transfers any qubit state with unit fidelity given an ideal Bell pair; the sender&#x27;s Bell measurement yields one of four equally likely outcomes, and the receiver applies the matching Pauli correction. Photonic realisations followed in 1997-1998, and fidelities above the 2/3 classical bound have since been reached with photons, ions, atoms, superconducting circuits and spins.</p>
+<blockquote>Bennett et al. show an unknown state is transferred using an EPR pair and two classical bits, the original being destroyed (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1993</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Bennett, Brassard, Crépeau, Jozsa, Peres and Wootters introduce the protocol and its d-dimensional generalisation. The scheme gives unit fidelity for ideal resources.</p>
+<div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1997</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>The Innsbruck group teleports photon polarisation with a beam-splitter Bell measurement that identifies one of the four Bell states. Success is post-selected on detection coincidences.</p>
+<div class="src">Bouwmeester, Pan, Mattle, Eibl, Weinfurter, Zeilinger (1997). <a href="https://doi.org/10.1038/37539" target="_blank" rel="noopener"><i>Experimental quantum teleportation</i></a>. Nature 390, 575 (1997) · arXiv:1901.11004</div>
+</div></li>
+<li>
+<div class="yr">1998</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>The Rome experiment teleports a state prepared on one photon of a momentum-entangled pair, distinguishing all four Bell states but without an independent input photon.</p>
+<div class="src">Boschi, Branca, De Martini, Hardy, Popescu (1998). <a href="https://doi.org/10.1103/PhysRevLett.80.1121" target="_blank" rel="noopener"><i>Experimental Realization of Teleporting an Unknown Pure Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels</i></a>. Phys. Rev. Lett. 80, 1121 (1998)</div>
+</div></li>
+<li>
+<div class="yr">2004</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Trapped-ion experiments in Innsbruck and Boulder perform deterministic teleportation with complete Bell measurements and corrections, with fidelities of 75-78%.</p>
+<div class="src">Riebe, Häffner, Roos et al. (2004). <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener"><i>Deterministic quantum teleportation with atoms</i></a>. Nature 429, 734 (2004)</div>
+</div></li>
+<li>
+<div class="yr">2014</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Unconditional teleportation between solid-state spins 3 m apart shows the full protocol, including feed-forward, running on every attempt across separate nodes.</p>
+<div class="src">Pfaff, Hensen, Bernien et al. (2014). <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener"><i>Unconditional quantum teleportation between distant solid-state quantum bits</i></a>. Science 345, 532 (2014) · arXiv:1404.4369</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The protocol itself is settled; what remains is engineering high-fidelity, high-rate teleportation with complete Bell measurements over long distances and between heterogeneous platforms.</p>
+<p class="note"><span class="lbl">What would move it</span> Progress now means rate, distance and fidelity together: complete Bell measurements on photonic links and memories that hold the received state until corrections arrive.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Effort is best spent on making the full protocol (complete Bell measurement plus feed-forward) fast and loss-tolerant between distant, heterogeneous nodes.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Benchmark complete-protocol teleportation across platforms</h3><span class=kind>Synthesis</span></div>
+<p>Compile reported fidelities, rates and whether Bell measurement and feed-forward were complete for each experiment. Normalise against the 2/3 bound and state-dependent benchmarks. A clear table would show which platforms meet all requirements at once and which trade one for another.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/37539" target="_blank" rel="noopener">Innsbruck photonic teleportation</a> (1997); <a href="https://doi.org/10.1103/PhysRevLett.80.1121" target="_blank" rel="noopener">Rome two-photon teleportation</a> (1998); <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener">Innsbruck ion teleportation</a> (2004); <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener">NV-centre teleportation</a> (2014)</div>
+</li>
+<li>
+<div class="dhead"><h3>Demonstrate deterministic teleportation between distinct platforms</h3><span class=kind>Experiment</span></div>
+<p>Teleport a qubit from an ion or spin memory to a different platform via a photonic link with active feed-forward. Success would be fidelity above 2/3 on every heralded event with storage long enough for classical communication.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.1167209" target="_blank" rel="noopener">Remote ion teleportation</a> (2009); <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener">NV-centre teleportation</a> (2014); <a href="https://doi.org/10.1038/s41467-023-37518-5" target="_blank" rel="noopener">Multiplexed teleportation to memory</a> (2023)</div>
+</li>
+<li>
+<div class="dhead"><h3>Model error budgets of the full protocol</h3><span class=kind>Computation</span></div>
+<p>Build a circuit-level noise model separating entanglement infidelity, Bell-measurement error and feed-forward latency. Fitting it to published data would identify the dominant loss of fidelity on each platform.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener">Original teleportation protocol</a> (1993); <a href="https://doi.org/10.1038/nature12422" target="_blank" rel="noopener">Superconducting teleportation</a> (2013)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../resources-and-benchmarks/classical-fidelity-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The 2/3 classical benchmark</span><small>Resources &amp; benchmarks</small></a></li>
+<li><a href="../resources-and-benchmarks/classical-communication-cost.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Two classical bits, no signalling</span><small>Resources &amp; benchmarks</small></a></li>
+<li><a href="../protocols-and-variants/qudit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>High-dimensional (qudit) teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../networks-and-distance/entanglement-swapping.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Entanglement swapping</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../computation-and-foundations/gate-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gate teleportation</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</li>
+<li>Bouwmeester, Pan, Mattle, Eibl, Weinfurter, Zeilinger (1997). <a href="https://doi.org/10.1038/37539" target="_blank" rel="noopener"><i>Experimental quantum teleportation</i></a>. Nature 390, 575 (1997) · arXiv:1901.11004</li>
+<li>Boschi, Branca, De Martini, Hardy, Popescu (1998). <a href="https://doi.org/10.1103/PhysRevLett.80.1121" target="_blank" rel="noopener"><i>Experimental Realization of Teleporting an Unknown Pure Quantum State via Dual Classical and Einstein-Podolsky-Rosen Channels</i></a>. Phys. Rev. Lett. 80, 1121 (1998)</li>
+<li>Riebe, Häffner, Roos et al. (2004). <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener"><i>Deterministic quantum teleportation with atoms</i></a>. Nature 429, 734 (2004)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

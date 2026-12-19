@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Port-based teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=port-based-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Protocols &amp; variants</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Protocols &amp; variants</div>
+<h1>Port-based teleportation</h1>
+<p class="claim">In port-based teleportation the receiver recovers the state by simply selecting one of N entangled ports, with no correction unitary, and fidelity approaches one as N grows.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Port-based teleportation trades extra entanglement for the removal of the receiver&#x27;s correction step. Because the receiver&#x27;s action commutes with any unitary applied to the ports, it can be used to apply gates before the classical message arrives. It is mainly a theoretical tool, notably for programmable processors and instantaneous non-local computation.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Ishizaka and Hiroshima introduced the scheme in 2008 and showed it acts as an asymptotically universal programmable processor. For qubits the deterministic fidelity approaches one as 1 - O(1/N); a probabilistic version achieves perfect fidelity with success probability approaching one.</p>
+<blockquote>Ishizaka and Hiroshima show the receiver needs no correction, only port selection (Abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1997</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>The no-programming theorem shows no finite device can deterministically and exactly implement all unitaries from a quantum program, motivating approximate schemes.</p>
+<div class="src">Nielsen, Chuang (1997). <a href="https://doi.org/10.1103/PhysRevLett.79.321" target="_blank" rel="noopener"><i>Programmable Quantum Gate Arrays</i></a>. Phys. Rev. Lett. 79, 321 (1997)</div>
+</div></li>
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Ishizaka and Hiroshima propose port-based teleportation as an asymptotically universal programmable processor.</p>
+<div class="src">Ishizaka, Hiroshima (2008). <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener"><i>Asymptotic Teleportation Scheme as a Universal Programmable Quantum Processor</i></a>. Phys. Rev. Lett. 101, 240501 (2008)</div>
+</div></li>
+<li>
+<div class="yr">2009</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Detailed analysis gives deterministic and probabilistic qubit versions with fidelity converging to one as the number of ports grows.</p>
+<div class="src">Ishizaka, Hiroshima (2009). <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener"><i>Quantum teleportation scheme by selecting one of multiple output ports</i></a>. Phys. Rev. A 79, 042306 (2009)</div>
+</div></li>
+<li>
+<div class="yr">2011</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Beigi and König use port-based teleportation for instantaneous non-local computation, with applications to position-based cryptography.</p>
+<div class="src">Beigi, König (2011). <a href="https://doi.org/10.1088/1367-2630/13/9/093036" target="_blank" rel="noopener"><i>Simplified instantaneous non-local quantum computation with applications to position-based cryptography</i></a>. New J. Phys. 13, 093036 (2011)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The exact optimal convergence for general dimension and its resource cost, and whether any experiment can realise the required joint measurement on many ports, remain open.</p>
+<p class="note"><span class="lbl">What would move it</span> An experimental demonstration with a few ports, or tight resource bounds in general dimension, would move the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Theory is mature; the open ground is efficient implementation of the port measurement and applications.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Demonstrate few-port PBT</h3><span class=kind>Experiment</span></div>
+<p>Implement two- or three-port qubit port-based teleportation on a trapped-ion or superconducting processor. Showing the expected fidelity without correction unitaries would establish the primitive experimentally.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener">Port-based teleportation analysis</a> (2009)</div>
+</li>
+<li>
+<div class="dhead"><h3>Compile the port measurement efficiently</h3><span class=kind>Computation</span></div>
+<p>Find efficient circuits for the optimal pretty-good measurement used in PBT, building on Schur-Weyl structure. Polynomial-size circuits would make PBT usable in protocols.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener">Port-based teleportation proposed</a> (2008); <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener">Port-based teleportation analysis</a> (2009)</div>
+</li>
+<li>
+<div class="dhead"><h3>Map applications to non-local computation</h3><span class=kind>Theory</span></div>
+<p>Quantify entanglement cost of attacks on position-based schemes using PBT versus alternatives. Improved bounds would clarify the security of position verification.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1088/1367-2630/13/9/093036" target="_blank" rel="noopener">PBT for non-local computation</a> (2011)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../limits-and-no-go/pbt-convergence.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>How fast port-based teleportation converges</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../limits-and-no-go/programmable-processor-no-go.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>No universal programmable processor</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../computation-and-foundations/gate-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gate teleportation</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Ishizaka, Hiroshima (2008). <a href="https://doi.org/10.1103/PhysRevLett.101.240501" target="_blank" rel="noopener"><i>Asymptotic Teleportation Scheme as a Universal Programmable Quantum Processor</i></a>. Phys. Rev. Lett. 101, 240501 (2008)</li>
+<li>Ishizaka, Hiroshima (2009). <a href="https://doi.org/10.1103/PhysRevA.79.042306" target="_blank" rel="noopener"><i>Quantum teleportation scheme by selecting one of multiple output ports</i></a>. Phys. Rev. A 79, 042306 (2009)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

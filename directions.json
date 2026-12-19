@@ -1,0 +1,1497 @@
+{
+ "standard-qubit-teleportation": {
+  "summary": "Effort is best spent on making the full protocol (complete Bell measurement plus feed-forward) fast and loss-tolerant between distant, heterogeneous nodes.",
+  "directions": [
+   {
+    "title": "Benchmark complete-protocol teleportation across platforms",
+    "text": "Compile reported fidelities, rates and whether Bell measurement and feed-forward were complete for each experiment. Normalise against the 2/3 bound and state-dependent benchmarks. A clear table would show which platforms meet all requirements at once and which trade one for another.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bouwmeester1997",
+     "boschi1998",
+     "riebe2004",
+     "pfaff2014"
+    ]
+   },
+   {
+    "title": "Demonstrate deterministic teleportation between distinct platforms",
+    "text": "Teleport a qubit from an ion or spin memory to a different platform via a photonic link with active feed-forward. Success would be fidelity above 2/3 on every heralded event with storage long enough for classical communication.",
+    "kind": "experiment",
+    "builds_on": [
+     "olmschenk2009",
+     "pfaff2014",
+     "lago-rivera2023"
+    ]
+   },
+   {
+    "title": "Model error budgets of the full protocol",
+    "text": "Build a circuit-level noise model separating entanglement infidelity, Bell-measurement error and feed-forward latency. Fitting it to published data would identify the dominant loss of fidelity on each platform.",
+    "kind": "computation",
+    "builds_on": [
+     "bbcjpw1993",
+     "steffen2013"
+    ]
+   }
+  ]
+ },
+ "cv-teleportation": {
+  "summary": "The protocol is established; effort best goes into higher effective squeezing and integration with bosonic error-correcting codes.",
+  "directions": [
+   {
+    "title": "Push teleporter fidelity with higher squeezing",
+    "text": "Integrate squeezing sources above 10 dB with low-loss homodyne detection in a single teleporter. Progress would be coherent-state fidelity well above 2/3 and preservation of fragile non-Gaussian features.",
+    "kind": "experiment",
+    "builds_on": [
+     "furusawa1998",
+     "lee2011"
+    ]
+   },
+   {
+    "title": "Teleport bosonic-code states",
+    "text": "Analyse and demonstrate CV teleportation of GKP or cat-code states, quantifying how finite squeezing maps to logical error. A positive result would make CV teleporters building blocks for fault-tolerant bosonic computing.",
+    "kind": "theory",
+    "builds_on": [
+     "braunstein-kimble1998",
+     "lee2011"
+    ]
+   },
+   {
+    "title": "Compare CV and DV teleporters on equal footing",
+    "text": "Model resource cost (entanglement, detection efficiency, rate) for CV and photonic qubit teleportation at matched target fidelity. The output would indicate when each approach is preferable on lossy links.",
+    "kind": "computation",
+    "builds_on": [
+     "braunstein-kimble1998",
+     "takeda2013"
+    ]
+   }
+  ]
+ },
+ "qudit-teleportation": {
+  "summary": "Scaling dimension requires more efficient high-dimensional Bell measurements and better multiphoton sources.",
+  "directions": [
+   {
+    "title": "Teleport ququarts and beyond",
+    "text": "Extend the multiport-plus-ancilla scheme to d = 4 or 5 with brighter sources. Success would be fidelity clearly above 2/(d+1) and certified genuine dimensionality.",
+    "kind": "experiment",
+    "builds_on": [
+     "luo2019",
+     "hu2020"
+    ]
+   },
+   {
+    "title": "Bound resources for high-dimensional Bell measurements",
+    "text": "Determine the minimum number of ancilla photons and the best success probability for linear-optical d-dimensional Bell measurements. Tight bounds would tell experiments what scaling to expect.",
+    "kind": "theory",
+    "builds_on": [
+     "luo2019"
+    ]
+   },
+   {
+    "title": "Use matter qudits",
+    "text": "Teleport qutrit states between trapped-ion or superconducting qudits, where complete d-dimensional Bell measurements are possible with gates. This would remove the linear-optics bottleneck.",
+    "kind": "experiment",
+    "builds_on": [
+     "bbcjpw1993",
+     "riebe2004"
+    ]
+   }
+  ]
+ },
+ "port-based-teleportation": {
+  "summary": "Theory is mature; the open ground is efficient implementation of the port measurement and applications.",
+  "directions": [
+   {
+    "title": "Demonstrate few-port PBT",
+    "text": "Implement two- or three-port qubit port-based teleportation on a trapped-ion or superconducting processor. Showing the expected fidelity without correction unitaries would establish the primitive experimentally.",
+    "kind": "experiment",
+    "builds_on": [
+     "ishizaka2009"
+    ]
+   },
+   {
+    "title": "Compile the port measurement efficiently",
+    "text": "Find efficient circuits for the optimal pretty-good measurement used in PBT, building on Schur-Weyl structure. Polynomial-size circuits would make PBT usable in protocols.",
+    "kind": "computation",
+    "builds_on": [
+     "ishizaka2008",
+     "ishizaka2009"
+    ]
+   },
+   {
+    "title": "Map applications to non-local computation",
+    "text": "Quantify entanglement cost of attacks on position-based schemes using PBT versus alternatives. Improved bounds would clarify the security of position verification.",
+    "kind": "theory",
+    "builds_on": [
+     "beigi-konig2011"
+    ]
+   }
+  ]
+ },
+ "probabilistic-teleportation": {
+  "summary": "Effort best goes into connecting probabilistic schemes to noisy mixed-state channels and to repeater protocols.",
+  "directions": [
+   {
+    "title": "Extend to mixed channels",
+    "text": "Determine optimal heralded fidelity-probability trade-offs for realistic mixed entangled states, not only pure partially entangled ones. Tight trade-off curves would show when filtering beats purification.",
+    "kind": "theory",
+    "builds_on": [
+     "li2000prob",
+     "agrawal-pati2002"
+    ]
+   },
+   {
+    "title": "Test the trade-off experimentally",
+    "text": "Prepare tunable partially entangled photon pairs and implement both deterministic and probabilistic teleportation. Measuring the fidelity-success frontier would validate the theory.",
+    "kind": "experiment",
+    "builds_on": [
+     "agrawal-pati2002"
+    ]
+   },
+   {
+    "title": "Place in repeater models",
+    "text": "Model repeater chains where probabilistic teleportation replaces purification at some links. Rate improvements would justify the approach.",
+    "kind": "computation",
+    "builds_on": [
+     "li2000prob"
+    ]
+   }
+  ]
+ },
+ "controlled-teleportation": {
+  "summary": "Focus on scaling multipartite resources and integrating controlled teleportation with network protocols.",
+  "directions": [
+   {
+    "title": "Demonstrate controlled teleportation across network nodes",
+    "text": "Distribute GHZ states among three memory nodes and teleport under a controller's measurement. Success would be fidelity above classical bounds conditional on cooperation and below them otherwise.",
+    "kind": "experiment",
+    "builds_on": [
+     "karlsson1998",
+     "zhao2004"
+    ]
+   },
+   {
+    "title": "Analyse secret-sharing security with real devices",
+    "text": "Develop finite-key security proofs for teleportation-based quantum secret sharing with lossy and noisy devices. This would establish practical rates.",
+    "kind": "theory",
+    "builds_on": [
+     "hillery1999"
+    ]
+   },
+   {
+    "title": "Survey multiparty variants",
+    "text": "Collect the many proposed controlled and multiparty schemes and classify by resource and success probability. A synthesis would show which variants offer real advantages.",
+    "kind": "synthesis",
+    "builds_on": [
+     "karlsson1998",
+     "hillery1999",
+     "zhao2004"
+    ]
+   }
+  ]
+ },
+ "remote-state-preparation": {
+  "summary": "Most open work is theoretical: finishing the trade-off picture and using RSP where the sender's knowledge can be exploited.",
+  "directions": [
+   {
+    "title": "Characterise single-shot trade-offs",
+    "text": "Determine minimum classical bits for exact and approximate single-copy RSP of general ensembles at fixed entanglement. Closing gaps between bounds would complete the theory.",
+    "kind": "theory",
+    "builds_on": [
+     "lo2000",
+     "bennett2001rsp"
+    ]
+   },
+   {
+    "title": "Use RSP in network protocols",
+    "text": "Identify network tasks such as blind computation or key distribution where the sender knows the state, and quantify communication savings. Concrete savings would motivate deployment.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bennett2001rsp"
+    ]
+   }
+  ]
+ },
+ "multi-dof-teleportation": {
+  "summary": "Progress depends on efficient Bell analysis across degrees of freedom and brighter hyperentangled sources.",
+  "directions": [
+   {
+    "title": "Raise fidelity and rate",
+    "text": "Use brighter hyperentangled sources and higher-efficiency detection to improve two-degree-of-freedom teleportation. Fidelity approaching 0.8 would show the scheme is scalable.",
+    "kind": "experiment",
+    "builds_on": [
+     "wang2015"
+    ]
+   },
+   {
+    "title": "Add a third degree of freedom",
+    "text": "Design and test teleportation of polarisation, OAM and time-bin together. Even a proof-of-principle would demonstrate a route to full-particle teleportation.",
+    "kind": "experiment",
+    "builds_on": [
+     "wang2015",
+     "luo2019"
+    ]
+   }
+  ]
+ },
+ "composite-teleportation": {
+  "summary": "Effort best goes into larger registers and matter-based composite teleportation.",
+  "directions": [
+   {
+    "title": "Teleport multi-qubit registers between processors",
+    "text": "Teleport two- or three-qubit entangled states between trapped-ion or superconducting modules. Fidelity above classical bounds for entangled inputs would show register transfer.",
+    "kind": "experiment",
+    "builds_on": [
+     "zhang2006",
+     "riebe2004"
+    ]
+   },
+   {
+    "title": "Model scaling of photonic composite teleportation",
+    "text": "Estimate how rates fall with number of teleported qubits given realistic sources and detectors. This would show where photonic approaches stop being practical.",
+    "kind": "computation",
+    "builds_on": [
+     "zhang2006"
+    ]
+   }
+  ]
+ },
+ "hybrid-teleportation": {
+  "summary": "The main lever is squeezing and loss; architectures combining hybrid teleporters with codes are a second front.",
+  "directions": [
+   {
+    "title": "Increase hybrid fidelity",
+    "text": "Combine higher squeezing with broadband low-loss detection to push hybrid qubit teleportation fidelity toward 0.9. This would close the gap to post-selected discrete schemes.",
+    "kind": "experiment",
+    "builds_on": [
+     "takeda2013"
+    ]
+   },
+   {
+    "title": "Design hybrid fault-tolerant links",
+    "text": "Model teleportation of qubits encoded in bosonic codes through CV teleporters with realistic squeezing. Thresholds would show the squeezing needed.",
+    "kind": "theory",
+    "builds_on": [
+     "takeda2013",
+     "braunstein-kimble1998"
+    ]
+   }
+  ]
+ },
+ "nongaussian-teleportation": {
+  "summary": "Higher squeezing and broadband operation are prerequisites for teleporting computational non-Gaussian states.",
+  "directions": [
+   {
+    "title": "Teleport GKP states",
+    "text": "Prepare optical or microwave GKP states and teleport them with a CV teleporter. Retaining the grid structure would show a fault-tolerance-relevant primitive.",
+    "kind": "experiment",
+    "builds_on": [
+     "lee2011"
+    ]
+   },
+   {
+    "title": "Quantify negativity survival",
+    "text": "Compute the minimum squeezing for preserving Wigner negativity for cat states of increasing size under realistic loss. These curves would guide experiments.",
+    "kind": "computation",
+    "builds_on": [
+     "lee2011",
+     "braunstein-kimble1998"
+    ]
+   }
+  ]
+ },
+ "first-photonic-teleportation": {
+  "summary": "Historical demonstrations are settled; work should go to efficient, heralded photonic teleportation.",
+  "directions": [
+   {
+    "title": "Write a careful historical comparison",
+    "text": "Compare the 1997 and 1998 experiments' assumptions, post-selection and Bell-measurement completeness. A clear account would correct common oversimplifications.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bouwmeester1997",
+     "boschi1998"
+    ]
+   },
+   {
+    "title": "Achieve heralded, post-selection-free photonic teleportation",
+    "text": "Use deterministic photon sources and high-efficiency detectors to teleport photonic qubits with heralded output. This would remove the main caveat of the early experiments.",
+    "kind": "experiment",
+    "builds_on": [
+     "bouwmeester1997",
+     "reindl2018"
+    ]
+   }
+  ]
+ },
+ "nmr-teleportation": {
+  "summary": "Little experimental effort is warranted; clarifying the interpretation is the main task.",
+  "directions": [
+   {
+    "title": "Classify ensemble demonstrations",
+    "text": "Write a synthesis defining criteria (entanglement, fidelity benchmarks, single-system readout) and apply them to NMR teleportation. This would settle how such work should be cited.",
+    "kind": "synthesis",
+    "builds_on": [
+     "nielsen1998",
+     "braunstein1999nmr"
+    ]
+   },
+   {
+    "title": "Use polarised spin systems",
+    "text": "Explore highly polarised nuclear spin systems, such as hyperpolarised or solid-state spins, where entanglement is possible. Demonstrating entanglement plus teleportation would remove the objection.",
+    "kind": "experiment",
+    "builds_on": [
+     "nielsen1998"
+    ]
+   }
+  ]
+ },
+ "trapped-ion-teleportation": {
+  "summary": "The decisive work is on ion-photon interfaces: rate, fidelity and wavelength conversion.",
+  "directions": [
+   {
+    "title": "Raise remote entanglement rates",
+    "text": "Improve light collection and photon interference in ion networks to increase heralded entanglement rates. Rates well beyond memory decoherence would enable routine remote teleportation.",
+    "kind": "experiment",
+    "builds_on": [
+     "olmschenk2009"
+    ]
+   },
+   {
+    "title": "Teleport to telecom-linked ions",
+    "text": "Combine ion-photon entanglement with frequency conversion to telecom wavelengths for teleportation over fibre. Kilometre-scale teleportation would bridge to networks.",
+    "kind": "experiment",
+    "builds_on": [
+     "olmschenk2009",
+     "bussieres2014"
+    ]
+   },
+   {
+    "title": "Budget errors for modular ion systems",
+    "text": "Model how teleportation fidelity and rate affect distributed ion-trap computation. This would set targets for interconnect hardware.",
+    "kind": "computation",
+    "builds_on": [
+     "riebe2004",
+     "barrett2004",
+     "olmschenk2009"
+    ]
+   }
+  ]
+ },
+ "atomic-ensemble-teleportation": {
+  "summary": "Progress depends on memory lifetime, efficiency and multiplexing for repeater-grade ensemble teleportation.",
+  "directions": [
+   {
+    "title": "Extend ensemble teleportation distance",
+    "text": "Combine ensemble memories with telecom conversion to teleport over tens of kilometres. Fidelity above classical bounds at such distances would demonstrate repeater-relevant links.",
+    "kind": "experiment",
+    "builds_on": [
+     "bao2012"
+    ]
+   },
+   {
+    "title": "Increase memory efficiency and lifetime",
+    "text": "Improve spin-wave storage time and retrieval efficiency so teleported states survive classical communication delays. Efficient long-lived memory would make heralded teleportation usable.",
+    "kind": "experiment",
+    "builds_on": [
+     "bao2012",
+     "krauter2013"
+    ]
+   },
+   {
+    "title": "Compare CV and DV ensemble approaches",
+    "text": "Systematically compare deterministic CV and heralded DV ensemble teleportation in fidelity, rate and suitability for repeaters. A synthesis would guide architecture choices.",
+    "kind": "synthesis",
+    "builds_on": [
+     "sherson2006",
+     "bao2012",
+     "krauter2013"
+    ]
+   }
+  ]
+ },
+ "superconducting-teleportation": {
+  "summary": "Focus on inter-module links and integration with error correction.",
+  "directions": [
+   {
+    "title": "Teleport between cryostats",
+    "text": "Use microwave links or microwave-to-optical transducers to teleport between superconducting processors in separate cryostats. Fidelity above classical bounds would enable modular scaling.",
+    "kind": "experiment",
+    "builds_on": [
+     "steffen2013"
+    ]
+   },
+   {
+    "title": "Teleport encoded states on chip",
+    "text": "Teleport logical qubits encoded in surface or bosonic codes within a processor. Logical fidelity exceeding physical would show error-protected teleportation.",
+    "kind": "experiment",
+    "builds_on": [
+     "steffen2013"
+    ]
+   }
+  ]
+ },
+ "nv-teleportation": {
+  "summary": "The main lever is the entanglement rate and memory robustness during network operation.",
+  "directions": [
+   {
+    "title": "Raise entanglement generation rates",
+    "text": "Improve photon collection and use single-photon heralding schemes to raise NV entanglement rates. Faster rates would allow teleportation within memory coherence times at longer distances.",
+    "kind": "experiment",
+    "builds_on": [
+     "pfaff2014"
+    ]
+   },
+   {
+    "title": "Teleport over deployed fibre",
+    "text": "Combine NV nodes with frequency conversion to teleport over metropolitan fibre. Fidelity above classical bounds over tens of kilometres would demonstrate scalability.",
+    "kind": "experiment",
+    "builds_on": [
+     "pfaff2014",
+     "bussieres2014"
+    ]
+   }
+  ]
+ },
+ "integrated-photonic-teleportation": {
+  "summary": "Loss reduction and integration of sources and detectors are the main tasks.",
+  "directions": [
+   {
+    "title": "Integrate detectors and sources",
+    "text": "Combine on-chip single-photon sources with integrated superconducting detectors in a teleportation circuit. Higher rates and lower loss would show scalability.",
+    "kind": "experiment",
+    "builds_on": [
+     "llewellyn2020"
+    ]
+   },
+   {
+    "title": "Use ancilla-boosted Bell measurements on chip",
+    "text": "Implement Bell measurements beyond 50% efficiency with ancilla photons on chip. This would directly benefit fusion-based architectures.",
+    "kind": "experiment",
+    "builds_on": [
+     "metcalf2014",
+     "llewellyn2020"
+    ]
+   }
+  ]
+ },
+ "solid-state-memory-teleportation": {
+  "summary": "Memory performance and multiplexing are the main levers.",
+  "directions": [
+   {
+    "title": "Lengthen storage with on-demand retrieval",
+    "text": "Use spin-wave storage in rare-earth crystals to hold teleported states longer than classical communication delays. This would enable repeater operation.",
+    "kind": "experiment",
+    "builds_on": [
+     "lago-rivera2023"
+    ]
+   },
+   {
+    "title": "Teleport over deployed networks",
+    "text": "Run multiplexed teleportation into memories over deployed telecom fibre. Fidelity above classical bounds in the field would show practicality.",
+    "kind": "experiment",
+    "builds_on": [
+     "bussieres2014",
+     "lago-rivera2023"
+    ]
+   }
+  ]
+ },
+ "quantum-dot-teleportation": {
+  "summary": "Effort is best spent on indistinguishability between separate dots and higher entanglement fidelity.",
+  "directions": [
+   {
+    "title": "Teleport between independent dots",
+    "text": "Use two separately tuned quantum dots to supply the input and entangled photons. Fidelity clearly above 2/3 would demonstrate network-ready sources.",
+    "kind": "experiment",
+    "builds_on": [
+     "reindl2018"
+    ]
+   },
+   {
+    "title": "Model source requirements",
+    "text": "Quantify required indistinguishability, entanglement fidelity and efficiency for quantum-dot teleportation to beat down-conversion. This would set source targets.",
+    "kind": "computation",
+    "builds_on": [
+     "reindl2018"
+    ]
+   }
+  ]
+ },
+ "optomechanical-teleportation": {
+  "summary": "Ground-state cooling, strong coupling and efficient readout are the key experimental targets.",
+  "directions": [
+   {
+    "title": "Demonstrate deterministic CV optomechanical teleportation",
+    "text": "Implement Hofer et al.'s pulsed scheme with a cooled oscillator and efficient homodyne detection. Fidelity above 1/2 for coherent states would be the milestone.",
+    "kind": "experiment",
+    "builds_on": [
+     "hofer2011"
+    ]
+   },
+   {
+    "title": "Lengthen mechanical memory lifetime",
+    "text": "Improve mechanical quality factors and isolation so teleported states survive. Longer storage would make optomechanical teleportation useful.",
+    "kind": "experiment",
+    "builds_on": [
+     "fiaschi2021"
+    ]
+   },
+   {
+    "title": "Model thermal-noise thresholds",
+    "text": "Compute required cooling and coupling for teleportation fidelity above benchmarks in realistic devices. This would guide experimental design.",
+    "kind": "computation",
+    "builds_on": [
+     "hofer2011",
+     "fiaschi2021"
+    ]
+   }
+  ]
+ },
+ "classical-fidelity-bound": {
+  "summary": "The threshold is proven; effort is best spent on rigorous, loophole-aware certification protocols for experiments, especially in high dimensions.",
+  "directions": [
+   {
+    "title": "Standardise finite-statistics certification",
+    "text": "Develop confidence-region methods that certify F > 2/(d+1) from a finite number of trials with a chosen set of test states, including systematic errors in state preparation. Progress would be a protocol adopted across platforms that reports a p-value against the classical hypothesis rather than a point estimate.",
+    "kind": "theory",
+    "builds_on": [
+     "massar-popescu1995",
+     "horodecki1999"
+    ]
+   },
+   {
+    "title": "Benchmark worst-case and restricted-ensemble fidelity",
+    "text": "Derive classical limits for worst-case fidelity and for practical test ensembles such as six polarisation states or mutually unbiased bases in dimension d. A tabulated set of thresholds would let experiments using few input states make correct claims.",
+    "kind": "computation",
+    "builds_on": [
+     "massar-popescu1995"
+    ]
+   },
+   {
+    "title": "Compare fidelity benchmarks with teleportation witnesses on data",
+    "text": "Reanalyse published teleportation data with both average fidelity and SDP-based teleportation witnesses to see where they disagree. This would show whether experiments near the threshold have under- or over-claimed quantum performance.",
+    "kind": "synthesis",
+    "builds_on": [
+     "cavalcanti2017",
+     "horodecki1999"
+    ]
+   }
+  ]
+ },
+ "cv-fidelity-benchmark": {
+  "summary": "The coherent-state thresholds are settled; the gaps are benchmarks for realistic finite input ranges and non-Gaussian states.",
+  "directions": [
+   {
+    "title": "Derive benchmarks for finite input ranges",
+    "text": "Compute the classical fidelity limit for coherent states drawn from the narrow Gaussian distributions actually used in experiments. Publishing the threshold as a function of distribution width would remove ambiguity in claims made with small input amplitudes.",
+    "kind": "computation",
+    "builds_on": [
+     "hammerer2005",
+     "braunstein-fuchs-kimble2000"
+    ]
+   },
+   {
+    "title": "Extend benchmarks to non-Gaussian inputs",
+    "text": "Find classical limits for teleporting cat states, Fock states and GKP-type states using semidefinite programming over measure-and-prepare channels. This would give a sound way to judge non-Gaussian and hybrid teleportation experiments.",
+    "kind": "theory",
+    "builds_on": [
+     "adesso2008",
+     "hammerer2005"
+    ]
+   },
+   {
+    "title": "Push coherent-state fidelity above 0.9 over a network link",
+    "text": "Combine high squeezing, low-loss detection and fibre transmission to demonstrate CV teleportation above 0.9 between separate setups. Success would show the 2/3 threshold can be cleared with margin outside a single optical table.",
+    "kind": "experiment",
+    "builds_on": [
+     "yukawa2008",
+     "takei2005"
+    ]
+   }
+  ]
+ },
+ "bell-violation-vs-teleportation": {
+  "summary": "The basic separation is proven; effort should go to quantitative maps between teleportation, steering and nonlocality in higher dimensions.",
+  "directions": [
+   {
+    "title": "Map teleportation fidelity against steering and Bell violation",
+    "text": "For families of qudit states, compute teleportation fidelity, steerability and Bell violation together and identify which implications hold. A diagram of strict inclusions in each dimension would make the resource hierarchy explicit.",
+    "kind": "computation",
+    "builds_on": [
+     "popescu1994",
+     "horodecki1996",
+     "horodecki1999"
+    ]
+   },
+   {
+    "title": "Demonstrate useful teleportation with a local-model state",
+    "text": "Prepare photonic Werner states in the local-model region and show teleportation fidelity above 2/3 with error bars excluding the threshold. This would be an experimental confirmation of Popescu's separation rather than a theoretical one.",
+    "kind": "experiment",
+    "builds_on": [
+     "popescu1994",
+     "werner1989"
+    ]
+   },
+   {
+    "title": "Clarify the role of local filtering",
+    "text": "Determine when local filtering before teleportation turns a non-violating state into a violating one and how this changes the fidelity. Results would connect hidden nonlocality to optimal LOCC-assisted teleportation.",
+    "kind": "theory",
+    "builds_on": [
+     "verstraete2003",
+     "horodecki1996"
+    ]
+   }
+  ]
+ },
+ "all-entangled-useful": {
+  "summary": "The qualitative answers are known; what is missing is a computable criterion for fidelity-useful states and a quantitative measure of activation gains.",
+  "directions": [
+   {
+    "title": "Find a computable criterion for fidelity usefulness",
+    "text": "Characterise the set of states whose LOCC-optimised singlet fraction exceeds 1/d, for instance with SDP relaxations of PPT or separable preprocessing. A tight, efficiently computable test would resolve the question for practical resource states.",
+    "kind": "theory",
+    "builds_on": [
+     "horodecki1999",
+     "verstraete2003"
+    ]
+   },
+   {
+    "title": "Quantify activation gains",
+    "text": "Compute how much a given entangled state raises the teleportation fidelity of a partner state in Masanes-type constructions, as a function of dimension. Explicit numbers would show whether activation has any practical value.",
+    "kind": "computation",
+    "builds_on": [
+     "masanes2006",
+     "horodecki1999act"
+    ]
+   },
+   {
+    "title": "Test teleportation witnesses on weakly entangled states",
+    "text": "Use photonic or trapped-ion resources with entanglement too weak to beat 2/3 and show a nonclassical teleportation witness. This would be the first demonstration of usefulness invisible to the fidelity benchmark.",
+    "kind": "experiment",
+    "builds_on": [
+     "cavalcanti2017"
+    ]
+   }
+  ]
+ },
+ "classical-communication-cost": {
+  "summary": "The two-bit cost for unknown states is settled; open work concerns approximate, multi-party and latency-limited settings.",
+  "directions": [
+   {
+    "title": "Map the trade-off for approximate teleportation",
+    "text": "Determine the minimum classical communication needed to reach fidelity F with a given entangled resource, for unknown qubits and qudits. A closed-form trade-off curve would guide protocol design where classical bandwidth is limited.",
+    "kind": "theory",
+    "builds_on": [
+     "bbcjpw1993",
+     "bennett2001rsp"
+    ]
+   },
+   {
+    "title": "Account for classical latency in network benchmarks",
+    "text": "Include the classical signalling delay and memory decoherence during it when reporting teleportation rates across networks. Standard reporting would make cross-platform comparisons fairer.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bbcjpw1993",
+     "bdsw1996"
+    ]
+   },
+   {
+    "title": "Demonstrate one-bit-per-qubit remote preparation",
+    "text": "Implement asymptotic-rate remote state preparation for known states on a photonic platform and measure the classical bits used per qubit. Approaching one bit per qubit would confirm the theoretical saving experimentally.",
+    "kind": "experiment",
+    "builds_on": [
+     "bennett2001rsp",
+     "lo2000"
+    ]
+   }
+  ]
+ },
+ "entanglement-purification": {
+  "summary": "Purification works in principle and in single-step demonstrations; effort should go to multi-round, memory-based purification at rate.",
+  "directions": [
+   {
+    "title": "Demonstrate multi-round purification with memories",
+    "text": "Perform two or more rounds of purification on stored pairs between network nodes and show fidelity rising with each round. This would test whether memory coherence supports nested purification.",
+    "kind": "experiment",
+    "builds_on": [
+     "kalb2017",
+     "bennett1996purif"
+    ]
+   },
+   {
+    "title": "Optimise purification for realistic noise",
+    "text": "Search numerically for purification circuits tailored to dephasing-dominated or loss-heralded noise in specific platforms. Higher yields at fixed target fidelity would directly reduce repeater resource costs.",
+    "kind": "computation",
+    "builds_on": [
+     "bdsw1996",
+     "deutsch1996"
+    ]
+   },
+   {
+    "title": "Compare purification with error-corrected links",
+    "text": "Model end-to-end teleportation rates for purification-based and encoding-based repeaters under the same hardware assumptions. A clear crossover map would show where purification remains the better choice.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bennett1996purif",
+     "bdsw1996"
+    ]
+   }
+  ]
+ },
+ "linear-optics-bsm-limit": {
+  "summary": "The 50% bound is proved; effort is best spent on circumventing it with ancillas, squeezing, encodings or efficient nonlinearities.",
+  "directions": [
+   {
+    "title": "Tabulate optimal success for given resources",
+    "text": "Compute the maximal Bell-measurement success probability for each combination of ancilla photons, squeezing and detector resolution, using numerical optimisation over linear interferometers. A table of bounds would show which resources give the largest gain per photon.",
+    "kind": "computation",
+    "builds_on": [
+     "calsamiglia2001",
+     "olivo2018"
+    ]
+   },
+   {
+    "title": "Pursue efficient photon-photon nonlinearities",
+    "text": "Develop cavity- or Rydberg-mediated photon-photon gates that perform deterministic Bell measurements with efficiencies above 50%. A heralded efficiency above one half would bypass the linear-optics bound entirely.",
+    "kind": "experiment",
+    "builds_on": [
+     "kim2001",
+     "lutkenhaus1999"
+    ]
+   },
+   {
+    "title": "Exploit encodings that ease the bound",
+    "text": "Study Bell measurements on multi-photon or hyperentangled encodings, where linear optics can do better per logical qubit. Results would identify encodings that make teleportation near-deterministic without nonlinearity.",
+    "kind": "theory",
+    "builds_on": [
+     "lutkenhaus1999",
+     "calsamiglia2001"
+    ]
+   }
+  ]
+ },
+ "ancilla-assisted-bsm": {
+  "summary": "The principle is shown; effort should go to higher-success demonstrations and to loss-aware resource analysis.",
+  "directions": [
+   {
+    "title": "Demonstrate a 75% Bell measurement",
+    "text": "Implement the Grice or Ewert-van Loock scheme with high-indistinguishability photon sources and photon-number-resolving detectors. A measured success near 75% would show the scheme scales beyond the first demonstration.",
+    "kind": "experiment",
+    "builds_on": [
+     "grice2011",
+     "ewert-vanloock2014",
+     "bayerbach2023"
+    ]
+   },
+   {
+    "title": "Use boosted measurements in teleportation",
+    "text": "Embed an ancilla-assisted Bell measurement in a full teleportation or swapping experiment and report the end-to-end success rate and fidelity. This would test whether the boost survives in a working protocol.",
+    "kind": "experiment",
+    "builds_on": [
+     "bayerbach2023"
+    ]
+   },
+   {
+    "title": "Quantify loss tolerance of boosted schemes",
+    "text": "Model the success probability of ancilla-assisted measurements under photon loss, distinguishability and detector inefficiency to find the break-even point with the standard 50% scheme. The result would set hardware targets for useful boosting.",
+    "kind": "computation",
+    "builds_on": [
+     "kilmer2019",
+     "olivo2018"
+    ]
+   }
+  ]
+ },
+ "klm-teleportation": {
+  "summary": "The theory is established; effort should go to resource reduction and to loss-tolerant implementations.",
+  "directions": [
+   {
+    "title": "Demonstrate an n/(n+1) teleporter with n of at least 2",
+    "text": "Build the KLM teleporter with a two-photon-or-larger entangled ancilla and show success probability above 50% with a single-qubit input. This would be the first direct test of the KLM scaling.",
+    "kind": "experiment",
+    "builds_on": [
+     "klm2001"
+    ]
+   },
+   {
+    "title": "Compare KLM and fusion overheads",
+    "text": "Compute photon counts per logical gate for KLM, Franson-modified and fusion-based schemes under the same loss model. A clear comparison would show which elements of KLM remain useful.",
+    "kind": "computation",
+    "builds_on": [
+     "klm2001",
+     "franson2002",
+     "browne2005"
+    ]
+   },
+   {
+    "title": "Integrate teleported gates on chip",
+    "text": "Implement heralded teleported gates in integrated photonics with on-chip sources and detectors. Rates and fidelities from such devices would test scalability claims.",
+    "kind": "experiment",
+    "builds_on": [
+     "okamoto2011",
+     "klm2001"
+    ]
+   }
+  ]
+ },
+ "bound-entanglement-limit": {
+  "summary": "The standalone no-go is proved; open problems concern activation and the existence of NPT bound entanglement.",
+  "directions": [
+   {
+    "title": "Quantify activation advantages",
+    "text": "For explicit bound entangled states, compute the maximal increase in conclusive teleportation fidelity of partner states. Tables of gains by dimension would show whether activation matters in practice.",
+    "kind": "computation",
+    "builds_on": [
+     "masanes2006",
+     "horodecki1999act"
+    ]
+   },
+   {
+    "title": "Test the NPT bound entanglement question numerically",
+    "text": "Use SDP hierarchies to search for non-distillable NPT states in low dimensions with consequences for teleportation fidelity. A proof or counterexample would resolve a long-standing problem connected to this node.",
+    "kind": "theory",
+    "builds_on": [
+     "horodecki1998bound",
+     "horodecki1999"
+    ]
+   },
+   {
+    "title": "Demonstrate the no-go experimentally",
+    "text": "Prepare a bound entangled photonic state and measure teleportation fidelity, showing it stays below 2/(d+1) while an activation partner raises another state's performance. This would illustrate both sides of the result.",
+    "kind": "experiment",
+    "builds_on": [
+     "horodecki1999",
+     "masanes2006"
+    ]
+   }
+  ]
+ },
+ "plob-bound": {
+  "summary": "The bound is proved; effort should go to beating it with memory-based repeaters at practical distances.",
+  "directions": [
+   {
+    "title": "Beat PLOB with entanglement distribution",
+    "text": "Distribute entanglement across a two-link repeater with memories over deployed fibre and show the heralded rate exceeds -log2(1-η) for the total loss. This would demonstrate genuine repeater advantage for teleportation.",
+    "kind": "experiment",
+    "builds_on": [
+     "pirandola2017",
+     "bhaskar2020"
+    ]
+   },
+   {
+    "title": "Close capacity gaps for thermal channels",
+    "text": "Tighten upper and lower bounds on two-way capacities of thermal-loss and amplifier channels. Matching bounds would give exact benchmarks for noisy links.",
+    "kind": "theory",
+    "builds_on": [
+     "pirandola2017",
+     "wtb2017"
+    ]
+   },
+   {
+    "title": "Standardise repeater-advantage reporting",
+    "text": "Define a common method for comparing experimental rates with PLOB, including finite-size effects and detector inefficiencies. This would make claims of repeater advantage comparable across groups.",
+    "kind": "synthesis",
+    "builds_on": [
+     "pirandola2017",
+     "takeoka2014",
+     "minder2019"
+    ]
+   }
+  ]
+ },
+ "teleportation-stretching": {
+  "summary": "The method is established for covariant channels; the gap is tight bounds for channels lacking that symmetry.",
+  "directions": [
+   {
+    "title": "Tighten port-based simulation bounds",
+    "text": "Use optimal port-based teleportation results to improve capacity bounds for non-covariant channels. Bounds approaching known lower bounds would make the method broadly useful.",
+    "kind": "theory",
+    "builds_on": [
+     "pirandola2019npj",
+     "christandl2021"
+    ]
+   },
+   {
+    "title": "Apply stretching to network topologies",
+    "text": "Compute end-to-end capacity bounds for realistic network graphs with mixed channel types using stretching. Results would benchmark planned quantum networks.",
+    "kind": "computation",
+    "builds_on": [
+     "pirandola2017",
+     "pirandola2018qst"
+    ]
+   },
+   {
+    "title": "Review rigour for bosonic channels",
+    "text": "Collect the conditions under which asymptotic teleportation simulation is valid for infinite-dimensional channels, with energy constraints made explicit. A consolidated statement would settle remaining technical disputes.",
+    "kind": "synthesis",
+    "builds_on": [
+     "pirandola2018qst",
+     "wtb2017"
+    ]
+   }
+  ]
+ },
+ "programmable-processor-no-go": {
+  "summary": "The no-go is settled; effort should go to tight resource trade-offs and practical approximate processors.",
+  "directions": [
+   {
+    "title": "Close program-size bounds at moderate error",
+    "text": "Find matching bounds on program dimension for approximate universal processors when ε is not small. A complete trade-off curve would settle the quantitative no-programming question.",
+    "kind": "theory",
+    "builds_on": [
+     "kubicki2019",
+     "yang2020"
+    ]
+   },
+   {
+    "title": "Benchmark PBT against optimal programming",
+    "text": "Compare port-based teleportation with optimal programming protocols in program qubits for fixed error and dimension. This would show when teleportation-based processors are near-optimal.",
+    "kind": "computation",
+    "builds_on": [
+     "yang2020",
+     "christandl2021",
+     "ishizaka2008"
+    ]
+   },
+   {
+    "title": "Demonstrate a small programmable processor",
+    "text": "Implement a probabilistic or port-based processor for single-qubit unitaries on a trapped-ion or superconducting device and measure fidelity versus program size. Data would test the predicted trade-offs.",
+    "kind": "experiment",
+    "builds_on": [
+     "nielsen-chuang1997",
+     "ishizaka2008"
+    ]
+   }
+  ]
+ },
+ "pbt-convergence": {
+  "summary": "Fixed-dimension scaling is known; open problems are joint scaling, constants, and efficient implementations.",
+  "directions": [
+   {
+    "title": "Determine joint dimension-port scaling",
+    "text": "Find the asymptotic fidelity when d and N grow together, as needed for non-local computation bounds. Tight results would sharpen position-based cryptography attacks.",
+    "kind": "theory",
+    "builds_on": [
+     "christandl2021",
+     "beigi-konig2011"
+    ]
+   },
+   {
+    "title": "Build efficient PBT circuits",
+    "text": "Design polynomial-size circuits for the optimal PBT measurement using Schur-Weyl structure. Such circuits would make PBT experiments feasible beyond a few ports.",
+    "kind": "computation",
+    "builds_on": [
+     "studzinski2017",
+     "mozrzymas2018"
+    ]
+   },
+   {
+    "title": "Demonstrate PBT with several ports",
+    "text": "Implement deterministic PBT with three or more ports on a small processor and compare measured fidelity with predicted scaling. This would give the first test of convergence behaviour.",
+    "kind": "experiment",
+    "builds_on": [
+     "ishizaka2009",
+     "mozrzymas2018"
+    ]
+   },
+   {
+    "title": "Exploit multi-port schemes",
+    "text": "Analyse multi-port PBT for channel simulation and programming tasks, quantifying the gains per port. Results would show where multi-port variants are preferable.",
+    "kind": "theory",
+    "builds_on": [
+     "mozrzymas2021",
+     "pirandola2019npj"
+    ]
+   }
+  ]
+ },
+ "cv-finite-squeezing": {
+  "summary": "The limit is established; effort should go to integrating high squeezing into teleporters and testing non-Gaussian enhancements.",
+  "directions": [
+   {
+    "title": "Integrate 10+ dB squeezing into teleportation",
+    "text": "Build a CV teleporter using sources above 10 dB with low-loss homodyne detection. Fidelities above 0.9 would show the bound can be approached.",
+    "kind": "experiment",
+    "builds_on": [
+     "vahlbruch2016",
+     "yukawa2008"
+    ]
+   },
+   {
+    "title": "Test photon subtraction gains",
+    "text": "Implement photon-subtracted EPR resources and measure teleportation fidelity versus Gaussian resources at matched squeezing. Data would quantify practical non-Gaussian gains.",
+    "kind": "experiment",
+    "builds_on": [
+     "opatrny2000",
+     "braunstein-kimble1998"
+    ]
+   },
+   {
+    "title": "Model loss budgets",
+    "text": "Compute fidelity limits including detector efficiency, propagation loss and phase noise for realistic setups. Results would set component targets for high-fidelity CV teleportation.",
+    "kind": "computation",
+    "builds_on": [
+     "braunstein-kimble1998",
+     "furusawa1998"
+    ]
+   }
+  ]
+ },
+ "entanglement-swapping": {
+  "summary": "The physics is settled; effort should go into high-fidelity, high-rate, multi-hop swapping with memories.",
+  "directions": [
+   {
+    "title": "Chain swaps across three or more links",
+    "text": "Demonstrate heralded entanglement swapping across at least three consecutive memory-backed links and report end-to-end fidelity and rate. Progress means a fidelity well above 0.5 for the long-distance pair with memory decoherence explicitly budgeted.",
+    "kind": "experiment",
+    "builds_on": [
+     "pompili2021",
+     "hermans2022"
+    ]
+   },
+   {
+    "title": "Model error accumulation in swap chains",
+    "text": "Build a simple error model combining Bell-measurement errors, memory dephasing and heralding inefficiency to predict how fidelity decays with the number of swaps. Compare against published multi-node data to identify which error dominates.",
+    "kind": "theory",
+    "builds_on": [
+     "briegel1998",
+     "hermans2022"
+    ]
+   }
+  ]
+ },
+ "quantum-repeater": {
+  "summary": "Theory is mature; the gap is hardware: efficient multiplexed memories, telecom interfaces and high-fidelity local operations.",
+  "directions": [
+   {
+    "title": "Beat the repeaterless bound with two nodes",
+    "text": "Operate two memory-based repeater nodes in series over deployed fibre and certify an entanglement or key rate above the PLOB bound for the same total loss. This would be the first multi-node repeater advantage outside the laboratory.",
+    "kind": "experiment",
+    "builds_on": [
+     "bhaskar2020",
+     "knaut2024",
+     "langenfeld2021"
+    ]
+   },
+   {
+    "title": "Compare repeater architectures under common hardware assumptions",
+    "text": "Benchmark DLCZ-type, single-emitter and all-photonic repeaters with one consistent parameter set for loss, memory time and gate error. Output a map of which architecture wins in which parameter regime.",
+    "kind": "computation",
+    "builds_on": [
+     "briegel1998",
+     "dlcz2001",
+     "azuma2015"
+    ]
+   }
+  ]
+ },
+ "free-space-teleportation": {
+  "summary": "Terrestrial records are established; value lies in reliability and in linking free-space channels to memories.",
+  "directions": [
+   {
+    "title": "Teleport in daylight conditions",
+    "text": "Show free-space teleportation over tens of kilometres in daylight using spectral, spatial and temporal filtering, reporting fidelity versus background count rate. This would remove a major duty-cycle limitation of free-space links.",
+    "kind": "experiment",
+    "builds_on": [
+     "yin2012",
+     "ma2012"
+    ]
+   },
+   {
+    "title": "Terminate a free-space link in a memory",
+    "text": "Teleport a photonic qubit across a long free-space channel onto a quantum memory and verify fidelity after storage. This would join free-space links to repeater architectures.",
+    "kind": "experiment",
+    "builds_on": [
+     "ma2012"
+    ]
+   }
+  ]
+ },
+ "satellite-teleportation": {
+  "summary": "The demonstration is established; next steps concern memories, rates and continuous operation.",
+  "directions": [
+   {
+    "title": "Satellite-mediated teleportation between ground nodes",
+    "text": "Use satellite down-link entanglement shared between two ground stations as the teleportation resource for a locally prepared qubit. Report fidelity and rate per pass.",
+    "kind": "experiment",
+    "builds_on": [
+     "yin2017sat",
+     "ren2017"
+    ]
+   },
+   {
+    "title": "Model global teleportation with satellites and memories",
+    "text": "Estimate end-to-end rates for satellite constellations feeding ground memories, including pass duration, weather and memory time. Identify which parameter most limits a useful global link.",
+    "kind": "computation",
+    "builds_on": [
+     "ren2017",
+     "wehner2018"
+    ]
+   }
+  ]
+ },
+ "metropolitan-fibre-teleportation": {
+  "summary": "Photonic field teleportation is established; the open edge is integration with memories and network control.",
+  "directions": [
+   {
+    "title": "Teleport into a memory across deployed fibre",
+    "text": "Combine a deployed metropolitan link with a solid-state or atomic memory receiver and verify the stored teleported state. Report fidelity, rate and storage time.",
+    "kind": "experiment",
+    "builds_on": [
+     "knaut2024",
+     "valivarthi2020"
+    ]
+   },
+   {
+    "title": "Standardise field-teleportation benchmarks",
+    "text": "Collect field teleportation results and report them on a common basis: distance, loss, rate, state and process fidelity, and whether feed-forward was active. This would make field results comparable.",
+    "kind": "synthesis",
+    "builds_on": [
+     "valivarthi2016",
+     "sun2016",
+     "valivarthi2020"
+    ]
+   }
+  ]
+ },
+ "coexistence-teleportation": {
+  "summary": "Replication and scaling to realistic traffic loads are the priority.",
+  "directions": [
+   {
+    "title": "Replicate on a live carrier network",
+    "text": "Repeat coexistence teleportation on a production network carrying many wavelength channels and report fidelity versus total classical power. This would test whether the noise budget holds beyond one channel.",
+    "kind": "experiment",
+    "builds_on": [
+     "thomas2024"
+    ]
+   },
+   {
+    "title": "Map the Raman noise budget",
+    "text": "Model Raman noise for various quantum and classical band allocations and fibre lengths, and predict the maximum classical power for a target fidelity. Validate against published coexistence data.",
+    "kind": "computation",
+    "builds_on": [
+     "thomas2024"
+    ]
+   }
+  ]
+ },
+ "network-node-teleportation": {
+  "summary": "Effort should go to rate, distance and node count.",
+  "directions": [
+   {
+    "title": "Raise rate with multiplexed links",
+    "text": "Use multiplexing or higher-efficiency photon collection to raise the teleporter preparation rate by an order of magnitude while keeping fidelity above 2/3. Report the rate-fidelity trade-off.",
+    "kind": "experiment",
+    "builds_on": [
+     "hermans2022"
+    ]
+   },
+   {
+    "title": "Separate nodes by kilometres",
+    "text": "Repeat non-neighbour teleportation with nodes in separate buildings using telecom conversion. Report fidelity and how memory protection scales with link latency.",
+    "kind": "experiment",
+    "builds_on": [
+     "hermans2022",
+     "knaut2024"
+    ]
+   }
+  ]
+ },
+ "memory-assisted-advantage": {
+  "summary": "Push from laboratory advantage to deployed, overhead-inclusive advantage.",
+  "directions": [
+   {
+    "title": "Certify an above-PLOB rate in the field",
+    "text": "Run a memory-assisted protocol over deployed fibre with tens of decibels of loss and count every overhead, including classical communication latency. Progress is a certified rate above the repeaterless bound.",
+    "kind": "experiment",
+    "builds_on": [
+     "bhaskar2020",
+     "knaut2024"
+    ]
+   },
+   {
+    "title": "Clarify figures of merit",
+    "text": "Write a short synthesis of which comparisons (loss-equivalent direct transmission, PLOB bound, practical QKD) different experiments use, and what each claims. This would make memory-advantage claims comparable.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bhaskar2020",
+     "langenfeld2021"
+    ]
+   }
+  ]
+ },
+ "all-photonic-repeater": {
+  "summary": "Progress depends on deterministic photonic graph-state sources and higher-efficiency Bell measurements.",
+  "directions": [
+   {
+    "title": "Generate repeater graph states deterministically",
+    "text": "Use a single quantum emitter to produce photonic graph states of the size needed for a minimal repeater, and report state fidelity and photon efficiency. Progress means scaling beyond a few photons without post-selection.",
+    "kind": "experiment",
+    "builds_on": [
+     "azuma2015",
+     "li2019"
+    ]
+   },
+   {
+    "title": "Set hardware thresholds",
+    "text": "Compute the photon-source efficiency, detector efficiency and Bell-measurement success required for an all-photonic segment to beat direct transmission. Compare with current quantum-dot source data.",
+    "kind": "computation",
+    "builds_on": [
+     "azuma2015"
+    ]
+   }
+  ]
+ },
+ "quantum-internet-vision": {
+  "summary": "Balance hardware milestones with protocol and application work for small networks.",
+  "directions": [
+   {
+    "title": "Build a metropolitan memory network that teleports on demand",
+    "text": "Connect three or more memory nodes across a city and teleport states between arbitrary pairs on request. Report latency, fidelity and success rate.",
+    "kind": "experiment",
+    "builds_on": [
+     "hermans2022",
+     "knaut2024"
+    ]
+   },
+   {
+    "title": "Define useful applications per network stage",
+    "text": "Identify which applications require teleportation at each Wehner et al. stage and the minimum fidelity and rate needed. This would prioritise hardware targets.",
+    "kind": "synthesis",
+    "builds_on": [
+     "wehner2018",
+     "kimble2008"
+    ]
+   }
+  ]
+ },
+ "gate-teleportation": {
+  "summary": "The principle is settled; work on resource overhead and hardware integration.",
+  "directions": [
+   {
+    "title": "Reduce resource-state overhead",
+    "text": "Compare resource-state costs for teleported Clifford and non-Clifford gates across leading codes. Output concrete counts of qubits and time steps per teleported gate.",
+    "kind": "computation",
+    "builds_on": [
+     "gottesman-chuang1999",
+     "knill2005",
+     "bravyi-kitaev2005"
+    ]
+   },
+   {
+    "title": "Teleport non-Clifford gates between modules",
+    "text": "Demonstrate teleportation of a non-Clifford gate between separate modules using a verified resource state. Report process fidelity against a locally applied gate.",
+    "kind": "experiment",
+    "builds_on": [
+     "chou2018",
+     "main2025"
+    ]
+   }
+  ]
+ },
+ "measurement-based-qc": {
+  "summary": "Theory is mature; effort goes to building large, low-loss cluster states.",
+  "directions": [
+   {
+    "title": "Demonstrate a fault-tolerant cluster-state primitive",
+    "text": "Prepare a three-dimensional cluster fragment large enough to show a topologically protected logical operation. Report logical error rates versus physical error.",
+    "kind": "experiment",
+    "builds_on": [
+     "raussendorf-briegel2001",
+     "bartolucci2023"
+    ]
+   },
+   {
+    "title": "Map teleportation to measurement patterns",
+    "text": "Write a clear correspondence between teleportation circuits and measurement patterns for common gate sets. This would help compile circuits for photonic hardware.",
+    "kind": "synthesis",
+    "builds_on": [
+     "raussendorf-briegel2001",
+     "gottesman-chuang1999"
+    ]
+   }
+  ]
+ },
+ "magic-state-injection": {
+  "summary": "Concentrate on lowering overhead and demonstrating full distillation-plus-injection loops.",
+  "directions": [
+   {
+    "title": "Run a full encoded distillation round",
+    "text": "Perform one round of magic-state distillation on encoded qubits and inject the output into a logical circuit. Report output infidelity relative to input.",
+    "kind": "experiment",
+    "builds_on": [
+     "bravyi-kitaev2005",
+     "gupta2024magic"
+    ]
+   },
+   {
+    "title": "Update overhead estimates",
+    "text": "Compare distillation and newer magic-state preparation approaches in qubit-time volume for a fixed target algorithm. A clear table would guide hardware planning.",
+    "kind": "computation",
+    "builds_on": [
+     "bravyi-kitaev2005"
+    ]
+   }
+  ]
+ },
+ "teleported-gate-experiments": {
+  "summary": "Raise remote-entanglement rate and fidelity to match local gates.",
+  "directions": [
+   {
+    "title": "Close the gap to local gate fidelity",
+    "text": "Improve remote entanglement fidelity and feed-forward so that teleported two-qubit gates exceed 99% fidelity. Report the error budget separating link, local and memory errors.",
+    "kind": "experiment",
+    "builds_on": [
+     "main2025",
+     "wan2019"
+    ]
+   },
+   {
+    "title": "Scale to multiple modules",
+    "text": "Link three or more modules and run a circuit that needs teleported gates across all pairs. Report circuit fidelity and the scheduling overhead of remote entanglement.",
+    "kind": "experiment",
+    "builds_on": [
+     "main2025"
+    ]
+   }
+  ]
+ },
+ "logical-qubit-teleportation": {
+  "summary": "Replicate on other platforms and extend to larger codes and remote modules.",
+  "directions": [
+   {
+    "title": "Teleport a logical qubit between modules",
+    "text": "Use remote entanglement to create an encoded Bell pair across two modules and teleport a logical qubit. Report logical fidelity against the physical teleportation baseline.",
+    "kind": "experiment",
+    "builds_on": [
+     "ryan-anderson2024",
+     "main2025"
+    ]
+   },
+   {
+    "title": "Scale code distance",
+    "text": "Repeat logical teleportation at distance 5 or above and show logical error decreasing with distance. This would confirm the fault-tolerance claim.",
+    "kind": "experiment",
+    "builds_on": [
+     "ryan-anderson2024"
+    ]
+   }
+  ]
+ },
+ "fusion-based-qc": {
+  "summary": "Hardware loss budgets and experimental fusion networks are the priority.",
+  "directions": [
+   {
+    "title": "Demonstrate logical error suppression with fusions",
+    "text": "Build a small fusion network from resource states and show that a logical error rate falls as the network grows. Report per-fusion loss and success probabilities alongside logical error.",
+    "kind": "experiment",
+    "builds_on": [
+     "bartolucci2023"
+    ]
+   },
+   {
+    "title": "Audit end-to-end photon loss budgets",
+    "text": "Compile measured losses for sources, chips, switches, delays and detectors and compare with fusion-network thresholds. Identify the largest gap to threshold.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bartolucci2023"
+    ]
+   }
+  ]
+ },
+ "wormhole-teleportation": {
+  "summary": "Separate generic scrambling-teleportation physics from genuinely holographic features.",
+  "directions": [
+   {
+    "title": "Test larger non-commuting models",
+    "text": "Run wormhole-inspired teleportation on larger, non-commuting SYK-like Hamiltonians and test size winding for operators not used in training. Results would directly address the main criticism.",
+    "kind": "experiment",
+    "builds_on": [
+     "jafferis2022",
+     "kobrin2023",
+     "brown2023wormhole"
+    ]
+   },
+   {
+    "title": "Define discriminating signatures",
+    "text": "Specify observables that distinguish gravitational teleportation from generic scrambling teleportation at accessible sizes, and compute them classically for candidate models. This would set fair criteria for future claims.",
+    "kind": "theory",
+    "builds_on": [
+     "brown2023wormhole",
+     "kobrin2023",
+     "jafferis2023reply"
+    ]
+   }
+  ]
+ },
+ "energy-teleportation": {
+  "summary": "Careful energy accounting and larger systems matter more than new proposals.",
+  "directions": [
+   {
+    "title": "Publish full energy accounting",
+    "text": "For an implemented QET protocol, account for energy injected by Alice's measurement, Bob's operation and control fields, and show where the extracted energy comes from. This would clarify what is being claimed.",
+    "kind": "theory",
+    "builds_on": [
+     "hotta2008prd",
+     "rodriguez-briones2023"
+    ]
+   },
+   {
+    "title": "Demonstrate QET in a many-body chain",
+    "text": "Implement QET on a spin chain of at least ten sites and measure how extractable energy falls with distance. Compare with ground-state entanglement bounds.",
+    "kind": "experiment",
+    "builds_on": [
+     "ikeda2023",
+     "hotta2008"
+    ]
+   }
+  ]
+ },
+ "postselected-ctc": {
+  "summary": "Clarify foundations and operational differences between CTC models.",
+  "directions": [
+   {
+    "title": "Compare CTC models operationally",
+    "text": "Identify experimentally accessible tasks where Deutsch and P-CTC predictions differ and run small photonic simulations. Report which features are model-specific.",
+    "kind": "experiment",
+    "builds_on": [
+     "lloyd2011",
+     "deutsch1991ctc",
+     "svetlichny2011"
+    ]
+   },
+   {
+    "title": "Connect P-CTCs to holographic teleportation",
+    "text": "Examine whether post-selected teleportation models relate to wormhole teleportation in holography. A clear statement of overlap or difference would help both lines.",
+    "kind": "theory",
+    "builds_on": [
+     "lloyd2011",
+     "gao-jafferis-wall2017"
+    ]
+   }
+  ]
+ },
+ "information-flow-interpretation": {
+  "summary": "Philosophical clarity rather than new experiments is the main lever.",
+  "directions": [
+   {
+    "title": "Survey local and nonlocal accounts",
+    "text": "Write a comparative account of Deutsch-Hayden, gauge-based and nonlocal descriptions of teleportation, with a common worked example. This would clarify where accounts disagree substantively.",
+    "kind": "synthesis",
+    "builds_on": [
+     "deutsch-hayden2000",
+     "timpson2005",
+     "wallace-timpson2007"
+    ]
+   },
+   {
+    "title": "Apply descriptors to wormhole teleportation",
+    "text": "Use Heisenberg-picture descriptors to track information in a scrambling teleportation protocol. The result would show whether holographic and local accounts are compatible.",
+    "kind": "theory",
+    "builds_on": [
+     "deutsch-hayden2000",
+     "brown2023wormhole"
+    ]
+   }
+  ]
+ }
+}

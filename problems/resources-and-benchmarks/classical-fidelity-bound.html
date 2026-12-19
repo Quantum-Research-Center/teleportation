@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 2/3 classical benchmark · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=classical-fidelity-bound">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Resources &amp; benchmarks</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Resources &amp; benchmarks</div>
+<h1>The 2/3 classical benchmark</h1>
+<p class="claim">Without shared entanglement, the average fidelity of teleporting an unknown qubit cannot exceed 2/3 (2/(d+1) in dimension d), so beating this value certifies quantum teleportation.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Teleportation is only interesting if it does better than measuring the input and sending a classical description. For a uniformly random qubit the best measure-and-prepare strategy reaches an average fidelity of 2/3, and in dimension d it reaches 2/(d+1). This threshold is the standard test that an experiment or a noisy entangled resource actually performs quantum teleportation.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Optimal single-copy state estimation gives average fidelity 2/3 for a uniformly random qubit, and (N+1)/(N+2) from N copies. For a d-level system the classical limit is 2/(d+1), and the optimal teleportation fidelity of a resource with maximal LOCC-reachable singlet fraction F is (dF+1)/(d+1). Photonic, ionic, atomic and solid-state experiments routinely report fidelities of 0.75 to 0.99 against this threshold.</p>
+<blockquote>Optimal single-copy estimation fidelity (N+1)/(N+2) gives 2/3 for N = 1 (Massar and Popescu 1995, main result).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
+<ol class="traj">
+<li>
+<div class="yr">1994</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Popescu used the measure-and-prepare limit of 2/3 to ask which mixed states are useful for teleportation, showing that some Werner states with local models still beat it.</p>
+<div class="src">Popescu (1994). <a href="https://doi.org/10.1103/PhysRevLett.72.797" target="_blank" rel="noopener"><i>Bell&#x27;s inequalities versus teleportation: What is nonlocality?</i></a>. Phys. Rev. Lett. 72, 797 (1994)</div>
+</div></li>
+<li>
+<div class="yr">1995</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Massar and Popescu derived the optimal fidelity (N+1)/(N+2) for estimating a qubit from N copies, fixing 2/3 as the single-copy classical limit.</p>
+<div class="src">Massar, Popescu (1995). <a href="https://doi.org/10.1103/PhysRevLett.74.1259" target="_blank" rel="noopener"><i>Optimal Extraction of Information from Finite Quantum Ensembles</i></a>. Phys. Rev. Lett. 74, 1259 (1995)</div>
+</div></li>
+<li>
+<div class="yr">1997</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>The first photonic teleportation experiment was judged against the 2/3 threshold, which became the default benchmark for later experiments.</p>
+<div class="src">Bouwmeester, Pan, Mattle, Eibl, Weinfurter, Zeilinger (1997). <a href="https://doi.org/10.1038/37539" target="_blank" rel="noopener"><i>Experimental quantum teleportation</i></a>. Nature 390, 575 (1997) · arXiv:1901.11004</div>
+</div></li>
+<li>
+<div class="yr">1999</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The Horodeckis related the optimal teleportation fidelity to the singlet fraction, (dF+1)/(d+1), and generalised the classical limit to 2/(d+1).</p>
+<div class="src">Horodecki, Horodecki, Horodecki (1999). <a href="https://doi.org/10.1103/PhysRevA.60.1888" target="_blank" rel="noopener"><i>General teleportation channel, singlet fraction, and quasidistillation</i></a>. Phys. Rev. A 60, 1888 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Teleportation witnesses using full input-output data showed that average fidelity alone can miss nonclassical teleportation, refining how the benchmark is used.</p>
+<div class="src">Cavalcanti, Skrzypczyk, Šupić (2017). <a href="https://doi.org/10.1103/PhysRevLett.119.110501" target="_blank" rel="noopener"><i>All Entangled States can Demonstrate Nonclassical Teleportation</i></a>. Phys. Rev. Lett. 119, 110501 (2017) · arXiv:1607.03249</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The 2/3 figure assumes uniformly distributed pure inputs and an average over them; benchmarks for restricted input sets, worst-case fidelity, and finite-statistics certification are less standardised. Whether average-fidelity benchmarks miss useful entangled resources is addressed by finer witnesses.</p>
+<p class="note"><span class="lbl">What would move it</span> The bound itself is settled; progress lies in standardised, statistically rigorous certification for restricted input sets and high dimensions.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The threshold is proven; effort is best spent on rigorous, loophole-aware certification protocols for experiments, especially in high dimensions.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Standardise finite-statistics certification</h3><span class=kind>Theory</span></div>
+<p>Develop confidence-region methods that certify F &gt; 2/(d+1) from a finite number of trials with a chosen set of test states, including systematic errors in state preparation. Progress would be a protocol adopted across platforms that reports a p-value against the classical hypothesis rather than a point estimate.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.74.1259" target="_blank" rel="noopener">Optimal state estimation</a> (1995); <a href="https://doi.org/10.1103/PhysRevA.60.1888" target="_blank" rel="noopener">Fidelity-singlet fraction relation</a> (1999)</div>
+</li>
+<li>
+<div class="dhead"><h3>Benchmark worst-case and restricted-ensemble fidelity</h3><span class=kind>Computation</span></div>
+<p>Derive classical limits for worst-case fidelity and for practical test ensembles such as six polarisation states or mutually unbiased bases in dimension d. A tabulated set of thresholds would let experiments using few input states make correct claims.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.74.1259" target="_blank" rel="noopener">Optimal state estimation</a> (1995)</div>
+</li>
+<li>
+<div class="dhead"><h3>Compare fidelity benchmarks with teleportation witnesses on data</h3><span class=kind>Synthesis</span></div>
+<p>Reanalyse published teleportation data with both average fidelity and SDP-based teleportation witnesses to see where they disagree. This would show whether experiments near the threshold have under- or over-claimed quantum performance.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.119.110501" target="_blank" rel="noopener">Nonclassical teleportation witnesses</a> (2017); <a href="https://doi.org/10.1103/PhysRevA.60.1888" target="_blank" rel="noopener">Fidelity-singlet fraction relation</a> (1999)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/standard-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Standard qubit teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../limits-and-no-go/bound-entanglement-limit.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Bound entanglement cannot beat 2/3</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../protocols-and-variants/qudit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>High-dimensional (qudit) teleportation</span><small>Protocols &amp; variants</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Popescu (1994). <a href="https://doi.org/10.1103/PhysRevLett.72.797" target="_blank" rel="noopener"><i>Bell&#x27;s inequalities versus teleportation: What is nonlocality?</i></a>. Phys. Rev. Lett. 72, 797 (1994)</li>
+<li>Massar, Popescu (1995). <a href="https://doi.org/10.1103/PhysRevLett.74.1259" target="_blank" rel="noopener"><i>Optimal Extraction of Information from Finite Quantum Ensembles</i></a>. Phys. Rev. Lett. 74, 1259 (1995)</li>
+<li>Horodecki, Horodecki, Horodecki (1999). <a href="https://doi.org/10.1103/PhysRevA.60.1888" target="_blank" rel="noopener"><i>General teleportation channel, singlet fraction, and quasidistillation</i></a>. Phys. Rev. A 60, 1888 (1999)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

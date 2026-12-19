@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entanglement swapping · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=entanglement-swapping">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Networks &amp; long distance</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Networks &amp; long distance</div>
+<h1>Entanglement swapping</h1>
+<p class="claim">Teleporting one half of an entangled pair (entanglement swapping) entangles particles that never interacted.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Entanglement swapping applies teleportation to a particle that is itself entangled, so the entanglement is transferred to a particle that never interacted with its new partner. It is the operation that joins short entangled links into long ones, and is therefore the basic step of every repeater and multi-node teleportation scheme.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>A Bell-state measurement on one particle from each of two independent entangled pairs projects the two remaining particles into an entangled state; this is teleportation of entanglement. It was proposed in 1993 and demonstrated with photons in 1998, and is now routine on photonic, ion, atom and solid-state-spin platforms, including heralded swapping on a middle network node.</p>
+<blockquote>Pan et al. entangled photons that never interacted via a Bell measurement on their partners (Abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-conjectured"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg> Conjectured</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
+<ol class="traj">
+<li>
+<div class="yr">1993</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>The teleportation paper already noted that teleporting one member of an entangled pair transfers its entanglement to the receiver.</p>
+<div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1993</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="2 2"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Conjectured</div>
+<p>Zukowski, Zeilinger, Horne and Ekert proposed swapping explicitly as a way to obtain event-ready entangled pairs heralded by a Bell measurement.</p>
+<div class="src">Żukowski, Zeilinger, Horne, Ekert (1993). <a href="https://doi.org/10.1103/PhysRevLett.71.4287" target="_blank" rel="noopener"><i>“Event-ready-detectors” Bell experiment via entanglement swapping</i></a>. Phys. Rev. Lett. 71, 4287 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1998</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Pan et al. demonstrated swapping with two pulsed down-conversion pairs, entangling photons that had never interacted.</p>
+<div class="src">Pan, Bouwmeester, Weinfurter, Zeilinger (1998). <a href="https://doi.org/10.1103/PhysRevLett.80.3891" target="_blank" rel="noopener"><i>Experimental entanglement swapping: entangling photons that never interacted</i></a>. Phys. Rev. Lett. 80, 3891 (1998)</div>
+</div></li>
+<li>
+<div class="yr">2021</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Pompili et al. performed heralded entanglement swapping on the middle node of a three-node NV-centre network with memory storage.</p>
+<div class="src">Pompili, Hermans, Baier et al. (2021). <a href="https://doi.org/10.1126/science.abg1919" target="_blank" rel="noopener"><i>Realization of a multinode quantum network of remote solid-state qubits</i></a>. Science 372, 259 (2021)</div>
+</div></li>
+<li>
+<div class="yr">2022</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Hermans et al. used swapping on the middle node to build a teleporter between non-neighbouring nodes, connecting swapping directly to network teleportation.</p>
+<div class="src">Hermans, Pompili, Beukers, Baier, Borregaard, Hanson (2022). <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener"><i>Qubit teleportation between non-neighbouring nodes in a quantum network</i></a>. Nature 605, 663 (2022) · arXiv:2110.11373</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Swapping fidelity and rate across many hops with realistic memories remain the bottleneck; deterministic, high-fidelity swapping of photonic links at scale has not been shown.</p>
+<p class="note"><span class="lbl">What would move it</span> Repeated swapping across several memory nodes with end-to-end fidelity above useful thresholds, at rates exceeding direct transmission, would move the frontier.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The physics is settled; effort should go into high-fidelity, high-rate, multi-hop swapping with memories.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Chain swaps across three or more links</h3><span class=kind>Experiment</span></div>
+<p>Demonstrate heralded entanglement swapping across at least three consecutive memory-backed links and report end-to-end fidelity and rate. Progress means a fidelity well above 0.5 for the long-distance pair with memory decoherence explicitly budgeted.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.abg1919" target="_blank" rel="noopener">Delft three-node network</a> (2021); <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener">Delft non-neighbour teleportation</a> (2022)</div>
+</li>
+<li>
+<div class="dhead"><h3>Model error accumulation in swap chains</h3><span class=kind>Theory</span></div>
+<p>Build a simple error model combining Bell-measurement errors, memory dephasing and heralding inefficiency to predict how fidelity decays with the number of swaps. Compare against published multi-node data to identify which error dominates.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.81.5932" target="_blank" rel="noopener">Quantum repeater proposal</a> (1998); <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener">Delft non-neighbour teleportation</a> (2022)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/quantum-repeater.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation-based quantum repeaters</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../protocols-and-variants/standard-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Standard qubit teleportation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../protocols-and-variants/composite-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleporting composite systems</span><small>Protocols &amp; variants</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Żukowski, Zeilinger, Horne, Ekert (1993). <a href="https://doi.org/10.1103/PhysRevLett.71.4287" target="_blank" rel="noopener"><i>“Event-ready-detectors” Bell experiment via entanglement swapping</i></a>. Phys. Rev. Lett. 71, 4287 (1993)</li>
+<li>Pan, Bouwmeester, Weinfurter, Zeilinger (1998). <a href="https://doi.org/10.1103/PhysRevLett.80.3891" target="_blank" rel="noopener"><i>Experimental entanglement swapping: entangling photons that never interacted</i></a>. Phys. Rev. Lett. 80, 3891 (1998)</li>
+<li>Pompili, Hermans, Baier et al. (2021). <a href="https://doi.org/10.1126/science.abg1919" target="_blank" rel="noopener"><i>Realization of a multinode quantum network of remote solid-state qubits</i></a>. Science 372, 259 (2021)</li>
+<li>Hermans, Pompili, Beukers, Baier, Borregaard, Hanson (2022). <a href="https://doi.org/10.1038/s41586-022-04697-y" target="_blank" rel="noopener"><i>Qubit teleportation between non-neighbouring nodes in a quantum network</i></a>. Nature 605, 663 (2022) · arXiv:2110.11373</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

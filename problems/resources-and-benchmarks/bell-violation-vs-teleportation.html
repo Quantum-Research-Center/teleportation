@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teleportation without Bell violation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=bell-violation-vs-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Resources &amp; benchmarks</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Resources &amp; benchmarks</div>
+<h1>Teleportation without Bell violation</h1>
+<p class="claim">A state need not violate a Bell inequality to teleport better than classically, so teleportation usefulness and Bell nonlocality are different resources.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Early intuition held that the nonlocality behind Bell violations is what makes teleportation work. Popescu showed that states with a local hidden-variable model can still teleport above the classical limit, separating the two notions. The result shapes how resources are compared and certified in teleportation.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Werner states with mixing parameter p between 1/3 and 1/2 admit a local hidden-variable model for projective measurements yet give teleportation fidelity (1+p)/2 above 2/3. Conversely, every two-qubit state that violates CHSH gives fidelity above 2/3. Bell violation is therefore sufficient but not necessary for useful two-qubit teleportation.</p>
+<blockquote>Popescu (1994) showed local-model Werner states still teleport above 2/3 (abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1989</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Werner constructed entangled mixed states whose projective-measurement statistics admit a local model, separating entanglement from Bell nonlocality.</p>
+<div class="src">Werner (1989). <a href="https://doi.org/10.1103/PhysRevA.40.4277" target="_blank" rel="noopener"><i>Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model</i></a>. Phys. Rev. A 40, 4277 (1989)</div>
+</div></li>
+<li>
+<div class="yr">1993</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Teleportation was introduced with a maximally entangled pair, leaving open which mixed states are useful.</p>
+<div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1994</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Popescu showed that Werner states with local models can teleport with fidelity above 2/3, so usefulness does not require Bell violation.</p>
+<div class="src">Popescu (1994). <a href="https://doi.org/10.1103/PhysRevLett.72.797" target="_blank" rel="noopener"><i>Bell&#x27;s inequalities versus teleportation: What is nonlocality?</i></a>. Phys. Rev. Lett. 72, 797 (1994)</div>
+</div></li>
+<li>
+<div class="yr">1996</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The Horodeckis proved the converse direction for two qubits: any CHSH-violating state is useful for teleportation.</p>
+<div class="src">Horodecki, Horodecki, Horodecki (1996). <a href="https://doi.org/10.1016/0375-9601(96)00639-1" target="_blank" rel="noopener"><i>Teleportation, Bell&#x27;s inequalities and inseparability</i></a>. Phys. Lett. A 222, 21 (1996)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Teleportation witnesses extended the separation, showing all entangled states give nonclassical teleportation data regardless of Bell violation.</p>
+<div class="src">Cavalcanti, Skrzypczyk, Šupić (2017). <a href="https://doi.org/10.1103/PhysRevLett.119.110501" target="_blank" rel="noopener"><i>All Entangled States can Demonstrate Nonclassical Teleportation</i></a>. Phys. Rev. Lett. 119, 110501 (2017) · arXiv:1607.03249</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The precise relationship in higher dimensions and with general (POVM) measurements, and the role of hidden nonlocality revealed by local filtering, are only partly mapped.</p>
+<p class="note"><span class="lbl">What would move it</span> A complete characterisation in higher dimensions linking teleportation fidelity, steering and Bell nonlocality would close the remaining questions.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The basic separation is proven; effort should go to quantitative maps between teleportation, steering and nonlocality in higher dimensions.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Map teleportation fidelity against steering and Bell violation</h3><span class=kind>Computation</span></div>
+<p>For families of qudit states, compute teleportation fidelity, steerability and Bell violation together and identify which implications hold. A diagram of strict inclusions in each dimension would make the resource hierarchy explicit.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.72.797" target="_blank" rel="noopener">Teleportation versus Bell violation</a> (1994); <a href="https://doi.org/10.1016/0375-9601(96)00639-1" target="_blank" rel="noopener">CHSH violation implies usefulness</a> (1996); <a href="https://doi.org/10.1103/PhysRevA.60.1888" target="_blank" rel="noopener">Fidelity-singlet fraction relation</a> (1999)</div>
+</li>
+<li>
+<div class="dhead"><h3>Demonstrate useful teleportation with a local-model state</h3><span class=kind>Experiment</span></div>
+<p>Prepare photonic Werner states in the local-model region and show teleportation fidelity above 2/3 with error bars excluding the threshold. This would be an experimental confirmation of Popescu&#x27;s separation rather than a theoretical one.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.72.797" target="_blank" rel="noopener">Teleportation versus Bell violation</a> (1994); <a href="https://doi.org/10.1103/PhysRevA.40.4277" target="_blank" rel="noopener">Werner states</a> (1989)</div>
+</li>
+<li>
+<div class="dhead"><h3>Clarify the role of local filtering</h3><span class=kind>Theory</span></div>
+<p>Determine when local filtering before teleportation turns a non-violating state into a violating one and how this changes the fidelity. Results would connect hidden nonlocality to optimal LOCC-assisted teleportation.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.90.097901" target="_blank" rel="noopener">Optimal two-qubit teleportation</a> (2003); <a href="https://doi.org/10.1016/0375-9601(96)00639-1" target="_blank" rel="noopener">CHSH violation implies usefulness</a> (1996)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../resources-and-benchmarks/all-entangled-useful.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Is every entangled state useful?</span><small>Resources &amp; benchmarks</small></a></li>
+<li><a href="../resources-and-benchmarks/classical-fidelity-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The 2/3 classical benchmark</span><small>Resources &amp; benchmarks</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Werner (1989). <a href="https://doi.org/10.1103/PhysRevA.40.4277" target="_blank" rel="noopener"><i>Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model</i></a>. Phys. Rev. A 40, 4277 (1989)</li>
+<li>Popescu (1994). <a href="https://doi.org/10.1103/PhysRevLett.72.797" target="_blank" rel="noopener"><i>Bell&#x27;s inequalities versus teleportation: What is nonlocality?</i></a>. Phys. Rev. Lett. 72, 797 (1994)</li>
+<li>Horodecki, Horodecki, Horodecki (1996). <a href="https://doi.org/10.1016/0375-9601(96)00639-1" target="_blank" rel="noopener"><i>Teleportation, Bell&#x27;s inequalities and inseparability</i></a>. Phys. Lett. A 222, 21 (1996)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

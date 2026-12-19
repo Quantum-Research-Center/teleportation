@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ground-to-satellite teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=satellite-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Networks &amp; long distance</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Networks &amp; long distance</div>
+<h1>Ground-to-satellite teleportation</h1>
+<p class="claim">Qubits have been teleported from a ground station to a low-Earth-orbit satellite over up to 1400 km.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Most of a satellite link passes through near-vacuum, so loss grows much more slowly with ground distance than in fibre. The Micius experiments showed that teleportation and entanglement distribution work on orbital scales, a prerequisite for a global quantum internet.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Ren et al. (2017) teleported single-photon qubits from the Ngari ground station to the Micius satellite through an up-link of 500-1400 km, with average fidelity 0.80 ± 0.01 for six states. The same satellite distributed entangled pairs to ground stations 1203 km apart.</p>
+<blockquote>Six input states teleported with average fidelity 0.80 ± 0.01 (Ren et al., abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2012</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Long free-space teleportation over 97 km demonstrated the tracking and loss tolerance needed for space links.</p>
+<div class="src">Yin, Ren, Lu et al. (2012). <a href="https://doi.org/10.1038/nature11332" target="_blank" rel="noopener"><i>Quantum teleportation and entanglement distribution over 100-kilometre free-space channels</i></a>. Nature 488, 185 (2012) · arXiv:1205.2024</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Micius distributed entanglement to two ground stations 1203 km apart, violating a Bell inequality.</p>
+<div class="src">Yin, Cao, Li et al. (2017). <a href="https://doi.org/10.1126/science.aan3211" target="_blank" rel="noopener"><i>Satellite-based entanglement distribution over 1200 kilometers</i></a>. Science 356, 1140 (2017)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Ren et al. teleported qubits from ground to satellite over up to 1400 km with fidelity 0.80.</p>
+<div class="src">Ren, Xu, Yong et al. (2017). <a href="https://doi.org/10.1038/nature23675" target="_blank" rel="noopener"><i>Ground-to-satellite quantum teleportation</i></a>. Nature 549, 70 (2017) · arXiv:1707.00934</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Satellite teleportation between two ground nodes with memories, at useful rates and with day-time operation, has not been demonstrated.</p>
+<p class="note"><span class="lbl">What would move it</span> Satellite-assisted teleportation between two distant ground memories would move this node toward network use.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The demonstration is established; next steps concern memories, rates and continuous operation.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Satellite-mediated teleportation between ground nodes</h3><span class=kind>Experiment</span></div>
+<p>Use satellite down-link entanglement shared between two ground stations as the teleportation resource for a locally prepared qubit. Report fidelity and rate per pass.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1126/science.aan3211" target="_blank" rel="noopener">Micius 1200 km entanglement</a> (2017); <a href="https://doi.org/10.1038/nature23675" target="_blank" rel="noopener">Micius up-link teleportation</a> (2017)</div>
+</li>
+<li>
+<div class="dhead"><h3>Model global teleportation with satellites and memories</h3><span class=kind>Computation</span></div>
+<p>Estimate end-to-end rates for satellite constellations feeding ground memories, including pass duration, weather and memory time. Identify which parameter most limits a useful global link.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/nature23675" target="_blank" rel="noopener">Micius up-link teleportation</a> (2017); <a href="https://doi.org/10.1126/science.aam9288" target="_blank" rel="noopener">Quantum internet stages</a> (2018)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/free-space-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation over 100 km of free space</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../networks-and-distance/quantum-internet-vision.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>A teleportation-based quantum internet</span><small>Networks &amp; long distance</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Ren, Xu, Yong et al. (2017). <a href="https://doi.org/10.1038/nature23675" target="_blank" rel="noopener"><i>Ground-to-satellite quantum teleportation</i></a>. Nature 549, 70 (2017) · arXiv:1707.00934</li>
+<li>Yin, Cao, Li et al. (2017). <a href="https://doi.org/10.1126/science.aan3211" target="_blank" rel="noopener"><i>Satellite-based entanglement distribution over 1200 kilometers</i></a>. Science 356, 1140 (2017)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

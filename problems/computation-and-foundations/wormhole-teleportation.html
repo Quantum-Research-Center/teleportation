@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traversable-wormhole teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=wormhole-teleportation">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Traversable-wormhole teleportation</h1>
+<p class="claim">Wormhole-inspired teleportation protocols on quantum processors may reproduce dynamics dual to a traversable wormhole.</p>
+<div class="meta-row"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span><span class="hint">A proposal or recent result, not yet independently confirmed.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">In holography, two entangled black holes are joined by a wormhole, and coupling them can make the wormhole traversable. On the quantum side, this is a teleportation protocol in a strongly scrambling system. Experiments aim to observe this protocol on quantum hardware, but whether small simulations say anything about gravity is contested.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Gao, Jafferis and Wall (2017) showed a boundary coupling makes a holographic wormhole traversable, which corresponds to a teleportation protocol in the dual quantum system. Jafferis et al. (2022) ran a learned, sparsified SYK-inspired teleportation protocol with 164 two-qubit gates on nine Sycamore qubits and reported wormhole-like signatures, including perfect size winding and an asymmetry between negative and positive couplings.</p>
+<blockquote>Kobrin et al. found the learned Hamiltonian does not exhibit thermalization (arXiv abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span> <span class="arr">→</span> <span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span> <span class="arr">→</span> <span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span></p>
+<ol class="traj">
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Gao, Jafferis and Wall showed a double-trace coupling renders a wormhole traversable, suggesting a teleportation interpretation.</p>
+<div class="src">Gao, Jafferis, Wall (2017). <a href="https://doi.org/10.1007/JHEP12(2017)151" target="_blank" rel="noopener"><i>Traversable wormholes via a double trace deformation</i></a>. J. High Energy Phys. 2017(12), 151 (2017) · arXiv:1608.05687</div>
+</div></li>
+<li>
+<div class="yr">2022</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Claimed</div>
+<p>Jafferis et al. reported wormhole-dynamics signatures from a learned teleportation Hamiltonian on Sycamore.</p>
+<div class="src">Jafferis, Zlokapa, Lykken et al. (2022). <a href="https://doi.org/10.1038/s41586-022-05424-3" target="_blank" rel="noopener"><i>Traversable wormhole dynamics on a quantum processor</i></a>. Nature 612, 51 (2022); Author Correction Nature 640, E32 (2025)</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Brown et al. developed teleportation by size winding as the mechanism and proposed laboratory tests.</p>
+<div class="src">Brown, Gharibyan, Leichenauer et al. (2023). <a href="https://doi.org/10.1103/PRXQuantum.4.010320" target="_blank" rel="noopener"><i>Quantum gravity in the lab. I. Teleportation by size and traversable wormholes</i></a>. PRX Quantum 4, 010320 (2023)</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Setback · Claimed</div>
+<p>Kobrin, Schuster and Yao argued the signals are generic for small commuting models and do not show gravitational dynamics.</p>
+<div class="src">Kobrin, Schuster, Yao (2023). <a href="https://arxiv.org/abs/2302.07897" target="_blank" rel="noopener"><i>Comment on “Traversable wormhole dynamics on a quantum processor”</i></a>. arXiv:2302.07897 (2023)</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Claimed</div>
+<p>The original authors replied that the critique agrees on size winding and scrambling and concerns counterfactual scenarios.</p>
+<div class="src">Jafferis, Zlokapa, Lykken et al. (2023). <a href="https://arxiv.org/abs/2303.15423" target="_blank" rel="noopener"><i>Comment on “Comment on ‘Traversable wormhole dynamics on a quantum processor’”</i></a>. arXiv:2303.15423 (2023)</div>
+</div></li>
+<li>
+<div class="yr">2025</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Claimed</div>
+<p>A published author correction clarified that a Fig. 3b caption refers to correlators averaged over all fermions.</p>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Whether the 2022 experiment probes gravitational physics is disputed. Kobrin, Schuster and Yao argued the learned Hamiltonian does not thermalise and matches SYK only on training operators; the authors replied that the comment concedes size winding and scrambling at the teleportation time. The question remains unresolved.</p>
+<p class="note"><span class="lbl">What would move it</span> Larger experiments with non-commuting Hamiltonians that show size winding and thermalisation for operators outside the training set would test the gravitational interpretation.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Separate generic scrambling-teleportation physics from genuinely holographic features.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Test larger non-commuting models</h3><span class=kind>Experiment</span></div>
+<p>Run wormhole-inspired teleportation on larger, non-commuting SYK-like Hamiltonians and test size winding for operators not used in training. Results would directly address the main criticism.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/s41586-022-05424-3" target="_blank" rel="noopener">Sycamore wormhole teleportation</a> (2022); <a href="https://arxiv.org/abs/2302.07897" target="_blank" rel="noopener">Kobrin-Schuster-Yao comment</a> (2023); <a href="https://doi.org/10.1103/PRXQuantum.4.010320" target="_blank" rel="noopener">Teleportation by size</a> (2023)</div>
+</li>
+<li>
+<div class="dhead"><h3>Define discriminating signatures</h3><span class=kind>Theory</span></div>
+<p>Specify observables that distinguish gravitational teleportation from generic scrambling teleportation at accessible sizes, and compute them classically for candidate models. This would set fair criteria for future claims.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PRXQuantum.4.010320" target="_blank" rel="noopener">Teleportation by size</a> (2023); <a href="https://arxiv.org/abs/2302.07897" target="_blank" rel="noopener">Kobrin-Schuster-Yao comment</a> (2023); <a href="https://arxiv.org/abs/2303.15423" target="_blank" rel="noopener">Authors&#x27; reply on wormhole</a> (2023)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/information-flow-interpretation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>Where does the information travel?</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Gao, Jafferis, Wall (2017). <a href="https://doi.org/10.1007/JHEP12(2017)151" target="_blank" rel="noopener"><i>Traversable wormholes via a double trace deformation</i></a>. J. High Energy Phys. 2017(12), 151 (2017) · arXiv:1608.05687</li>
+<li>Jafferis, Zlokapa, Lykken et al. (2022). <a href="https://doi.org/10.1038/s41586-022-05424-3" target="_blank" rel="noopener"><i>Traversable wormhole dynamics on a quantum processor</i></a>. Nature 612, 51 (2022); Author Correction Nature 640, E32 (2025)</li>
+<li>Brown, Gharibyan, Leichenauer et al. (2023). <a href="https://doi.org/10.1103/PRXQuantum.4.010320" target="_blank" rel="noopener"><i>Quantum gravity in the lab. I. Teleportation by size and traversable wormholes</i></a>. PRX Quantum 4, 010320 (2023)</li>
+<li>Kobrin, Schuster, Yao (2023). <a href="https://arxiv.org/abs/2302.07897" target="_blank" rel="noopener"><i>Comment on “Traversable wormhole dynamics on a quantum processor”</i></a>. arXiv:2302.07897 (2023)</li>
+<li>Jafferis, Zlokapa, Lykken et al. (2023). <a href="https://arxiv.org/abs/2303.15423" target="_blank" rel="noopener"><i>Comment on “Comment on ‘Traversable wormhole dynamics on a quantum processor’”</i></a>. arXiv:2303.15423 (2023)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

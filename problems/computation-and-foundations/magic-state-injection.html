@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic-state injection · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=magic-state-injection">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Magic-state injection</h1>
+<p class="claim">Non-Clifford gates can be applied fault-tolerantly by distilling magic states and consuming them through gate teleportation.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Most error-correcting codes provide cheap Clifford gates but no fault-tolerant non-Clifford gate. Magic-state injection solves this by preparing a special state, purifying it, and teleporting it into the computation to apply the missing gate. It is one of the main uses of teleportation inside a quantum computer.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Bravyi and Kitaev (2005) showed that Clifford operations plus distillation of noisy ancillas into magic states give universal computation, with a distillation threshold of about 65% polarisation. The magic state is consumed by a teleportation-like circuit; encoded magic states have been prepared above break-even on hardware.</p>
+<blockquote>Distillation converges above a polarisation threshold of about 65% (Bravyi and Kitaev, arXiv abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1999</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Gate teleportation showed that resource states can supply gates via teleportation.</p>
+<div class="src">Gottesman, Chuang (1999). <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener"><i>Demonstrating the viability of universal quantum computation using teleportation and single-qubit operations</i></a>. Nature 402, 390 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2005</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Bravyi and Kitaev introduced magic-state distillation with explicit thresholds.</p>
+<div class="src">Bravyi, Kitaev (2005). <a href="https://doi.org/10.1103/PhysRevA.71.022316" target="_blank" rel="noopener"><i>Universal quantum computation with ideal Clifford gates and noisy ancillas</i></a>. Phys. Rev. A 71, 022316 (2005) · arXiv:quant-ph/0403025</div>
+</div></li>
+<li>
+<div class="yr">2019</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Litinski&#x27;s lattice-surgery layouts made magic-state consumption the central cost in surface-code resource estimates.</p>
+<div class="src">Litinski (2019). <a href="https://doi.org/10.22331/q-2019-03-05-128" target="_blank" rel="noopener"><i>A game of surface codes: large-scale quantum computing with lattice surgery</i></a>. Quantum 3, 128 (2019)</div>
+</div></li>
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Gupta et al. encoded a magic state with fidelity beyond the best physical magic state.</p>
+<div class="src">Gupta, Sundaresan, Alexander et al. (2024). <a href="https://doi.org/10.1038/s41586-023-06846-3" target="_blank" rel="noopener"><i>Encoding a magic state with beyond break-even fidelity</i></a>. Nature 625, 259 (2024)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Distillation overhead dominates resource estimates for fault-tolerant computers; cheaper alternatives (such as cultivation or codes with transversal non-Clifford gates) are under active development.</p>
+<p class="note"><span class="lbl">What would move it</span> Demonstrated distillation of encoded magic states with logical error below the input, followed by injection, would advance the node.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Concentrate on lowering overhead and demonstrating full distillation-plus-injection loops.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Run a full encoded distillation round</h3><span class=kind>Experiment</span></div>
+<p>Perform one round of magic-state distillation on encoded qubits and inject the output into a logical circuit. Report output infidelity relative to input.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.71.022316" target="_blank" rel="noopener">Magic-state distillation</a> (2005); <a href="https://doi.org/10.1038/s41586-023-06846-3" target="_blank" rel="noopener">Break-even magic state</a> (2024)</div>
+</li>
+<li>
+<div class="dhead"><h3>Update overhead estimates</h3><span class=kind>Computation</span></div>
+<p>Compare distillation and newer magic-state preparation approaches in qubit-time volume for a fixed target algorithm. A clear table would guide hardware planning.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.71.022316" target="_blank" rel="noopener">Magic-state distillation</a> (2005)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/gate-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gate teleportation</span><small>Computation &amp; foundations</small></a></li>
+<li><a href="../computation-and-foundations/logical-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Teleporting encoded logical qubits</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Gottesman, Chuang (1999). <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener"><i>Demonstrating the viability of universal quantum computation using teleportation and single-qubit operations</i></a>. Nature 402, 390 (1999)</li>
+<li>Bravyi, Kitaev (2005). <a href="https://doi.org/10.1103/PhysRevA.71.022316" target="_blank" rel="noopener"><i>Universal quantum computation with ideal Clifford gates and noisy ancillas</i></a>. Phys. Rev. A 71, 022316 (2005) · arXiv:quant-ph/0403025</li>
+<li>Gupta, Sundaresan, Alexander et al. (2024). <a href="https://doi.org/10.1038/s41586-023-06846-3" target="_blank" rel="noopener"><i>Encoding a magic state with beyond break-even fidelity</i></a>. Nature 625, 259 (2024)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

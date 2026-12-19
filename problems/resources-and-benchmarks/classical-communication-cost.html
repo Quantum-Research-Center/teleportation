@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two classical bits, no signalling · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=classical-communication-cost">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Resources &amp; benchmarks</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Resources &amp; benchmarks</div>
+<h1>Two classical bits, no signalling</h1>
+<p class="claim">Teleporting an unknown qubit requires two classical bits per qubit, which prevents teleportation from signalling faster than light.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Teleportation transmits a quantum state using shared entanglement plus a classical message, and the classical message is what makes it consistent with relativity. Two bits per qubit are sufficient and necessary for unknown states. Knowing where this cost can be reduced, for example for known states, defines the classical-communication budget of quantum networks.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>The original protocol uses one ebit and two classical bits per qubit, and 2 log2 d bits for a d-level system. Fewer bits would allow superluminal signalling when combined with superdense coding, so two bits are necessary. When the sender knows the state, remote state preparation can asymptotically use one bit per qubit with extra entanglement.</p>
+<blockquote>Teleportation uses one EPR pair and two classical bits per qubit (Bennett et al. 1993, abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1992</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Superdense coding showed one qubit plus an ebit carries two classical bits, the dual of teleportation.</p>
+<div class="src">Bennett, Wiesner (1992). <a href="https://doi.org/10.1103/PhysRevLett.69.2881" target="_blank" rel="noopener"><i>Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states</i></a>. Phys. Rev. Lett. 69, 2881 (1992)</div>
+</div></li>
+<li>
+<div class="yr">1993</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Bennett et al. showed two classical bits and one ebit suffice to teleport a qubit, and argued fewer would violate causality.</p>
+<div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
+</div></li>
+<li>
+<div class="yr">1996</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Bennett, DiVincenzo, Smolin and Wootters showed two-way classical communication can distil more entanglement than one-way for noisy resources, sharpening the role of classical messages.</p>
+<div class="src">Bennett, DiVincenzo, Smolin, Wootters (1996). <a href="https://doi.org/10.1103/PhysRevA.54.3824" target="_blank" rel="noopener"><i>Mixed-state entanglement and quantum error correction</i></a>. Phys. Rev. A 54, 3824 (1996)</div>
+</div></li>
+<li>
+<div class="yr">2000</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Lo showed that for some ensembles of known states, remote preparation needs less classical communication than teleportation.</p>
+<div class="src">Lo (2000). <a href="https://doi.org/10.1103/PhysRevA.62.012313" target="_blank" rel="noopener"><i>Classical-communication cost in distributed quantum-information processing: A generalization of quantum-communication complexity</i></a>. Phys. Rev. A 62, 012313 (2000)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>Remote state preparation was shown to approach one classical bit per qubit for known states given extra entanglement, half the teleportation cost.</p>
+<div class="src">Bennett, DiVincenzo, Shor, Smolin, Terhal, Wootters (2001). <a href="https://doi.org/10.1103/PhysRevLett.87.077902" target="_blank" rel="noopener"><i>Remote State Preparation</i></a>. Phys. Rev. Lett. 87, 077902 (2001)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Exact trade-offs between entanglement, classical communication and fidelity for approximate or restricted-ensemble teleportation are only partly known.</p>
+<p class="note"><span class="lbl">What would move it</span> Tight resource trade-offs for approximate teleportation and for network protocols with shared classical side channels would complete the picture.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The two-bit cost for unknown states is settled; open work concerns approximate, multi-party and latency-limited settings.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Map the trade-off for approximate teleportation</h3><span class=kind>Theory</span></div>
+<p>Determine the minimum classical communication needed to reach fidelity F with a given entangled resource, for unknown qubits and qudits. A closed-form trade-off curve would guide protocol design where classical bandwidth is limited.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener">Original teleportation protocol</a> (1993); <a href="https://doi.org/10.1103/PhysRevLett.87.077902" target="_blank" rel="noopener">Remote state preparation trade-offs</a> (2001)</div>
+</li>
+<li>
+<div class="dhead"><h3>Account for classical latency in network benchmarks</h3><span class=kind>Synthesis</span></div>
+<p>Include the classical signalling delay and memory decoherence during it when reporting teleportation rates across networks. Standard reporting would make cross-platform comparisons fairer.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener">Original teleportation protocol</a> (1993); <a href="https://doi.org/10.1103/PhysRevA.54.3824" target="_blank" rel="noopener">Mixed-state entanglement and QEC</a> (1996)</div>
+</li>
+<li>
+<div class="dhead"><h3>Demonstrate one-bit-per-qubit remote preparation</h3><span class=kind>Experiment</span></div>
+<p>Implement asymptotic-rate remote state preparation for known states on a photonic platform and measure the classical bits used per qubit. Approaching one bit per qubit would confirm the theoretical saving experimentally.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.87.077902" target="_blank" rel="noopener">Remote state preparation trade-offs</a> (2001); <a href="https://doi.org/10.1103/PhysRevA.62.012313" target="_blank" rel="noopener">Remote state preparation (Lo)</a> (2000)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../protocols-and-variants/remote-state-preparation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Remote state preparation</span><small>Protocols &amp; variants</small></a></li>
+<li><a href="../protocols-and-variants/standard-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Standard qubit teleportation</span><small>Protocols &amp; variants</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Bennett, Wiesner (1992). <a href="https://doi.org/10.1103/PhysRevLett.69.2881" target="_blank" rel="noopener"><i>Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states</i></a>. Phys. Rev. Lett. 69, 2881 (1992)</li>
+<li>Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</li>
+<li>Bennett, DiVincenzo, Smolin, Wootters (1996). <a href="https://doi.org/10.1103/PhysRevA.54.3824" target="_blank" rel="noopener"><i>Mixed-state entanglement and quantum error correction</i></a>. Phys. Rev. A 54, 3824 (1996)</li>
+<li>Bennett, DiVincenzo, Shor, Smolin, Terhal, Wootters (2001). <a href="https://doi.org/10.1103/PhysRevLett.87.077902" target="_blank" rel="noopener"><i>Remote State Preparation</i></a>. Phys. Rev. Lett. 87, 077902 (2001)</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

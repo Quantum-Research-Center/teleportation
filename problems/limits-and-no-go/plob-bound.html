@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The repeaterless rate–loss bound · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=plob-bound">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Limits &amp; no-go results</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Limits &amp; no-go results</div>
+<h1>The repeaterless rate–loss bound</h1>
+<p class="claim">Without quantum repeaters, the rate of entanglement distribution, teleportation or secret key over a lossy channel of transmissivity η cannot exceed -log2(1-η), about 1.44η bits per use.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Photon loss in fibre grows exponentially with distance, and without repeaters it sets a hard ceiling on how much entanglement or key a link can carry. The PLOB bound gives that ceiling exactly for the pure-loss channel. Teleportation-based repeaters exist precisely to beat it.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Takeoka, Guha and Wilde bounded secret-key rates by log2((1+η)/(1-η)) in 2014. Pirandola, Laurenza, Ottaviani and Banchi showed that the two-way assisted capacities of the pure-loss channel equal -log2(1-η). Twin-field QKD with an untrusted middle station exceeded this bound in 2019, and memory-enhanced communication beat loss-equivalent direct transmission in 2020.</p>
+<blockquote>Pure-loss channel capacity -log2(1-η) for repeaterless communication (Pirandola et al. 2017, abstract).</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
+<ol class="traj">
+<li>
+<div class="yr">2014</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Takeoka, Guha and Wilde proved a rate-loss upper bound for any point-to-point QKD protocol.</p>
+<div class="src">Takeoka, Guha, Wilde (2014). <a href="https://doi.org/10.1038/ncomms6235" target="_blank" rel="noopener"><i>Fundamental rate-loss tradeoff for optical quantum key distribution</i></a>. Nat. Commun. 5, 5235 (2014)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Pirandola and colleagues established the exact repeaterless capacity -log2(1-η) of the pure-loss channel.</p>
+<div class="src">Pirandola, Laurenza, Ottaviani, Banchi (2017). <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener"><i>Fundamental limits of repeaterless quantum communications</i></a>. Nat. Commun. 8, 15043 (2017)</div>
+</div></li>
+<li>
+<div class="yr">2017</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Wilde, Tomamichel and Berta gave strong-converse bounds for private communication over such channels.</p>
+<div class="src">Wilde, Tomamichel, Berta (2017). <a href="https://doi.org/10.1109/TIT.2017.2648825" target="_blank" rel="noopener"><i>Converse Bounds for Private Communication Over Quantum Channels</i></a>. IEEE Trans. Inf. Theory 63, 1792 (2017)</div>
+</div></li>
+<li>
+<div class="yr">2018</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Twin-field QKD was proposed with rate scaling as the square root of η, able to exceed the bound using an untrusted relay.</p>
+<div class="src">Lucamarini, Yuan, Dynes, Shields (2018). <a href="https://doi.org/10.1038/s41586-018-0066-6" target="_blank" rel="noopener"><i>Overcoming the rate–distance limit of quantum key distribution without quantum repeaters</i></a>. Nature 557, 400 (2018)</div>
+</div></li>
+<li>
+<div class="yr">2019</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Evidence · Established</div>
+<p>Twin-field QKD exceeded the repeaterless secret-key capacity experimentally.</p>
+<div class="src">Minder, Pittaluga, Roberts et al. (2019). <a href="https://doi.org/10.1038/s41566-019-0377-7" target="_blank" rel="noopener"><i>Experimental quantum key distribution beyond the repeaterless secret key capacity</i></a>. Nat. Photon. 13, 334 (2019)</div>
+</div></li>
+<li>
+<div class="yr">2020</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>A quantum memory raised a communication rate above the loss-equivalent direct-transmission bound.</p>
+<div class="src">Bhaskar, Riedinger, Machielse et al. (2020). <a href="https://doi.org/10.1038/s41586-020-2103-5" target="_blank" rel="noopener"><i>Experimental demonstration of memory-enhanced quantum communication</i></a>. Nature 580, 60 (2020) · arXiv:1909.01323</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Exact capacities for thermal-loss and amplifier channels are not fully closed, and beating the bound for teleportation rates in deployed networks has yet to be shown.</p>
+<p class="note"><span class="lbl">What would move it</span> A teleportation or entanglement-distribution rate exceeding the PLOB bound over real long-distance fibre with memories would be the decisive milestone.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The bound is proved; effort should go to beating it with memory-based repeaters at practical distances.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Beat PLOB with entanglement distribution</h3><span class=kind>Experiment</span></div>
+<p>Distribute entanglement across a two-link repeater with memories over deployed fibre and show the heralded rate exceeds -log2(1-η) for the total loss. This would demonstrate genuine repeater advantage for teleportation.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener">PLOB repeaterless bound</a> (2017); <a href="https://doi.org/10.1038/s41586-020-2103-5" target="_blank" rel="noopener">Memory-enhanced communication</a> (2020)</div>
+</li>
+<li>
+<div class="dhead"><h3>Close capacity gaps for thermal channels</h3><span class=kind>Theory</span></div>
+<p>Tighten upper and lower bounds on two-way capacities of thermal-loss and amplifier channels. Matching bounds would give exact benchmarks for noisy links.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener">PLOB repeaterless bound</a> (2017); <a href="https://doi.org/10.1109/TIT.2017.2648825" target="_blank" rel="noopener">Strong converse for private capacity</a> (2017)</div>
+</li>
+<li>
+<div class="dhead"><h3>Standardise repeater-advantage reporting</h3><span class=kind>Synthesis</span></div>
+<p>Define a common method for comparing experimental rates with PLOB, including finite-size effects and detector inefficiencies. This would make claims of repeater advantage comparable across groups.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener">PLOB repeaterless bound</a> (2017); <a href="https://doi.org/10.1038/ncomms6235" target="_blank" rel="noopener">TGW rate-loss bound</a> (2014); <a href="https://doi.org/10.1038/s41566-019-0377-7" target="_blank" rel="noopener">Beyond PLOB experimentally</a> (2019)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../networks-and-distance/quantum-repeater.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation-based quantum repeaters</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../networks-and-distance/memory-assisted-advantage.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Beating direct transmission with memories</span><small>Networks &amp; long distance</small></a></li>
+<li><a href="../limits-and-no-go/teleportation-stretching.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation simulation of channels</span><small>Limits &amp; no-go results</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Takeoka, Guha, Wilde (2014). <a href="https://doi.org/10.1038/ncomms6235" target="_blank" rel="noopener"><i>Fundamental rate-loss tradeoff for optical quantum key distribution</i></a>. Nat. Commun. 5, 5235 (2014)</li>
+<li>Pirandola, Laurenza, Ottaviani, Banchi (2017). <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener"><i>Fundamental limits of repeaterless quantum communications</i></a>. Nat. Commun. 8, 15043 (2017)</li>
+<li>Minder, Pittaluga, Roberts et al. (2019). <a href="https://doi.org/10.1038/s41566-019-0377-7" target="_blank" rel="noopener"><i>Experimental quantum key distribution beyond the repeaterless secret key capacity</i></a>. Nat. Photon. 13, 334 (2019)</li>
+<li>Bhaskar, Riedinger, Machielse et al. (2020). <a href="https://doi.org/10.1038/s41586-020-2103-5" target="_blank" rel="noopener"><i>Experimental demonstration of memory-enhanced quantum communication</i></a>. Nature 580, 60 (2020) · arXiv:1909.01323</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>

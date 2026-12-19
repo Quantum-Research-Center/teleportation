@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Measurement-based computation as teleportation · Quantum teleportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a href="../../index.html?node=measurement-based-qc">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Computation &amp; foundations</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Computation &amp; foundations</div>
+<h1>Measurement-based computation as teleportation</h1>
+<p class="claim">A universal quantum computation can be run by single-qubit measurements on a cluster state, with information teleported along the cluster.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Measurement-based computation separates entangling resources from computation: first prepare a large entangled state, then compute by measuring. Each measurement teleports the logical information one step along the cluster while applying a gate, so teleportation is the engine of the model. It is the natural model for photonic hardware.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Raussendorf and Briegel (2001) showed that adaptive single-qubit measurements on a prepared cluster state implement any quantum computation. Each measurement step can be read as one-bit teleportation with a gate applied; Nielsen (2004) showed linear-optics clusters can be grown with teleportation-based gates.</p>
+<blockquote>The entangled cluster serves as a universal substrate for quantum computation (Raussendorf and Briegel, arXiv abstract).</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1999</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Gate teleportation showed computation can be driven by measurements on entangled resources.</p>
+<div class="src">Gottesman, Chuang (1999). <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener"><i>Demonstrating the viability of universal quantum computation using teleportation and single-qubit operations</i></a>. Nature 402, 390 (1999)</div>
+</div></li>
+<li>
+<div class="yr">2001</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Raussendorf and Briegel introduced the one-way computer on cluster states.</p>
+<div class="src">Raussendorf, Briegel (2001). <a href="https://doi.org/10.1103/PhysRevLett.86.5188" target="_blank" rel="noopener"><i>A one-way quantum computer</i></a>. Phys. Rev. Lett. 86, 5188 (2001) · arXiv:quant-ph/0010033</div>
+</div></li>
+<li>
+<div class="yr">2004</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Nielsen showed clusters can be built efficiently with probabilistic linear-optics gates.</p>
+<div class="src">Nielsen (2004). <a href="https://doi.org/10.1103/PhysRevLett.93.040503" target="_blank" rel="noopener"><i>Optical quantum computation using cluster states</i></a>. Phys. Rev. Lett. 93, 040503 (2004)</div>
+</div></li>
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>Fusion-based computation reorganised photonic measurement-based computing around small resource states and fusions.</p>
+<div class="src">Bartolucci, Birchall, Bombín et al. (2023). <a href="https://doi.org/10.1038/s41467-023-36493-1" target="_blank" rel="noopener"><i>Fusion-based quantum computation</i></a>. Nat. Commun. 14, 912 (2023) · arXiv:2101.09310</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Large, high-fidelity cluster states with fault tolerance and low loss remain experimentally challenging, especially photonically.</p>
+<p class="note"><span class="lbl">What would move it</span> Fault-tolerant measurement-based computation on a large photonic cluster would mark the next step.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Theory is mature; effort goes to building large, low-loss cluster states.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Demonstrate a fault-tolerant cluster-state primitive</h3><span class=kind>Experiment</span></div>
+<p>Prepare a three-dimensional cluster fragment large enough to show a topologically protected logical operation. Report logical error rates versus physical error.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.86.5188" target="_blank" rel="noopener">One-way quantum computer</a> (2001); <a href="https://doi.org/10.1038/s41467-023-36493-1" target="_blank" rel="noopener">Fusion-based QC</a> (2023)</div>
+</li>
+<li>
+<div class="dhead"><h3>Map teleportation to measurement patterns</h3><span class=kind>Synthesis</span></div>
+<p>Write a clear correspondence between teleportation circuits and measurement patterns for common gate sets. This would help compile circuits for photonic hardware.</p>
+<div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.86.5188" target="_blank" rel="noopener">One-way quantum computer</a> (2001); <a href="https://doi.org/10.1038/46503" target="_blank" rel="noopener">Gate teleportation</a> (1999)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../computation-and-foundations/gate-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Gate teleportation</span><small>Computation &amp; foundations</small></a></li>
+<li><a href="../computation-and-foundations/fusion-based-qc.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Fusion-based quantum computation</span><small>Computation &amp; foundations</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Raussendorf, Briegel (2001). <a href="https://doi.org/10.1103/PhysRevLett.86.5188" target="_blank" rel="noopener"><i>A one-way quantum computer</i></a>. Phys. Rev. Lett. 86, 5188 (2001) · arXiv:quant-ph/0010033</li>
+<li>Nielsen (2004). <a href="https://doi.org/10.1103/PhysRevLett.93.040503" target="_blank" rel="noopener"><i>Optical quantum computation using cluster states</i></a>. Phys. Rev. Lett. 93, 040503 (2004)</li>
+<li>Bartolucci, Birchall, Bombín et al. (2023). <a href="https://doi.org/10.1038/s41467-023-36493-1" target="_blank" rel="noopener"><i>Fusion-based quantum computation</i></a>. Nat. Commun. 14, 912 (2023) · arXiv:2101.09310</li>
+</ul></section>
+</main><footer class="wrap">Written from each source's abstract, results and outlook, and from later work found up to December 2026. Research directions are suggestions drawn from those sources, not results. Nothing here re-derives proofs or re-runs simulations.</footer>
+</body>
+</html>
