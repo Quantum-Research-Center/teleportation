@@ -1,0 +1,11 @@
+{
+  "title": "Quantum teleportation",
+  "objective": "To understand teleportation as a general principle for moving quantum information: what entanglement and communication it requires, how faithful it can be, and what it makes possible in networks and computation.",
+  "description": "A map of teleportation protocols, the experiments that implement them and the benchmarks used to judge how well they transfer a quantum state.",
+  "places": [
+    "quantum-teleportation",
+    "teleportation-protocol-bennett",
+    "gottesman-chuang-gate-teleportation",
+    "entanglement-swapping"
+  ]
+}
