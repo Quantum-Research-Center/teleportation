@@ -7,9 +7,11 @@ no-go theorems that bound it, and its roles in quantum networks, computation and
 Live site: https://quantumresearch.center/teleportation/
 
 It follows the format of the sibling map
-[quantumexperiments](https://github.com/Quantum-Research-Center/quantumexperiments): a radial map
-in `index.html`, plus one generated page per node with the problem, what is known, what is open, how
-the question got where it is, and research directions to take next.
+[quantumexperiments](https://github.com/Quantum-Research-Center/quantumexperiments). `index.html` has
+two maps of the same nodes: a round map that places each one by branch and by the year of its earliest
+source, and a status map that shows what is settled and what is open. Each node also has a generated
+page with the problem, what is known, what is open, how the question got where it is, and research
+directions to take next.
 
 ## Branches
 
@@ -33,17 +35,21 @@ the question got where it is, and research directions to take next.
 | ◇ | Claimed | A proposal or recent result, not yet independently confirmed (or contested) |
 | ✕ | No-go | Shown impossible, or the naive statement is false |
 
-Hollow and diamond marks are the frontier.
+Marks in colour (conjectured, open, claimed) are the frontier.
 
 ## Repository layout
 
 ```
-index.html            the radial map (D3); its inline DATA is generated from claims.json
+index.html            the two maps, no libraries; its inline DATA is generated from claims.json
 claims.json           papers and nodes: id, claim, label, status, branch, known, unknown, evidence, related
 trajectories.json     per node: overview, dated steps (precursor → origin → … → where it stands), outlook
 directions.json       per node: summary and research directions (theory, computation, experiment, synthesis)
 build_problems.py     validates the data and generates problems/ and the map's DATA
 problems/             generated pages — do not edit by hand
+build_branches.py     lists the active git branches and their pages in branches/index.html
+branches/             branches/index.html is generated; the pages of branch X go in branches/X/
+assets/               the center's logo, icon and logo font
+project.json          what this project says about itself on the center's research pages
 questions.md          scratch list of questions not yet on the map
 .github/workflows/    GitHub Pages deployment
 ```
@@ -60,12 +66,15 @@ It checks the data (valid statuses and branches, every paper key and related id 
 rebuilds `problems/` from scratch and refreshes the data embedded in `index.html`. Open `index.html`
 in a browser, or serve the folder (for example `python3 -m http.server`).
 
+`python3 build_branches.py` refreshes the list of active branches from `origin`. The deployment runs it too.
+
 ## Adding or changing a node
 
 1. Add any new sources to `papers` in `claims.json` (key, title, authors, year, venue, url, summary, short).
 2. Add the node to `claims` with an `id` that is unique, one of the six branch keys
    (`protocols`, `platforms`, `resources`, `limits`, `networks`, `computation`) and one of the six statuses.
 3. Add its trajectory to `trajectories.json` and its research directions to `directions.json`, keyed by the node id.
+   Every node needs at least one paper, because the round map places it by year.
 4. Run `python3 build_problems.py` and commit the data together with the regenerated files.
 
 Statuses are judged from each source's abstract, results and outlook and from later work; nothing here
