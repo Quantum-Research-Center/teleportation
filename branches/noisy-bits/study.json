@@ -1,0 +1,19 @@
+{
+ "title": "Teleportation with unreliable classical bits",
+ "domain": "Teleportation with imperfect communication",
+ "question": "How noisy may the two classical bits be before teleportation loses to a strategy without entanglement?",
+ "why": "Entanglement and communication are usually counted separately. Teleportation needs both at once, so an error in one has to be paid for in the other.",
+ "first": "Write the average fidelity for a Bell-diagonal resource and an arbitrary channel on the two bits, and optimise the corrections.",
+ "done": "The exact boundary in the plane of resource fidelity and bit error for Bell-diagonal states, with the best classical strategy under the same noise.",
+ "stage": "question",
+ "opened": "2026-12-31",
+ "updated": "2026-12-31",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2026-12-31",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
