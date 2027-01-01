@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -23,7 +24,7 @@
 <section id="problem"><h2>The problem</h2>
 <p class="lede">Teleportation transmits a quantum state using shared entanglement plus a classical message, and the classical message is what makes it consistent with relativity. Two bits per qubit are sufficient and necessary for unknown states. Knowing where this cost can be reduced, for example for known states, defines the classical-communication budget of quantum networks.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>The original protocol uses one ebit and two classical bits per qubit, and 2 log2 d bits for a d-level system. Fewer bits would allow superluminal signalling when combined with superdense coding, so two bits are necessary. When the sender knows the state, remote state preparation can asymptotically use one bit per qubit with extra entanglement.</p>
+<p>The original protocol uses one ebit and two classical bits per qubit, and 2 \(\log_2 d\) bits for a \(d\)-level system. Fewer bits would allow superluminal signalling when combined with superdense coding, so two bits are necessary. When the sender knows the state, remote state preparation can asymptotically use one bit per qubit with extra entanglement.</p>
 <blockquote>Teleportation uses one EPR pair and two classical bits per qubit (Bennett et al. 1993, abstract).</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
@@ -78,7 +79,7 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Map the trade-off for approximate teleportation</h3><span class=kind>Theory</span></div>
-<p>Determine the minimum classical communication needed to reach fidelity F with a given entangled resource, for unknown qubits and qudits. A closed-form trade-off curve would guide protocol design where classical bandwidth is limited.</p>
+<p>Determine the minimum classical communication needed to reach fidelity \(F\) with a given entangled resource, for unknown qubits and qudits. A closed-form trade-off curve would guide protocol design where classical bandwidth is limited.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener">Original teleportation protocol</a> (1993); <a href="https://doi.org/10.1103/PhysRevLett.87.077902" target="_blank" rel="noopener">Remote state preparation trade-offs</a> (2001)</div>
 </li>
 <li>

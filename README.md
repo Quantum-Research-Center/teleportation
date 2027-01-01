@@ -80,6 +80,10 @@ in a browser, or serve the folder (for example `python3 -m http.server`).
 Statuses are judged from each source's abstract, results and outlook and from later work; nothing here
 re-derives proofs or re-runs experiments. Research directions are suggestions, not results.
 
+## Maths
+
+Formulas and variables in the JSON files are TeX between `\\(` and `\\)` (the backslash is doubled in JSON), and MathJax sets them on every page. The build stops at maths outside TeX.
+
 ## Licence
 
 See [LICENSE](LICENSE).

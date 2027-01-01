@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -23,7 +24,7 @@
 <section id="problem"><h2>The problem</h2>
 <p class="lede">Standard teleportation is the reference protocol of the field: a shared maximally entangled pair plus two classical bits replaces sending the quantum system itself. It respects no-cloning, because the Bell measurement destroys the original, and no-signalling, because the receiver&#x27;s state is useless until the classical bits arrive. Every other variant on this map either generalises it or relaxes one of its ingredients.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>The 1993 protocol transfers any qubit state with unit fidelity given an ideal Bell pair; the sender&#x27;s Bell measurement yields one of four equally likely outcomes, and the receiver applies the matching Pauli correction. Photonic realisations followed in 1997-1998, and fidelities above the 2/3 classical bound have since been reached with photons, ions, atoms, superconducting circuits and spins.</p>
+<p>The 1993 protocol transfers any qubit state with unit fidelity given an ideal Bell pair; the sender&#x27;s Bell measurement yields one of four equally likely outcomes, and the receiver applies the matching Pauli correction. Photonic realisations followed in 1997-1998, and fidelities above the \(2/3\) classical bound have since been reached with photons, ions, atoms, superconducting circuits and spins.</p>
 <blockquote>Bennett et al. show an unknown state is transferred using an EPR pair and two classical bits, the original being destroyed (Abstract).</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
@@ -32,7 +33,7 @@
 <div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
 <div class="body">
 <div class="stage">Origin · Established</div>
-<p>Bennett, Brassard, Crépeau, Jozsa, Peres and Wootters introduce the protocol and its d-dimensional generalisation. The scheme gives unit fidelity for ideal resources.</p>
+<p>Bennett, Brassard, Crépeau, Jozsa, Peres and Wootters introduce the protocol and its \(d\)-dimensional generalisation. The scheme gives unit fidelity for ideal resources.</p>
 <div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
 </div></li>
 <li>
@@ -78,12 +79,12 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Benchmark complete-protocol teleportation across platforms</h3><span class=kind>Synthesis</span></div>
-<p>Compile reported fidelities, rates and whether Bell measurement and feed-forward were complete for each experiment. Normalise against the 2/3 bound and state-dependent benchmarks. A clear table would show which platforms meet all requirements at once and which trade one for another.</p>
+<p>Compile reported fidelities, rates and whether Bell measurement and feed-forward were complete for each experiment. Normalise against the \(2/3\) bound and state-dependent benchmarks. A clear table would show which platforms meet all requirements at once and which trade one for another.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1038/37539" target="_blank" rel="noopener">Innsbruck photonic teleportation</a> (1997); <a href="https://doi.org/10.1103/PhysRevLett.80.1121" target="_blank" rel="noopener">Rome two-photon teleportation</a> (1998); <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener">Innsbruck ion teleportation</a> (2004); <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener">NV-centre teleportation</a> (2014)</div>
 </li>
 <li>
 <div class="dhead"><h3>Demonstrate deterministic teleportation between distinct platforms</h3><span class=kind>Experiment</span></div>
-<p>Teleport a qubit from an ion or spin memory to a different platform via a photonic link with active feed-forward. Success would be fidelity above 2/3 on every heralded event with storage long enough for classical communication.</p>
+<p>Teleport a qubit from an ion or spin memory to a different platform via a photonic link with active feed-forward. Success would be fidelity above \(2/3\) on every heralded event with storage long enough for classical communication.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1126/science.1167209" target="_blank" rel="noopener">Remote ion teleportation</a> (2009); <a href="https://doi.org/10.1126/science.1253512" target="_blank" rel="noopener">NV-centre teleportation</a> (2014); <a href="https://doi.org/10.1038/s41467-023-37518-5" target="_blank" rel="noopener">Multiplexed teleportation to memory</a> (2023)</div>
 </li>
 <li>
@@ -94,7 +95,7 @@
 </ol>
 </section>
 <section><h2>Connected problems</h2><ul class="rel">
-<li><a href="../resources-and-benchmarks/classical-fidelity-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The 2/3 classical benchmark</span><small>Resources &amp; benchmarks</small></a></li>
+<li><a href="../resources-and-benchmarks/classical-fidelity-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The \(2/3\) classical benchmark</span><small>Resources &amp; benchmarks</small></a></li>
 <li><a href="../resources-and-benchmarks/classical-communication-cost.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Two classical bits, no signalling</span><small>Resources &amp; benchmarks</small></a></li>
 <li><a href="../protocols-and-variants/qudit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>High-dimensional (qudit) teleportation</span><small>Protocols &amp; variants</small></a></li>
 <li><a href="../networks-and-distance/entanglement-swapping.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Entanglement swapping</span><small>Networks &amp; long distance</small></a></li>

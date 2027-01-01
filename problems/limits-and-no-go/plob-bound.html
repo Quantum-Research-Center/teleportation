@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -16,15 +17,15 @@
 <header class="mast wrap">
 <div class="eyebrow">Limits &amp; no-go results</div>
 <h1>The repeaterless rate–loss bound</h1>
-<p class="claim">Without quantum repeaters, the rate of entanglement distribution, teleportation or secret key over a lossy channel of transmissivity η cannot exceed -log2(1-η), about 1.44η bits per use.</p>
+<p class="claim">Without quantum repeaters, the rate of entanglement distribution, teleportation or secret key over a lossy channel of transmissivity \(\eta\) cannot exceed \(-\log_2(1-\eta)\), about \(1.44\eta\) bits per use.</p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
 <p class="lede">Photon loss in fibre grows exponentially with distance, and without repeaters it sets a hard ceiling on how much entanglement or key a link can carry. The PLOB bound gives that ceiling exactly for the pure-loss channel. Teleportation-based repeaters exist precisely to beat it.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>Takeoka, Guha and Wilde bounded secret-key rates by log2((1+η)/(1-η)) in 2014. Pirandola, Laurenza, Ottaviani and Banchi showed that the two-way assisted capacities of the pure-loss channel equal -log2(1-η). Twin-field QKD with an untrusted middle station exceeded this bound in 2019, and memory-enhanced communication beat loss-equivalent direct transmission in 2020.</p>
-<blockquote>Pure-loss channel capacity -log2(1-η) for repeaterless communication (Pirandola et al. 2017, abstract).</blockquote>
+<p>Takeoka, Guha and Wilde bounded secret-key rates by \(\log_2((1+\eta)/(1-\eta))\) in 2014. Pirandola, Laurenza, Ottaviani and Banchi showed that the two-way assisted capacities of the pure-loss channel equal \(-\log_2(1-\eta)\). Twin-field QKD with an untrusted middle station exceeded this bound in 2019, and memory-enhanced communication beat loss-equivalent direct transmission in 2020.</p>
+<blockquote>Pure-loss channel capacity \(-\log_2(1-\eta)\) for repeaterless communication (Pirandola et al. 2017, abstract).</blockquote>
 <h3>How it got here</h3>
 <p class="path"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
 <ol class="traj">
@@ -41,7 +42,7 @@
 <div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
 <div class="body">
 <div class="stage">Evidence · Established</div>
-<p>Pirandola and colleagues established the exact repeaterless capacity -log2(1-η) of the pure-loss channel.</p>
+<p>Pirandola and colleagues established the exact repeaterless capacity \(-\log_2(1-\eta)\) of the pure-loss channel.</p>
 <div class="src">Pirandola, Laurenza, Ottaviani, Banchi (2017). <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener"><i>Fundamental limits of repeaterless quantum communications</i></a>. Nat. Commun. 8, 15043 (2017)</div>
 </div></li>
 <li>
@@ -57,7 +58,7 @@
 <div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
 <div class="body">
 <div class="stage">Development · Established</div>
-<p>Twin-field QKD was proposed with rate scaling as the square root of η, able to exceed the bound using an untrusted relay.</p>
+<p>Twin-field QKD was proposed with rate scaling as the square root of \(\eta\), able to exceed the bound using an untrusted relay.</p>
 <div class="src">Lucamarini, Yuan, Dynes, Shields (2018). <a href="https://doi.org/10.1038/s41586-018-0066-6" target="_blank" rel="noopener"><i>Overcoming the rate–distance limit of quantum key distribution without quantum repeaters</i></a>. Nature 557, 400 (2018)</div>
 </div></li>
 <li>
@@ -87,7 +88,7 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Beat PLOB with entanglement distribution</h3><span class=kind>Experiment</span></div>
-<p>Distribute entanglement across a two-link repeater with memories over deployed fibre and show the heralded rate exceeds -log2(1-η) for the total loss. This would demonstrate genuine repeater advantage for teleportation.</p>
+<p>Distribute entanglement across a two-link repeater with memories over deployed fibre and show the heralded rate exceeds \(-\log_2(1-\eta)\) for the total loss. This would demonstrate genuine repeater advantage for teleportation.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1038/ncomms15043" target="_blank" rel="noopener">PLOB repeaterless bound</a> (2017); <a href="https://doi.org/10.1038/s41586-020-2103-5" target="_blank" rel="noopener">Memory-enhanced communication</a> (2020)</div>
 </li>
 <li>

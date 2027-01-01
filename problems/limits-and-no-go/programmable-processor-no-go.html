@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -23,7 +24,7 @@
 <section id="problem"><h2>The problem</h2>
 <p class="lede">A programmable processor would store an operation in a quantum state and apply it on demand. The no-programming theorem forbids doing this exactly with finite resources. Teleportation, particularly port-based teleportation, provides the best known approximate and probabilistic workarounds.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>Nielsen and Chuang proved in 1997 that distinct unitaries require orthogonal program states, so no finite register can program all unitaries exactly and deterministically. Probabilistic processors and approximate ones, notably port-based teleportation, evade the theorem. Program size for error ε scales about as ((d^2-1)/2) log(1/ε) qubits at best.</p>
+<p>Nielsen and Chuang proved in 1997 that distinct unitaries require orthogonal program states, so no finite register can program all unitaries exactly and deterministically. Probabilistic processors and approximate ones, notably port-based teleportation, evade the theorem. Program size for error \(\varepsilon\) scales about as \(((d^2-1)/2) \log(1/\varepsilon)\) qubits at best.</p>
 <blockquote>Distinct unitaries need orthogonal programs (Nielsen and Chuang 1997, main result).</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
@@ -78,7 +79,7 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Close program-size bounds at moderate error</h3><span class=kind>Theory</span></div>
-<p>Find matching bounds on program dimension for approximate universal processors when ε is not small. A complete trade-off curve would settle the quantitative no-programming question.</p>
+<p>Find matching bounds on program dimension for approximate universal processors when \(\varepsilon\) is not small. A complete trade-off curve would settle the quantitative no-programming question.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.122.080505" target="_blank" rel="noopener">Quantitative no-programming</a> (2019); <a href="https://doi.org/10.1103/PhysRevLett.125.210501" target="_blank" rel="noopener">Optimal unitary programming</a> (2020)</div>
 </li>
 <li>

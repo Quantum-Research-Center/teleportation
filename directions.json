@@ -4,7 +4,7 @@
   "directions": [
    {
     "title": "Benchmark complete-protocol teleportation across platforms",
-    "text": "Compile reported fidelities, rates and whether Bell measurement and feed-forward were complete for each experiment. Normalise against the 2/3 bound and state-dependent benchmarks. A clear table would show which platforms meet all requirements at once and which trade one for another.",
+    "text": "Compile reported fidelities, rates and whether Bell measurement and feed-forward were complete for each experiment. Normalise against the \\(2/3\\) bound and state-dependent benchmarks. A clear table would show which platforms meet all requirements at once and which trade one for another.",
     "kind": "synthesis",
     "builds_on": [
      "bouwmeester1997",
@@ -15,7 +15,7 @@
    },
    {
     "title": "Demonstrate deterministic teleportation between distinct platforms",
-    "text": "Teleport a qubit from an ion or spin memory to a different platform via a photonic link with active feed-forward. Success would be fidelity above 2/3 on every heralded event with storage long enough for classical communication.",
+    "text": "Teleport a qubit from an ion or spin memory to a different platform via a photonic link with active feed-forward. Success would be fidelity above \\(2/3\\) on every heralded event with storage long enough for classical communication.",
     "kind": "experiment",
     "builds_on": [
      "olmschenk2009",
@@ -39,7 +39,7 @@
   "directions": [
    {
     "title": "Push teleporter fidelity with higher squeezing",
-    "text": "Integrate squeezing sources above 10 dB with low-loss homodyne detection in a single teleporter. Progress would be coherent-state fidelity well above 2/3 and preservation of fragile non-Gaussian features.",
+    "text": "Integrate squeezing sources above 10 dB with low-loss homodyne detection in a single teleporter. Progress would be coherent-state fidelity well above \\(2/3\\) and preservation of fragile non-Gaussian features.",
     "kind": "experiment",
     "builds_on": [
      "furusawa1998",
@@ -71,7 +71,7 @@
   "directions": [
    {
     "title": "Teleport ququarts and beyond",
-    "text": "Extend the multiport-plus-ancilla scheme to d = 4 or 5 with brighter sources. Success would be fidelity clearly above 2/(d+1) and certified genuine dimensionality.",
+    "text": "Extend the multiport-plus-ancilla scheme to \\(d = 4\\) or 5 with brighter sources. Success would be fidelity clearly above \\(2/(d+1)\\) and certified genuine dimensionality.",
     "kind": "experiment",
     "builds_on": [
      "luo2019",
@@ -80,7 +80,7 @@
    },
    {
     "title": "Bound resources for high-dimensional Bell measurements",
-    "text": "Determine the minimum number of ancilla photons and the best success probability for linear-optical d-dimensional Bell measurements. Tight bounds would tell experiments what scaling to expect.",
+    "text": "Determine the minimum number of ancilla photons and the best success probability for linear-optical \\(d\\)-dimensional Bell measurements. Tight bounds would tell experiments what scaling to expect.",
     "kind": "theory",
     "builds_on": [
      "luo2019"
@@ -88,7 +88,7 @@
    },
    {
     "title": "Use matter qudits",
-    "text": "Teleport qutrit states between trapped-ion or superconducting qudits, where complete d-dimensional Bell measurements are possible with gates. This would remove the linear-optics bottleneck.",
+    "text": "Teleport qutrit states between trapped-ion or superconducting qudits, where complete \\(d\\)-dimensional Bell measurements are possible with gates. This would remove the linear-optics bottleneck.",
     "kind": "experiment",
     "builds_on": [
      "bbcjpw1993",
@@ -500,7 +500,7 @@
   "directions": [
    {
     "title": "Teleport between independent dots",
-    "text": "Use two separately tuned quantum dots to supply the input and entangled photons. Fidelity clearly above 2/3 would demonstrate network-ready sources.",
+    "text": "Use two separately tuned quantum dots to supply the input and entangled photons. Fidelity clearly above \\(2/3\\) would demonstrate network-ready sources.",
     "kind": "experiment",
     "builds_on": [
      "reindl2018"
@@ -521,7 +521,7 @@
   "directions": [
    {
     "title": "Demonstrate deterministic CV optomechanical teleportation",
-    "text": "Implement Hofer et al.'s pulsed scheme with a cooled oscillator and efficient homodyne detection. Fidelity above 1/2 for coherent states would be the milestone.",
+    "text": "Implement Hofer et al.'s pulsed scheme with a cooled oscillator and efficient homodyne detection. Fidelity above \\(1/2\\) for coherent states would be the milestone.",
     "kind": "experiment",
     "builds_on": [
      "hofer2011"
@@ -551,7 +551,7 @@
   "directions": [
    {
     "title": "Standardise finite-statistics certification",
-    "text": "Develop confidence-region methods that certify F > 2/(d+1) from a finite number of trials with a chosen set of test states, including systematic errors in state preparation. Progress would be a protocol adopted across platforms that reports a p-value against the classical hypothesis rather than a point estimate.",
+    "text": "Develop confidence-region methods that certify \\(F > 2/(d+1)\\) from a finite number of trials with a chosen set of test states, including systematic errors in state preparation. Progress would be a protocol adopted across platforms that reports a \\(p\\)-value against the classical hypothesis rather than a point estimate.",
     "kind": "theory",
     "builds_on": [
      "massar-popescu1995",
@@ -560,7 +560,7 @@
    },
    {
     "title": "Benchmark worst-case and restricted-ensemble fidelity",
-    "text": "Derive classical limits for worst-case fidelity and for practical test ensembles such as six polarisation states or mutually unbiased bases in dimension d. A tabulated set of thresholds would let experiments using few input states make correct claims.",
+    "text": "Derive classical limits for worst-case fidelity and for practical test ensembles such as six polarisation states or mutually unbiased bases in dimension \\(d\\). A tabulated set of thresholds would let experiments using few input states make correct claims.",
     "kind": "computation",
     "builds_on": [
      "massar-popescu1995"
@@ -600,7 +600,7 @@
    },
    {
     "title": "Push coherent-state fidelity above 0.9 over a network link",
-    "text": "Combine high squeezing, low-loss detection and fibre transmission to demonstrate CV teleportation above 0.9 between separate setups. Success would show the 2/3 threshold can be cleared with margin outside a single optical table.",
+    "text": "Combine high squeezing, low-loss detection and fibre transmission to demonstrate CV teleportation above 0.9 between separate setups. Success would show the \\(2/3\\) threshold can be cleared with margin outside a single optical table.",
     "kind": "experiment",
     "builds_on": [
      "yukawa2008",
@@ -624,7 +624,7 @@
    },
    {
     "title": "Demonstrate useful teleportation with a local-model state",
-    "text": "Prepare photonic Werner states in the local-model region and show teleportation fidelity above 2/3 with error bars excluding the threshold. This would be an experimental confirmation of Popescu's separation rather than a theoretical one.",
+    "text": "Prepare photonic Werner states in the local-model region and show teleportation fidelity above \\(2/3\\) with error bars excluding the threshold. This would be an experimental confirmation of Popescu's separation rather than a theoretical one.",
     "kind": "experiment",
     "builds_on": [
      "popescu1994",
@@ -647,7 +647,7 @@
   "directions": [
    {
     "title": "Find a computable criterion for fidelity usefulness",
-    "text": "Characterise the set of states whose LOCC-optimised singlet fraction exceeds 1/d, for instance with SDP relaxations of PPT or separable preprocessing. A tight, efficiently computable test would resolve the question for practical resource states.",
+    "text": "Characterise the set of states whose LOCC-optimised singlet fraction exceeds \\(1/d\\), for instance with SDP relaxations of PPT or separable preprocessing. A tight, efficiently computable test would resolve the question for practical resource states.",
     "kind": "theory",
     "builds_on": [
      "horodecki1999",
@@ -665,7 +665,7 @@
    },
    {
     "title": "Test teleportation witnesses on weakly entangled states",
-    "text": "Use photonic or trapped-ion resources with entanglement too weak to beat 2/3 and show a nonclassical teleportation witness. This would be the first demonstration of usefulness invisible to the fidelity benchmark.",
+    "text": "Use photonic or trapped-ion resources with entanglement too weak to beat \\(2/3\\) and show a nonclassical teleportation witness. This would be the first demonstration of usefulness invisible to the fidelity benchmark.",
     "kind": "experiment",
     "builds_on": [
      "cavalcanti2017"
@@ -678,7 +678,7 @@
   "directions": [
    {
     "title": "Map the trade-off for approximate teleportation",
-    "text": "Determine the minimum classical communication needed to reach fidelity F with a given entangled resource, for unknown qubits and qudits. A closed-form trade-off curve would guide protocol design where classical bandwidth is limited.",
+    "text": "Determine the minimum classical communication needed to reach fidelity \\(F\\) with a given entangled resource, for unknown qubits and qudits. A closed-form trade-off curve would guide protocol design where classical bandwidth is limited.",
     "kind": "theory",
     "builds_on": [
      "bbcjpw1993",
@@ -805,7 +805,7 @@
   "summary": "The theory is established; effort should go to resource reduction and to loss-tolerant implementations.",
   "directions": [
    {
-    "title": "Demonstrate an n/(n+1) teleporter with n of at least 2",
+    "title": "Demonstrate an \\(n/(n+1)\\) teleporter with \\(n\\) of at least 2",
     "text": "Build the KLM teleporter with a two-photon-or-larger entangled ancilla and show success probability above 50% with a single-qubit input. This would be the first direct test of the KLM scaling.",
     "kind": "experiment",
     "builds_on": [
@@ -856,7 +856,7 @@
    },
    {
     "title": "Demonstrate the no-go experimentally",
-    "text": "Prepare a bound entangled photonic state and measure teleportation fidelity, showing it stays below 2/(d+1) while an activation partner raises another state's performance. This would illustrate both sides of the result.",
+    "text": "Prepare a bound entangled photonic state and measure teleportation fidelity, showing it stays below \\(2/(d+1)\\) while an activation partner raises another state's performance. This would illustrate both sides of the result.",
     "kind": "experiment",
     "builds_on": [
      "horodecki1999",
@@ -870,7 +870,7 @@
   "directions": [
    {
     "title": "Beat PLOB with entanglement distribution",
-    "text": "Distribute entanglement across a two-link repeater with memories over deployed fibre and show the heralded rate exceeds -log2(1-η) for the total loss. This would demonstrate genuine repeater advantage for teleportation.",
+    "text": "Distribute entanglement across a two-link repeater with memories over deployed fibre and show the heralded rate exceeds \\(-\\log_2(1-\\eta)\\) for the total loss. This would demonstrate genuine repeater advantage for teleportation.",
     "kind": "experiment",
     "builds_on": [
      "pirandola2017",
@@ -935,7 +935,7 @@
   "directions": [
    {
     "title": "Close program-size bounds at moderate error",
-    "text": "Find matching bounds on program dimension for approximate universal processors when ε is not small. A complete trade-off curve would settle the quantitative no-programming question.",
+    "text": "Find matching bounds on program dimension for approximate universal processors when \\(\\varepsilon\\) is not small. A complete trade-off curve would settle the quantitative no-programming question.",
     "kind": "theory",
     "builds_on": [
      "kubicki2019",
@@ -968,7 +968,7 @@
   "directions": [
    {
     "title": "Determine joint dimension-port scaling",
-    "text": "Find the asymptotic fidelity when d and N grow together, as needed for non-local computation bounds. Tight results would sharpen position-based cryptography attacks.",
+    "text": "Find the asymptotic fidelity when \\(d\\) and \\(N\\) grow together, as needed for non-local computation bounds. Tight results would sharpen position-based cryptography attacks.",
     "kind": "theory",
     "builds_on": [
      "christandl2021",
@@ -1179,7 +1179,7 @@
   "directions": [
    {
     "title": "Raise rate with multiplexed links",
-    "text": "Use multiplexing or higher-efficiency photon collection to raise the teleporter preparation rate by an order of magnitude while keeping fidelity above 2/3. Report the rate-fidelity trade-off.",
+    "text": "Use multiplexing or higher-efficiency photon collection to raise the teleporter preparation rate by an order of magnitude while keeping fidelity above \\(2/3\\). Report the rate-fidelity trade-off.",
     "kind": "experiment",
     "builds_on": [
      "hermans2022"

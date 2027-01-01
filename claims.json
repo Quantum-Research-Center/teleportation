@@ -37,7 +37,7 @@
    "year": 1993,
    "venue": "Phys. Rev. Lett. 70, 1895 (1993)",
    "url": "https://doi.org/10.1103/PhysRevLett.70.1895",
-   "summary": "Introduced quantum teleportation: an unknown qubit is transferred using a shared EPR pair, a Bell-basis measurement and two classical bits, after which the receiver applies one of four Pauli corrections. The original is destroyed, so no-cloning is respected, and the scheme generalises to d-level systems with 2 log2 d bits.",
+   "summary": "Introduced quantum teleportation: an unknown qubit is transferred using a shared EPR pair, a Bell-basis measurement and two classical bits, after which the receiver applies one of four Pauli corrections. The original is destroyed, so no-cloning is respected, and the scheme generalises to \\(d\\)-level systems with 2 \\(\\log_2 d\\) bits.",
    "short": "Original teleportation protocol"
   },
   {
@@ -57,7 +57,7 @@
    "year": 1994,
    "venue": "Phys. Rev. Lett. 72, 797 (1994)",
    "url": "https://doi.org/10.1103/PhysRevLett.72.797",
-   "summary": "Showed that Werner states admitting a local hidden-variable model for projective measurements can still teleport with average fidelity above the classical 2/3. Usefulness for teleportation is therefore not the same resource as violation of a Bell inequality.",
+   "summary": "Showed that Werner states admitting a local hidden-variable model for projective measurements can still teleport with average fidelity above the classical \\(2/3\\). Usefulness for teleportation is therefore not the same resource as violation of a Bell inequality.",
    "short": "Teleportation versus Bell violation"
   },
   {
@@ -87,7 +87,7 @@
    "year": 1995,
    "venue": "Phys. Rev. Lett. 74, 1259 (1995)",
    "url": "https://doi.org/10.1103/PhysRevLett.74.1259",
-   "summary": "Derived the optimal fidelity for estimating an unknown pure qubit from N identical copies, (N+1)/(N+2), and showed that collective measurements are needed to reach it. For a single copy this gives 2/3, the standard benchmark that any measure-and-prepare (classical) scheme cannot beat in qubit teleportation.",
+   "summary": "Derived the optimal fidelity for estimating an unknown pure qubit from \\(N\\) identical copies, \\((N+1)/(N+2)\\), and showed that collective measurements are needed to reach it. For a single copy this gives \\(2/3\\), the standard benchmark that any measure-and-prepare (classical) scheme cannot beat in qubit teleportation.",
    "short": "Optimal state estimation"
   },
   {
@@ -127,7 +127,7 @@
    "year": 1996,
    "venue": "Phys. Lett. A 222, 21 (1996)",
    "url": "https://doi.org/10.1016/0375-9601(96)00639-1",
-   "summary": "Showed that any two-qubit state violating the CHSH inequality is useful for teleportation, giving fidelity above 2/3. Together with Popescu's example, this shows that Bell violation is sufficient but not necessary for useful teleportation with two qubits.",
+   "summary": "Showed that any two-qubit state violating the CHSH inequality is useful for teleportation, giving fidelity above \\(2/3\\). Together with Popescu's example, this shows that Bell violation is sufficient but not necessary for useful teleportation with two qubits.",
    "short": "CHSH violation implies usefulness"
   },
   {
@@ -157,7 +157,7 @@
    "year": 1998,
    "venue": "Phys. Rev. Lett. 80, 1121 (1998)",
    "url": "https://doi.org/10.1103/PhysRevLett.80.1121",
-   "summary": "Realised teleportation with two photons, encoding the input state in the polarisation of one photon of a pair entangled in momentum (k-vector). Because the input and the entanglement share a photon, all four Bell states could be distinguished, though the input could not be an independent external photon.",
+   "summary": "Realised teleportation with two photons, encoding the input state in the polarisation of one photon of a pair entangled in momentum (\\(k\\)-vector). Because the input and the entanglement share a photon, all four Bell states could be distinguished, though the input could not be an independent external photon.",
    "short": "Rome two-photon teleportation"
   },
   {
@@ -187,7 +187,7 @@
    "year": 1998,
    "venue": "Science 282, 706 (1998)",
    "url": "https://doi.org/10.1126/science.282.5389.706",
-   "summary": "First experimental continuous-variable teleportation, transferring coherent states of light on every run using squeezed-light entanglement and feed-forward. The measured fidelity of 0.58 exceeded the 1/2 classical benchmark for coherent states.",
+   "summary": "First experimental continuous-variable teleportation, transferring coherent states of light on every run using squeezed-light entanglement and feed-forward. The measured fidelity of 0.58 exceeded the \\(1/2\\) classical benchmark for coherent states.",
    "short": "First unconditional CV teleportation"
   },
   {
@@ -197,7 +197,7 @@
    "year": 1998,
    "venue": "Phys. Rev. Lett. 80, 5239 (1998)",
    "url": "https://doi.org/10.1103/PhysRevLett.80.5239",
-   "summary": "Showed that entangled states with positive partial transpose cannot be distilled into pure entanglement. Such bound entangled states exist in dimensions 2x4 and 3x3 and above.",
+   "summary": "Showed that entangled states with positive partial transpose cannot be distilled into pure entanglement. Such bound entangled states exist in dimensions \\(2\\times4\\) and \\(3\\times3\\) and above.",
    "short": "Bound entanglement discovered"
   },
   {
@@ -267,7 +267,7 @@
    "year": 1999,
    "venue": "Phys. Rev. A 60, 1888 (1999)",
    "url": "https://doi.org/10.1103/PhysRevA.60.1888",
-   "summary": "Showed that the optimal average fidelity of teleportation through a d x d state equals (dF+1)/(d+1), where F is the maximal singlet fraction reachable by trace-preserving LOCC, and that the classical limit is 2/(d+1). Since F > 1/d implies distillability, bound entangled states cannot beat the classical teleportation fidelity.",
+   "summary": "Showed that the optimal average fidelity of teleportation through a \\(d\\times d\\) state equals \\((dF+1)/(d+1)\\), where \\(F\\) is the maximal singlet fraction reachable by trace-preserving LOCC, and that the classical limit is \\(2/(d+1)\\). Since \\(F > 1/d\\) implies distillability, bound entangled states cannot beat the classical teleportation fidelity.",
    "short": "Fidelity-singlet fraction relation"
   },
   {
@@ -317,8 +317,8 @@
    "year": 2000,
    "venue": "J. Mod. Opt. 47, 267 (2000)",
    "url": "https://doi.org/10.1080/09500340008244041",
-   "summary": "Formulated a benchmark for continuous-variable teleportation of coherent states drawn from a broad Gaussian distribution. Without shared entanglement the average fidelity cannot exceed 1/2 in the limit of a flat distribution, so F > 1/2 certifies a quantum channel.",
-   "short": "CV fidelity criterion 1/2"
+   "summary": "Formulated a benchmark for continuous-variable teleportation of coherent states drawn from a broad Gaussian distribution. Without shared entanglement the average fidelity cannot exceed \\(1/2\\) in the limit of a flat distribution, so \\(F > 1/2\\) certifies a quantum channel.",
+   "short": "CV fidelity criterion \\(1/2\\)"
   },
   {
    "key": "deutsch-hayden2000",
@@ -377,7 +377,7 @@
    "year": 2001,
    "venue": "Appl. Phys. B 72, 67 (2001)",
    "url": "https://doi.org/10.1007/s003400000484",
-   "summary": "Showed that a Bell-state analyser built from linear optics, vacuum ancillas and photon counting succeeds with probability at most 1/2 for equally likely Bell states. The standard beam-splitter analyser therefore already saturates the bound.",
+   "summary": "Showed that a Bell-state analyser built from linear optics, vacuum ancillas and photon counting succeeds with probability at most \\(1/2\\) for equally likely Bell states. The standard beam-splitter analyser therefore already saturates the bound.",
    "short": "50% bound for linear optics"
   },
   {
@@ -397,8 +397,8 @@
    "year": 2001,
    "venue": "Phys. Rev. A 64, 010301(R) (2001)",
    "url": "https://doi.org/10.1103/PhysRevA.64.010301",
-   "summary": "Connected CV teleportation benchmarks to optimal Gaussian cloning. A coherent-state fidelity above 2/3 guarantees that the receiver holds the best remaining copy of the input, so no eavesdropper can hold an equally good one.",
-   "short": "No-cloning threshold 2/3"
+   "summary": "Connected CV teleportation benchmarks to optimal Gaussian cloning. A coherent-state fidelity above \\(2/3\\) guarantees that the receiver holds the best remaining copy of the input, so no eavesdropper can hold an equally good one.",
+   "short": "No-cloning threshold \\(2/3\\)"
   },
   {
    "key": "kim2001",
@@ -417,7 +417,7 @@
    "year": 2001,
    "venue": "Nature 409, 46 (2001)",
    "url": "https://doi.org/10.1038/35051009",
-   "summary": "Showed that scalable quantum computation is possible with single photons, linear optics and photodetection, using teleported gates whose success probability n/(n+1) approaches one as larger entangled ancilla states are used. Error-correcting codes then make the residual failures tolerable.",
+   "summary": "Showed that scalable quantum computation is possible with single photons, linear optics and photodetection, using teleported gates whose success probability \\(n/(n+1)\\) approaches one as larger entangled ancilla states are used. Error-correcting codes then make the residual failures tolerable.",
    "short": "KLM linear-optics computing"
   },
   {
@@ -457,7 +457,7 @@
    "year": 2002,
    "venue": "Phys. Rev. Lett. 89, 137901 (2002)",
    "url": "https://doi.org/10.1103/PhysRevLett.89.137901",
-   "summary": "Modified the KLM entangled ancilla so that the error probability of teleported linear-optics gates scales as 1/n^2 rather than 1/n with ancilla size n, at the cost of a small reduction in fidelity rather than heralded failure.",
+   "summary": "Modified the KLM entangled ancilla so that the error probability of teleported linear-optics gates scales as \\(1/n^2\\) rather than \\(1/n\\) with ancilla size \\(n\\), at the cost of a small reduction in fidelity rather than heralded failure.",
    "short": "Improved KLM scaling"
   },
   {
@@ -517,7 +517,7 @@
    "year": 2004,
    "venue": "Nature 429, 734 (2004)",
    "url": "https://doi.org/10.1038/nature02570",
-   "summary": "Teleported qubit states between two trapped calcium ions on demand, with the Bell measurement and corrections carried out by laser pulses. The fidelity of 75% exceeded the 2/3 classical limit.",
+   "summary": "Teleported qubit states between two trapped calcium ions on demand, with the Bell measurement and corrections carried out by laser pulses. The fidelity of 75% exceeded the \\(2/3\\) classical limit.",
    "short": "Innsbruck ion teleportation"
   },
   {
@@ -547,7 +547,7 @@
    "year": 2005,
    "venue": "Phys. Rev. Lett. 95, 010501 (2005)",
    "url": "https://doi.org/10.1103/PhysRevLett.95.010501",
-   "summary": "Introduced type-I and type-II fusion gates, partial Bell measurements that join photonic cluster states with success probability 1/2. Failures are heralded and tolerable, cutting the resources of linear-optics computing far below KLM.",
+   "summary": "Introduced type-I and type-II fusion gates, partial Bell measurements that join photonic cluster states with success probability \\(1/2\\). Failures are heralded and tolerable, cutting the resources of linear-optics computing far below KLM.",
    "short": "Fusion gates"
   },
   {
@@ -557,7 +557,7 @@
    "year": 2005,
    "venue": "Phys. Rev. Lett. 94, 150503 (2005)",
    "url": "https://doi.org/10.1103/PhysRevLett.94.150503",
-   "summary": "Proved that the classical (measure-and-prepare) fidelity bound for coherent states drawn from a Gaussian distribution, which tends to 1/2 for a flat distribution, holds over all classical strategies, not only Gaussian ones. This put the coherent-state benchmark on rigorous footing.",
+   "summary": "Proved that the classical (measure-and-prepare) fidelity bound for coherent states drawn from a Gaussian distribution, which tends to \\(1/2\\) for a flat distribution, holds over all classical strategies, not only Gaussian ones. This put the coherent-state benchmark on rigorous footing.",
    "short": "Rigorous coherent-state benchmark"
   },
   {
@@ -577,7 +577,7 @@
    "year": 2005,
    "venue": "Phys. Rev. Lett. 94, 220502 (2005)",
    "url": "https://doi.org/10.1103/PhysRevLett.94.220502",
-   "summary": "Reported coherent-state teleportation with fidelity 0.70 ± 0.02, above the 2/3 no-cloning limit, and used the improved setup for continuous-variable entanglement swapping.",
+   "summary": "Reported coherent-state teleportation with fidelity 0.70 \\(\\pm 0.02\\), above the \\(2/3\\) no-cloning limit, and used the improved setup for continuous-variable entanglement swapping.",
    "short": "CV beyond no-cloning limit"
   },
   {
@@ -607,7 +607,7 @@
    "year": 2006,
    "venue": "Nature 443, 557 (2006) · arXiv:quant-ph/0605095",
    "url": "https://doi.org/10.1038/nature05136",
-   "summary": "Teleported coherent states of a light pulse onto the collective spin of a caesium ensemble of about 10^12 atoms 0.5 m away. Fidelities of 0.58 to 0.60 exceeded the classical benchmark for the input sets used.",
+   "summary": "Teleported coherent states of a light pulse onto the collective spin of a caesium ensemble of about \\(10^{12}\\) atoms 0.5 m away. Fidelities of 0.58 to 0.60 exceeded the classical benchmark for the input sets used.",
    "short": "Light-to-atoms teleportation"
   },
   {
@@ -667,7 +667,7 @@
    "year": 2008,
    "venue": "Phys. Rev. Lett. 101, 240501 (2008)",
    "url": "https://doi.org/10.1103/PhysRevLett.101.240501",
-   "summary": "Introduced port-based teleportation, in which N entangled pairs serve as ports and the receiver recovers the state simply by selecting one port, with no correction unitary. Fidelity approaches one as N grows, giving an asymptotically universal programmable processor.",
+   "summary": "Introduced port-based teleportation, in which \\(N\\) entangled pairs serve as ports and the receiver recovers the state simply by selecting one port, with no correction unitary. Fidelity approaches one as \\(N\\) grows, giving an asymptotically universal programmable processor.",
    "short": "Port-based teleportation proposed"
   },
   {
@@ -687,7 +687,7 @@
    "year": 2008,
    "venue": "Phys. Rev. A 77, 022314 (2008) · arXiv:0710.0242",
    "url": "https://doi.org/10.1103/PhysRevA.77.022314",
-   "summary": "Teleported coherent states with fidelity 0.83 ± 0.01 using about 6 dB of squeezing, the highest CV teleportation fidelity reported at the time and a step towards cascaded teleportation-based operations.",
+   "summary": "Teleported coherent states with fidelity 0.83 \\(\\pm 0.01\\) using about 6 dB of squeezing, the highest CV teleportation fidelity reported at the time and a step towards cascaded teleportation-based operations.",
    "short": "CV fidelity 0.83"
   },
   {
@@ -697,7 +697,7 @@
    "year": 2009,
    "venue": "Phys. Rev. A 79, 042306 (2009)",
    "url": "https://doi.org/10.1103/PhysRevA.79.042306",
-   "summary": "Developed port-based teleportation in detail for qubits, analysing deterministic and probabilistic versions and their optimal fidelities and success probabilities as functions of the number of ports. Showed the deterministic fidelity converges to one as 1 - O(1/N).",
+   "summary": "Developed port-based teleportation in detail for qubits, analysing deterministic and probabilistic versions and their optimal fidelities and success probabilities as functions of the number of ports. Showed the deterministic fidelity converges to one as \\(1 - O(1/N)\\).",
    "short": "Port-based teleportation analysis"
   },
   {
@@ -737,7 +737,7 @@
    "year": 2011,
    "venue": "Phys. Rev. A 84, 042331 (2011)",
    "url": "https://doi.org/10.1103/PhysRevA.84.042331",
-   "summary": "Proposed a linear-optical Bell measurement assisted by 2^N - 2 entangled ancilla photons that succeeds with probability 1 - 1/2^N. With one ancilla Bell pair the success probability rises to 75%, and it approaches unity as more ancillas are added.",
+   "summary": "Proposed a linear-optical Bell measurement assisted by \\(2^N - 2\\) entangled ancilla photons that succeeds with probability \\(1 - 1/2^N\\). With one ancilla Bell pair the success probability rises to 75%, and it approaches unity as more ancillas are added.",
    "short": "Entangled-ancilla Bell measurement"
   },
   {
@@ -807,7 +807,7 @@
    "year": 2012,
    "venue": "Nature 489, 269 (2012) · arXiv:1205.3909",
    "url": "https://doi.org/10.1038/nature11472",
-   "summary": "Teleported photonic qubits between La Palma and Tenerife over a 143 km free-space link, with the Bell-measurement result fed forward in real time over a classical optical link. Average teleported-state fidelity was well above the 2/3 classical limit, and process tomography confirmed the quantum channel.",
+   "summary": "Teleported photonic qubits between La Palma and Tenerife over a 143 km free-space link, with the Bell-measurement result fed forward in real time over a classical optical link. Average teleported-state fidelity was well above the \\(2/3\\) classical limit, and process tomography confirmed the quantum channel.",
    "short": "143 km Canary Islands teleportation"
   },
   {
@@ -837,7 +837,7 @@
    "year": 2013,
    "venue": "Nature 500, 319 (2013) · arXiv:1302.5621",
    "url": "https://doi.org/10.1038/nature12422",
-   "summary": "Teleported states between superconducting transmon qubits 6 mm apart on one chip, with a complete Bell measurement and real-time feed-forward. The protocol ran at about 10^4 teleportations per second with fidelities above the classical limits.",
+   "summary": "Teleported states between superconducting transmon qubits 6 mm apart on one chip, with a complete Bell measurement and real-time feed-forward. The protocol ran at about \\(10^4\\) teleportations per second with fidelities above the classical limits.",
    "short": "Superconducting teleportation"
   },
   {
@@ -847,7 +847,7 @@
    "year": 2013,
    "venue": "Nature 500, 315 (2013) · arXiv:1402.4895",
    "url": "https://doi.org/10.1038/nature12366",
-   "summary": "Teleported time-bin photonic qubits using a broadband continuous-variable teleporter, so every input was transferred without post-selection. Transfer fidelities of roughly 0.79 to 0.82 exceeded the 2/3 classical limit.",
+   "summary": "Teleported time-bin photonic qubits using a broadband continuous-variable teleporter, so every input was transferred without post-selection. Transfer fidelities of roughly 0.79 to 0.82 exceeded the \\(2/3\\) classical limit.",
    "short": "Hybrid CV-DV qubit teleportation"
   },
   {
@@ -862,13 +862,13 @@
   },
   {
    "key": "ewert-vanloock2014",
-   "title": "3/4-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae",
+   "title": "\\(3/4\\)-Efficient Bell Measurement with Passive Linear Optics and Unentangled Ancillae",
    "authors": "Ewert, van Loock",
    "year": 2014,
    "venue": "Phys. Rev. Lett. 113, 140403 (2014) · arXiv:1403.4841",
    "url": "https://doi.org/10.1103/PhysRevLett.113.140403",
-   "summary": "Showed that unentangled single-photon ancillae, static linear optics and photon-number-resolving detectors raise Bell-measurement success to 3/4 with four ancilla photons. No squeezing, feed-forward or entangled ancillas are needed, and the scheme extends towards unit efficiency with more photons.",
-   "short": "3/4 Bell measurement"
+   "summary": "Showed that unentangled single-photon ancillae, static linear optics and photon-number-resolving detectors raise Bell-measurement success to \\(3/4\\) with four ancilla photons. No squeezing, feed-forward or entangled ancillas are needed, and the scheme extends towards unit efficiency with more photons.",
+   "short": "\\(3/4\\) Bell measurement"
   },
   {
    "key": "metcalf2014",
@@ -897,7 +897,7 @@
    "year": 2014,
    "venue": "Nat. Commun. 5, 5235 (2014)",
    "url": "https://doi.org/10.1038/ncomms6235",
-   "summary": "Proved an upper bound, log2((1+η)/(1-η)) bits per mode, on the secret-key rate of any point-to-point QKD protocol over a pure-loss channel of transmissivity η. Rates of protocols without repeaters must therefore fall linearly with transmissivity.",
+   "summary": "Proved an upper bound, \\(\\log_2((1+\\eta)/(1-\\eta))\\) bits per mode, on the secret-key rate of any point-to-point QKD protocol over a pure-loss channel of transmissivity \\(\\eta\\). Rates of protocols without repeaters must therefore fall linearly with transmissivity.",
    "short": "TGW rate-loss bound"
   },
   {
@@ -967,7 +967,7 @@
    "year": 2017,
    "venue": "J. High Energy Phys. 2017(12), 151 (2017) · arXiv:1608.05687",
    "url": "https://doi.org/10.1007/JHEP12(2017)151",
-   "summary": "Showed that coupling the two boundaries of an eternal BTZ black hole produces negative average null energy that renders the Einstein-Rosen bridge traversable. The authors suggested a link to quantum teleportation via ER=EPR and noted the construction cannot violate causality.",
+   "summary": "Showed that coupling the two boundaries of an eternal BTZ black hole produces negative average null energy that renders the Einstein-Rosen bridge traversable. The authors suggested a link to quantum teleportation via ER = EPR and noted the construction cannot violate causality.",
    "short": "Gao-Jafferis-Wall wormhole"
   },
   {
@@ -987,7 +987,7 @@
    "year": 2017,
    "venue": "Nat. Commun. 8, 15043 (2017)",
    "url": "https://doi.org/10.1038/ncomms15043",
-   "summary": "Established that the two-way assisted quantum and secret-key capacities of a pure-loss channel equal -log2(1-η), about 1.44η bits per use at high loss (the PLOB bound). The proof uses teleportation stretching, which reduces any adaptive protocol over a teleportation-covariant channel to a single copy of its Choi state.",
+   "summary": "Established that the two-way assisted quantum and secret-key capacities of a pure-loss channel equal \\(-\\log_2(1-\\eta)\\), about \\(1.44\\eta\\) bits per use at high loss (the PLOB bound). The proof uses teleportation stretching, which reduces any adaptive protocol over a teleportation-covariant channel to a single copy of its Choi state.",
    "short": "PLOB repeaterless bound"
   },
   {
@@ -997,7 +997,7 @@
    "year": 2017,
    "venue": "Nature 549, 70 (2017) · arXiv:1707.00934",
    "url": "https://doi.org/10.1038/nature23675",
-   "summary": "Teleported independent single-photon qubits from the Ngari ground station in Tibet to the Micius low-Earth-orbit satellite over up-link distances of up to 1400 km. Six input states in mutually unbiased bases were teleported with average fidelity 0.80 ± 0.01, above the classical limit.",
+   "summary": "Teleported independent single-photon qubits from the Ngari ground station in Tibet to the Micius low-Earth-orbit satellite over up-link distances of up to 1400 km. Six input states in mutually unbiased bases were teleported with average fidelity 0.80 \\(\\pm 0.01\\), above the classical limit.",
    "short": "Micius up-link teleportation"
   },
   {
@@ -1127,7 +1127,7 @@
    "year": 2019,
    "venue": "Nat. Photonics 13, 644 (2019) · arXiv:1908.05351",
    "url": "https://doi.org/10.1038/s41566-019-0468-5",
-   "summary": "Implemented a simplified all-photonic repeater in which a four-photon GHZ state stands in for a repeater graph state, combined with a passive selective Bell measurement in a 2x2 parallel configuration. It showed in principle the time-reversed, memory-free repeater mechanism, at small scale.",
+   "summary": "Implemented a simplified all-photonic repeater in which a four-photon GHZ state stands in for a repeater graph state, combined with a passive selective Bell measurement in a \\(2\\times2\\) parallel configuration. It showed in principle the time-reversed, memory-free repeater mechanism, at small scale.",
    "short": "All-photonic repeater demo"
   },
   {
@@ -1137,7 +1137,7 @@
    "year": 2019,
    "venue": "Phys. Rev. Lett. 123, 070505 (2019) · arXiv:1906.09697",
    "url": "https://doi.org/10.1103/PhysRevLett.123.070505",
-   "summary": "Proposed a scalable high-dimensional Bell-state measurement using multiport beam splitters and ancilla photons and teleported a photonic qutrit. The fidelity of 0.75 over 12 states exceeded both the 1/2 qutrit classical limit and the 2/3 limit attainable with qubits only.",
+   "summary": "Proposed a scalable high-dimensional Bell-state measurement using multiport beam splitters and ancilla photons and teleported a photonic qutrit. The fidelity of 0.75 over 12 states exceeded both the \\(1/2\\) qutrit classical limit and the \\(2/3\\) limit attainable with qubits only.",
    "short": "Qutrit teleportation (USTC)"
   },
   {
@@ -1217,7 +1217,7 @@
    "year": 2020,
    "venue": "Phys. Rev. Lett. 125, 210501 (2020) · arXiv:2007.10363",
    "url": "https://doi.org/10.1103/PhysRevLett.125.210501",
-   "summary": "Identified the optimal program cost of approximately programming d-dimensional unitaries at small error ε, about ((d^2-1)/2) log(1/ε) qubits. The protocol, linked to the Heisenberg limit of metrology, uses fewer program qubits than PBT-based programming.",
+   "summary": "Identified the optimal program cost of approximately programming \\(d\\)-dimensional unitaries at small error \\(\\varepsilon\\), about \\(((d^2-1)/2) \\log(1/\\varepsilon)\\) qubits. The protocol, linked to the Heisenberg limit of metrology, uses fewer program qubits than PBT-based programming.",
    "short": "Optimal unitary programming"
   },
   {
@@ -1227,7 +1227,7 @@
    "year": 2021,
    "venue": "Commun. Math. Phys. 381, 379 (2021) · arXiv:1809.10751",
    "url": "https://doi.org/10.1007/s00220-020-03884-0",
-   "summary": "Showed that the optimal entanglement fidelity of deterministic port-based teleportation behaves as 1 - Θ(1/N^2) in the number of ports N for fixed dimension, compared with 1 - Θ(1/N) for maximally entangled ports. It also gave asymptotics for probabilistic PBT with EPR pairs and bounds on the resources any approximate programmable processor needs.",
+   "summary": "Showed that the optimal entanglement fidelity of deterministic port-based teleportation behaves as \\(1 - \\Theta(1/N^2)\\) in the number of ports \\(N\\) for fixed dimension, compared with \\(1 - \\Theta(1/N)\\) for maximally entangled ports. It also gave asymptotics for probabilistic PBT with EPR pairs and bounds on the resources any approximate programmable processor needs.",
    "short": "Asymptotic PBT performance"
   },
   {
@@ -1277,7 +1277,7 @@
    "year": 2022,
    "venue": "Nature 605, 663 (2022) · arXiv:2110.11373",
    "url": "https://doi.org/10.1038/s41586-022-04697-y",
-   "summary": "Teleported qubits from Charlie to Alice in a three-node line of nitrogen-vacancy centre nodes, preparing the teleporter by entanglement on both links and swapping at the middle node Bob. Once the teleporter was heralded, arbitrary states were teleported with fidelity 0.702(11), above the 2/3 classical bound, aided by improved readout and memory protection.",
+   "summary": "Teleported qubits from Charlie to Alice in a three-node line of nitrogen-vacancy centre nodes, preparing the teleporter by entanglement on both links and swapping at the middle node Bob. Once the teleporter was heralded, arbitrary states were teleported with fidelity 0.702(11), above the \\(2/3\\) classical bound, aided by improved readout and memory protection.",
    "short": "Delft non-neighbour teleportation"
   },
   {
@@ -1307,7 +1307,7 @@
    "year": 2023,
    "venue": "Sci. Adv. 9, eadf4080 (2023) · arXiv:2208.02271",
    "url": "https://doi.org/10.1126/sciadv.adf4080",
-   "summary": "Experimentally implemented an ancilla-assisted linear-optical Bell measurement with an ideal success probability of 62.5%. The measured success probability was (57.9 ± 1.4)%, the first demonstration above the 50% linear-optics limit.",
+   "summary": "Experimentally implemented an ancilla-assisted linear-optical Bell measurement with an ideal success probability of 62.5%. The measured success probability was \\((57.9\\pm1.4)\\%\\), the first demonstration above the 50% linear-optics limit.",
    "short": "BSM above 50% demonstrated"
   },
   {
@@ -1377,7 +1377,7 @@
    "year": 2024,
    "venue": "Nature 625, 259 (2024)",
    "url": "https://doi.org/10.1038/s41586-023-06846-3",
-   "summary": "Prepared an encoded two-qubit magic (CZ) state in a distance-2 error-detecting code on a superconducting processor, with infidelity of about 1.9 x 10^-2. The encoded preparation exceeded the fidelity of preparing the same unencoded state on any pair of physical qubits on the device.",
+   "summary": "Prepared an encoded two-qubit magic (CZ) state in a distance-2 error-detecting code on a superconducting processor, with infidelity of about 1.9 \\(\\times10^{-2}\\). The encoded preparation exceeded the fidelity of preparing the same unencoded state on any pair of physical qubits on the device.",
    "short": "Break-even magic state"
   },
   {
@@ -1397,7 +1397,7 @@
    "year": 2024,
    "venue": "Science 385, 1327 (2024) · arXiv:2404.16728",
    "url": "https://doi.org/10.1126/science.adp6016",
-   "summary": "Teleported a logical qubit encoded in the [[7,1,3]] Steane colour code on Quantinuum's H2 trapped-ion processor using up to 30 ions and real-time decoding. Logical process fidelities were 0.975(2) for transversal teleportation and 0.851(9) for lattice-surgery teleportation.",
+   "summary": "Teleported a logical qubit encoded in the \\([[7,1,3]]\\) Steane colour code on Quantinuum's H2 trapped-ion processor using up to 30 ions and real-time decoding. Logical process fidelities were 0.975(2) for transversal teleportation and 0.851(9) for lattice-surgery teleportation.",
    "short": "Logical-qubit teleportation"
   },
   {
@@ -1417,7 +1417,7 @@
    "year": 2025,
    "venue": "Nature 638, 383 (2025) · arXiv:2407.00835",
    "url": "https://doi.org/10.1038/s41586-024-08404-x",
-   "summary": "Linked two trapped-ion modules about 2 m apart by heralded photonic entanglement and deterministically teleported a controlled-Z gate between circuit qubits in different modules with 86% fidelity. Ran a distributed Grover search with 71% success and compiled iSWAP and SWAP from two and three gate teleportations.",
+   "summary": "Linked two trapped-ion modules about 2 m apart by heralded photonic entanglement and deterministically teleported a controlled-\\(Z\\) gate between circuit qubits in different modules with 86% fidelity. Ran a distributed Grover search with 71% success and compiled iSWAP and SWAP from two and three gate teleportations.",
    "short": "Distributed ion QC over photonic link"
   }
  ],
@@ -1428,7 +1428,7 @@
    "label": "Standard qubit teleportation",
    "status": "established",
    "category": "protocols",
-   "known": "The 1993 protocol transfers any qubit state with unit fidelity given an ideal Bell pair; the sender's Bell measurement yields one of four equally likely outcomes, and the receiver applies the matching Pauli correction. Photonic realisations followed in 1997-1998, and fidelities above the 2/3 classical bound have since been reached with photons, ions, atoms, superconducting circuits and spins.",
+   "known": "The 1993 protocol transfers any qubit state with unit fidelity given an ideal Bell pair; the sender's Bell measurement yields one of four equally likely outcomes, and the receiver applies the matching Pauli correction. Photonic realisations followed in 1997-1998, and fidelities above the \\(2/3\\) classical bound have since been reached with photons, ions, atoms, superconducting circuits and spins.",
    "unknown": "The protocol itself is settled; what remains is engineering high-fidelity, high-rate teleportation with complete Bell measurements over long distances and between heterogeneous platforms.",
    "papers": [
     "bbcjpw1993",
@@ -1451,14 +1451,14 @@
    "label": "Continuous-variable teleportation",
    "status": "established",
    "category": "protocols",
-   "known": "Vaidman extended teleportation to continuous variables in 1994, and Braunstein and Kimble gave the optical protocol in 1998. Furusawa et al. teleported coherent states unconditionally in 1998 with fidelity 0.58, above the 1/2 coherent-state benchmark; later experiments teleported cat states and photonic qubits with the same machinery.",
+   "known": "Vaidman extended teleportation to continuous variables in 1994, and Braunstein and Kimble gave the optical protocol in 1998. Furusawa et al. teleported coherent states unconditionally in 1998 with fidelity 0.58, above the \\(1/2\\) coherent-state benchmark; later experiments teleported cat states and photonic qubits with the same machinery.",
    "unknown": "Fidelity is bounded by available squeezing, so perfect CV teleportation is only reached asymptotically; how best to combine CV teleporters with non-Gaussian resources for fault tolerance is still being worked out.",
    "papers": [
     "vaidman1994",
     "braunstein-kimble1998",
     "furusawa1998"
    ],
-   "evidence": "Furusawa et al. report fidelity 0.58 for coherent-state inputs, above the classical 1/2 (Abstract).",
+   "evidence": "Furusawa et al. report fidelity 0.58 for coherent-state inputs, above the classical \\(1/2\\) (Abstract).",
    "related": [
     "cv-fidelity-benchmark",
     "cv-finite-squeezing",
@@ -1468,18 +1468,18 @@
   },
   {
    "id": "qudit-teleportation",
-   "title": "Teleportation extends to d-level systems using a d-dimensional maximally entangled state and 2 log2 d classical bits, and qutrit teleportation has been demonstrated with photons.",
+   "title": "Teleportation extends to \\(d\\)-level systems using a \\(d\\)-dimensional maximally entangled state and 2 \\(\\log_2 d\\) classical bits, and qutrit teleportation has been demonstrated with photons.",
    "label": "High-dimensional (qudit) teleportation",
    "status": "established",
    "category": "protocols",
-   "known": "The 1993 paper already gives the qudit protocol. In 2019-2020 two experiments teleported photonic qutrits: one reported fidelity 0.75 over 12 states, above the qutrit classical limit 1/2 and the qubit-only bound 2/3, and another a process fidelity of 0.596 using a six-photon setup.",
-   "unknown": "High-dimensional Bell measurements in linear optics require ancilla photons and are inefficient, so scaling to d well above 3 with useful rates is open.",
+   "known": "The 1993 paper already gives the qudit protocol. In 2019-2020 two experiments teleported photonic qutrits: one reported fidelity 0.75 over 12 states, above the qutrit classical limit \\(1/2\\) and the qubit-only bound \\(2/3\\), and another a process fidelity of 0.596 using a six-photon setup.",
+   "unknown": "High-dimensional Bell measurements in linear optics require ancilla photons and are inefficient, so scaling to \\(d\\) well above 3 with useful rates is open.",
    "papers": [
     "bbcjpw1993",
     "luo2019",
     "hu2020"
    ],
-   "evidence": "Luo et al. report qutrit teleportation fidelity 0.75(1), above the qutrit limit of 1/2 (Abstract).",
+   "evidence": "Luo et al. report qutrit teleportation fidelity 0.75(1), above the qutrit limit of \\(1/2\\) (Abstract).",
    "related": [
     "standard-qubit-teleportation",
     "multi-dof-teleportation",
@@ -1488,11 +1488,11 @@
   },
   {
    "id": "port-based-teleportation",
-   "title": "In port-based teleportation the receiver recovers the state by simply selecting one of N entangled ports, with no correction unitary, and fidelity approaches one as N grows.",
+   "title": "In port-based teleportation the receiver recovers the state by simply selecting one of \\(N\\) entangled ports, with no correction unitary, and fidelity approaches one as \\(N\\) grows.",
    "label": "Port-based teleportation",
    "status": "established",
    "category": "protocols",
-   "known": "Ishizaka and Hiroshima introduced the scheme in 2008 and showed it acts as an asymptotically universal programmable processor. For qubits the deterministic fidelity approaches one as 1 - O(1/N); a probabilistic version achieves perfect fidelity with success probability approaching one.",
+   "known": "Ishizaka and Hiroshima introduced the scheme in 2008 and showed it acts as an asymptotically universal programmable processor. For qubits the deterministic fidelity approaches one as \\(1 - O(1/N)\\); a probabilistic version achieves perfect fidelity with success probability approaching one.",
    "unknown": "The exact optimal convergence for general dimension and its resource cost, and whether any experiment can realise the required joint measurement on many ports, remain open.",
    "papers": [
     "ishizaka2008",
@@ -1511,7 +1511,7 @@
    "label": "Probabilistic teleportation with partial entanglement",
    "status": "established",
    "category": "protocols",
-   "known": "Li, Li and Guo (2000) and Agrawal and Pati (2002) showed that with a non-maximally entangled pure channel, suitable measurements give unit-fidelity teleportation on flagged successful outcomes. For a channel with Schmidt coefficients a ≥ b, the optimal success probability for perfect transfer is 2|b|^2.",
+   "known": "Li, Li and Guo (2000) and Agrawal and Pati (2002) showed that with a non-maximally entangled pure channel, suitable measurements give unit-fidelity teleportation on flagged successful outcomes. For a channel with Schmidt coefficients a \\(\\ge b\\), the optimal success probability for perfect transfer is \\(2|b|^2\\).",
    "unknown": "How best to combine probabilistic schemes with purification and noisy mixed channels in realistic networks, and their experimental value relative to deterministic imperfect teleportation, is less settled.",
    "papers": [
     "li2000prob",
@@ -1600,7 +1600,7 @@
    "label": "Hybrid CV–DV teleportation",
    "status": "established",
    "category": "protocols",
-   "known": "Takeda et al. (2013) teleported time-bin qubits through a broadband CV teleporter without post-selection, with transfer fidelities of about 0.79-0.82, above 2/3. Because CV Bell measurements are complete homodyne measurements, every input is teleported, although finite squeezing limits fidelity.",
+   "known": "Takeda et al. (2013) teleported time-bin qubits through a broadband CV teleporter without post-selection, with transfer fidelities of about 0.79-0.82, above \\(2/3\\). Because CV Bell measurements are complete homodyne measurements, every input is teleported, although finite squeezing limits fidelity.",
    "unknown": "Reaching fidelities high enough for fault-tolerant use requires much more squeezing, and loss in the teleporter degrades qubit coherence.",
    "papers": [
     "takeda2013"
@@ -1688,14 +1688,14 @@
    "label": "Light-to-matter and atomic-ensemble teleportation",
    "status": "established",
    "category": "platforms",
-   "known": "Sherson et al. (2006) teleported coherent states of light onto a caesium ensemble of about 10^12 atoms 0.5 m away with fidelities 0.58-0.60. Bao et al. (2012) teleported a qubit between rubidium ensemble memories connected by 150 m of fibre with 88% heralded fidelity. Krauter et al. (2013) teleported deterministically between room-temperature caesium ensembles, beating any classical process.",
+   "known": "Sherson et al. (2006) teleported coherent states of light onto a caesium ensemble of about \\(10^{12}\\) atoms 0.5 m away with fidelities 0.58-0.60. Bao et al. (2012) teleported a qubit between rubidium ensemble memories connected by 150 m of fibre with 88% heralded fidelity. Krauter et al. (2013) teleported deterministically between room-temperature caesium ensembles, beating any classical process.",
    "unknown": "Ensemble memories still have limited storage time and efficiency, and long-distance ensemble teleportation at practical rates is not yet routine.",
    "papers": [
     "sherson2006",
     "bao2012",
     "krauter2013"
    ],
-   "evidence": "Sherson et al. teleport a light-pulse state onto about 10^12 caesium atoms (Abstract).",
+   "evidence": "Sherson et al. teleport a light-pulse state onto about \\(10^{12}\\) caesium atoms (Abstract).",
    "related": [
     "quantum-repeater",
     "cv-teleportation"
@@ -1707,12 +1707,12 @@
    "label": "Teleportation in superconducting circuits",
    "status": "established",
    "category": "platforms",
-   "known": "Steffen et al. (2013) teleported states between transmon qubits 6 mm apart on a chip, with full Bell measurement and feed-forward, at about 10^4 teleportations per second. Fidelities exceeded classical limits.",
+   "known": "Steffen et al. (2013) teleported states between transmon qubits 6 mm apart on a chip, with full Bell measurement and feed-forward, at about \\(10^4\\) teleportations per second. Fidelities exceeded classical limits.",
    "unknown": "Teleporting between separate cryostats or chips via microwave or optical links with high fidelity, and integrating teleportation into error-corrected logical operations, is ongoing.",
    "papers": [
     "steffen2013"
    ],
-   "evidence": "Steffen et al. teleport between systems 6 mm apart at a rate of about 10^4 per second (Abstract).",
+   "evidence": "Steffen et al. teleport between systems 6 mm apart at a rate of about \\(10^4\\) per second (Abstract).",
    "related": [
     "teleported-gate-experiments",
     "logical-qubit-teleportation"
@@ -1724,7 +1724,7 @@
    "label": "Unconditional teleportation between solid-state spins",
    "status": "established",
    "category": "platforms",
-   "known": "Pfaff et al. (2014) teleported a nuclear-spin qubit state onto a nitrogen-vacancy electron spin 3 m away. After entanglement was heralded, each attempt succeeded, with average fidelity about 0.77, above the 2/3 classical limit.",
+   "known": "Pfaff et al. (2014) teleported a nuclear-spin qubit state onto a nitrogen-vacancy electron spin 3 m away. After entanglement was heralded, each attempt succeeded, with average fidelity about 0.77, above the \\(2/3\\) classical limit.",
    "unknown": "Rates were low because heralded entanglement was slow; teleportation over longer links and with better memories remains under development.",
    "papers": [
     "pfaff2014"
@@ -1808,18 +1808,18 @@
   },
   {
    "id": "classical-fidelity-bound",
-   "title": "Without shared entanglement, the average fidelity of teleporting an unknown qubit cannot exceed 2/3 (2/(d+1) in dimension d), so beating this value certifies quantum teleportation.",
-   "label": "The 2/3 classical benchmark",
+   "title": "Without shared entanglement, the average fidelity of teleporting an unknown qubit cannot exceed \\(2/3\\) (\\(2/(d+1)\\) in dimension \\(d\\)), so beating this value certifies quantum teleportation.",
+   "label": "The \\(2/3\\) classical benchmark",
    "status": "established",
    "category": "resources",
-   "known": "Optimal single-copy state estimation gives average fidelity 2/3 for a uniformly random qubit, and (N+1)/(N+2) from N copies. For a d-level system the classical limit is 2/(d+1), and the optimal teleportation fidelity of a resource with maximal LOCC-reachable singlet fraction F is (dF+1)/(d+1). Photonic, ionic, atomic and solid-state experiments routinely report fidelities of 0.75 to 0.99 against this threshold.",
-   "unknown": "The 2/3 figure assumes uniformly distributed pure inputs and an average over them; benchmarks for restricted input sets, worst-case fidelity, and finite-statistics certification are less standardised. Whether average-fidelity benchmarks miss useful entangled resources is addressed by finer witnesses.",
+   "known": "Optimal single-copy state estimation gives average fidelity \\(2/3\\) for a uniformly random qubit, and \\((N+1)/(N+2)\\) from \\(N\\) copies. For a \\(d\\)-level system the classical limit is \\(2/(d+1)\\), and the optimal teleportation fidelity of a resource with maximal LOCC-reachable singlet fraction \\(F\\) is \\((dF+1)/(d+1)\\). Photonic, ionic, atomic and solid-state experiments routinely report fidelities of 0.75 to 0.99 against this threshold.",
+   "unknown": "The \\(2/3\\) figure assumes uniformly distributed pure inputs and an average over them; benchmarks for restricted input sets, worst-case fidelity, and finite-statistics certification are less standardised. Whether average-fidelity benchmarks miss useful entangled resources is addressed by finer witnesses.",
    "papers": [
     "massar-popescu1995",
     "horodecki1999",
     "popescu1994"
    ],
-   "evidence": "Optimal single-copy estimation fidelity (N+1)/(N+2) gives 2/3 for N = 1 (Massar and Popescu 1995, main result).",
+   "evidence": "Optimal single-copy estimation fidelity \\((N+1)/(N+2)\\) gives \\(2/3\\) for \\(N = 1\\) (Massar and Popescu 1995, main result).",
    "related": [
     "standard-qubit-teleportation",
     "bound-entanglement-limit",
@@ -1828,11 +1828,11 @@
   },
   {
    "id": "cv-fidelity-benchmark",
-   "title": "For coherent-state inputs, continuous-variable teleportation beats any classical scheme when fidelity exceeds 1/2, and exceeds 2/3 only if the receiver holds the best possible copy.",
-   "label": "Coherent-state benchmarks: 1/2 and 2/3",
+   "title": "For coherent-state inputs, continuous-variable teleportation beats any classical scheme when fidelity exceeds \\(1/2\\), and exceeds \\(2/3\\) only if the receiver holds the best possible copy.",
+   "label": "Coherent-state benchmarks: \\(1/2\\) and \\(2/3\\)",
    "status": "established",
    "category": "resources",
-   "known": "For coherent states drawn from a flat Gaussian distribution, the best classical (measure-and-prepare) average fidelity is 1/2, a bound proved over all classical strategies by Hammerer et al. in 2005. A fidelity above 2/3 rules out any other party holding an equally good copy. Experiments reached 0.58 (1998), 0.70 (2005, first above 2/3) and 0.83 (2008).",
+   "known": "For coherent states drawn from a flat Gaussian distribution, the best classical (measure-and-prepare) average fidelity is \\(1/2\\), a bound proved over all classical strategies by Hammerer et al. in 2005. A fidelity above \\(2/3\\) rules out any other party holding an equally good copy. Experiments reached 0.58 (1998), 0.70 (2005, first above \\(2/3\\)) and 0.83 (2008).",
    "unknown": "Benchmarks for broader input sets (squeezed, non-Gaussian, finite-width distributions) are only partly worked out, and practical experiments use narrow input ranges that change the relevant threshold.",
    "papers": [
     "braunstein-fuchs-kimble2000",
@@ -1841,7 +1841,7 @@
     "takei2005",
     "yukawa2008"
    ],
-   "evidence": "Fidelity 0.70 ± 0.02 surpassed the no-cloning limit of 2/3 (Takei et al. 2005, abstract).",
+   "evidence": "Fidelity 0.70 \\(\\pm 0.02\\) surpassed the no-cloning limit of \\(2/3\\) (Takei et al. 2005, abstract).",
    "related": [
     "cv-teleportation",
     "cv-finite-squeezing"
@@ -1853,14 +1853,14 @@
    "label": "Teleportation without Bell violation",
    "status": "established",
    "category": "resources",
-   "known": "Werner states with mixing parameter p between 1/3 and 1/2 admit a local hidden-variable model for projective measurements yet give teleportation fidelity (1+p)/2 above 2/3. Conversely, every two-qubit state that violates CHSH gives fidelity above 2/3. Bell violation is therefore sufficient but not necessary for useful two-qubit teleportation.",
+   "known": "Werner states with mixing parameter \\(p\\) between \\(1/3\\) and \\(1/2\\) admit a local hidden-variable model for projective measurements yet give teleportation fidelity \\((1+p)/2\\) above \\(2/3\\). Conversely, every two-qubit state that violates CHSH gives fidelity above \\(2/3\\). Bell violation is therefore sufficient but not necessary for useful two-qubit teleportation.",
    "unknown": "The precise relationship in higher dimensions and with general (POVM) measurements, and the role of hidden nonlocality revealed by local filtering, are only partly mapped.",
    "papers": [
     "popescu1994",
     "werner1989",
     "horodecki1996"
    ],
-   "evidence": "Popescu (1994) showed local-model Werner states still teleport above 2/3 (abstract).",
+   "evidence": "Popescu (1994) showed local-model Werner states still teleport above \\(2/3\\) (abstract).",
    "related": [
     "all-entangled-useful",
     "classical-fidelity-bound"
@@ -1872,8 +1872,8 @@
    "label": "Is every entangled state useful?",
    "status": "partial",
    "category": "resources",
-   "known": "Bound entangled states cannot beat the classical fidelity 2/(d+1) on their own. Every entangled state can, however, raise the conclusive teleportation fidelity of some other state (Masanes 2006) and produces teleportation data no classical scheme can reproduce (Cavalcanti et al. 2017). Every entangled state also helps in some channel-discrimination task.",
-   "unknown": "Which entangled states beat 2/(d+1) after optimal LOCC processing is not characterised in general, and the size of the advantage given by activation-type uses is not quantified.",
+   "known": "Bound entangled states cannot beat the classical fidelity \\(2/(d+1)\\) on their own. Every entangled state can, however, raise the conclusive teleportation fidelity of some other state (Masanes 2006) and produces teleportation data no classical scheme can reproduce (Cavalcanti et al. 2017). Every entangled state also helps in some channel-discrimination task.",
+   "unknown": "Which entangled states beat \\(2/(d+1)\\) after optimal LOCC processing is not characterised in general, and the size of the advantage given by activation-type uses is not quantified.",
    "papers": [
     "masanes2006",
     "cavalcanti2017",
@@ -1893,7 +1893,7 @@
    "label": "Two classical bits, no signalling",
    "status": "established",
    "category": "resources",
-   "known": "The original protocol uses one ebit and two classical bits per qubit, and 2 log2 d bits for a d-level system. Fewer bits would allow superluminal signalling when combined with superdense coding, so two bits are necessary. When the sender knows the state, remote state preparation can asymptotically use one bit per qubit with extra entanglement.",
+   "known": "The original protocol uses one ebit and two classical bits per qubit, and 2 \\(\\log_2 d\\) bits for a \\(d\\)-level system. Fewer bits would allow superluminal signalling when combined with superdense coding, so two bits are necessary. When the sender knows the state, remote state preparation can asymptotically use one bit per qubit with extra entanglement.",
    "unknown": "Exact trade-offs between entanglement, classical communication and fidelity for approximate or restricted-ensemble teleportation are only partly known.",
    "papers": [
     "bbcjpw1993",
@@ -1913,7 +1913,7 @@
    "label": "Purifying noisy resources for teleportation",
    "status": "established",
    "category": "resources",
-   "known": "Recurrence and hashing protocols distil nearly pure EPR pairs from noisy pairs whose singlet fraction exceeds 1/2. Linear-optics purification raised two pairs of fidelity 75% to one pair of about 92% (2003), and distillation between separate solid-state network nodes was shown in 2017. Purified pairs then teleport states faithfully.",
+   "known": "Recurrence and hashing protocols distil nearly pure EPR pairs from noisy pairs whose singlet fraction exceeds \\(1/2\\). Linear-optics purification raised two pairs of fidelity 75% to one pair of about 92% (2003), and distillation between separate solid-state network nodes was shown in 2017. Purified pairs then teleport states faithfully.",
    "unknown": "Purification yields at practical noise levels and rates, and its integration with memories and error correction in repeaters, remain far from what large networks need.",
    "papers": [
     "bennett1996purif",
@@ -1933,7 +1933,7 @@
    "label": "The 50% Bell-measurement limit",
    "status": "refuted",
    "category": "limits",
-   "known": "With linear optics, vacuum ancillas and photon counting, no Bell measurement distinguishes all four Bell states, and the maximum success probability is 1/2. The standard beam-splitter analyser reaches this bound, so photonic teleportation with linear optics succeeds half the time. Complete measurements need nonlinearity (demonstrated inefficiently in 2001) or extra photons.",
+   "known": "With linear optics, vacuum ancillas and photon counting, no Bell measurement distinguishes all four Bell states, and the maximum success probability is \\(1/2\\). The standard beam-splitter analyser reaches this bound, so photonic teleportation with linear optics succeeds half the time. Complete measurements need nonlinearity (demonstrated inefficiently in 2001) or extra photons.",
    "unknown": "Exact optimal success probabilities for specific ancilla resources and encodings are not all known.",
    "papers": [
     "lutkenhaus1999",
@@ -1941,7 +1941,7 @@
     "braunstein-mann1995",
     "vaidman-yoran1999"
    ],
-   "evidence": "Linear-optics Bell analysers succeed with probability at most 1/2 (Calsamiglia and Lütkenhaus 2001, abstract).",
+   "evidence": "Linear-optics Bell analysers succeed with probability at most \\(1/2\\) (Calsamiglia and Lütkenhaus 2001, abstract).",
    "related": [
     "ancilla-assisted-bsm",
     "klm-teleportation",
@@ -1954,7 +1954,7 @@
    "label": "Beating 50% with ancilla photons",
    "status": "partial",
    "category": "limits",
-   "known": "Grice (2011) showed 2^N - 2 entangled ancilla photons give success 1 - 1/2^N, 75% with one ancilla pair. Ewert and van Loock (2014) reached 3/4 with four unentangled single photons. In 2023 an ancilla-assisted scheme with ideal success 62.5% was demonstrated at (57.9 ± 1.4)%.",
+   "known": "Grice (2011) showed \\(2^N - 2\\) entangled ancilla photons give success \\(1 - 1/2^N\\), 75% with one ancilla pair. Ewert and van Loock (2014) reached \\(3/4\\) with four unentangled single photons. In 2023 an ancilla-assisted scheme with ideal success 62.5% was demonstrated at \\((57.9\\pm1.4)\\%\\).",
    "unknown": "Scaling to high success needs many high-quality, indistinguishable ancilla photons and near-ideal number-resolving detection; whether losses erase the gain in practice is unresolved.",
    "papers": [
     "grice2011",
@@ -1962,7 +1962,7 @@
     "bayerbach2023",
     "olivo2018"
    ],
-   "evidence": "Measured success probability of (57.9 ± 1.4)% (Bayerbach et al. 2023, abstract).",
+   "evidence": "Measured success probability of \\((57.9\\pm1.4)\\%\\) (Bayerbach et al. 2023, abstract).",
    "related": [
     "linear-optics-bsm-limit",
     "fusion-based-qc"
@@ -1974,7 +1974,7 @@
    "label": "Near-deterministic teleportation with linear optics",
    "status": "established",
    "category": "limits",
-   "known": "Knill, Laflamme and Milburn showed teleported gates succeed with probability n/(n+1) using entangled ancilla states of size growing with n, and that error correction handles heralded failures. Franson et al. improved the error scaling to 1/n^2. A KLM controlled-NOT gate was demonstrated in 2011, and fusion-based schemes reduced resources further.",
+   "known": "Knill, Laflamme and Milburn showed teleported gates succeed with probability \\(n/(n+1)\\) using entangled ancilla states of size growing with \\(n\\), and that error correction handles heralded failures. Franson et al. improved the error scaling to \\(1/n^2\\). A KLM controlled-NOT gate was demonstrated in 2011, and fusion-based schemes reduced resources further.",
    "unknown": "Overheads remain large, and the practical route has shifted to cluster-state and fusion architectures whose loss thresholds are still being tested.",
    "papers": [
     "klm2001",
@@ -1991,11 +1991,11 @@
   },
   {
    "id": "bound-entanglement-limit",
-   "title": "Bound entangled states can, on their own, teleport with fidelity above the classical limit 2/(d+1).",
-   "label": "Bound entanglement cannot beat 2/3",
+   "title": "Bound entangled states can, on their own, teleport with fidelity above the classical limit \\(2/(d+1)\\).",
+   "label": "Bound entanglement cannot beat \\(2/3\\)",
    "status": "refuted",
    "category": "limits",
-   "known": "Optimal teleportation fidelity is (dF+1)/(d+1), with F the LOCC-optimised singlet fraction, and F > 1/d implies distillability. Bound entangled states are not distillable, so they cannot beat 2/(d+1). Linden and Popescu had shown this for specific two-qutrit bound entangled states; they can still help other states through activation.",
+   "known": "Optimal teleportation fidelity is \\((dF+1)/(d+1)\\), with \\(F\\) the LOCC-optimised singlet fraction, and \\(F > 1/d\\) implies distillability. Bound entangled states are not distillable, so they cannot beat \\(2/(d+1)\\). Linden and Popescu had shown this for specific two-qutrit bound entangled states; they can still help other states through activation.",
    "unknown": "How much bound entanglement can enhance other resources in teleportation, and whether NPT bound entangled states exist, remain open.",
    "papers": [
     "horodecki1999",
@@ -2003,7 +2003,7 @@
     "horodecki1998bound",
     "masanes2006"
    ],
-   "evidence": "Singlet fraction above 1/d implies distillability (Horodecki et al. 1999, main result).",
+   "evidence": "Singlet fraction above \\(1/d\\) implies distillability (Horodecki et al. 1999, main result).",
    "related": [
     "classical-fidelity-bound",
     "all-entangled-useful"
@@ -2011,11 +2011,11 @@
   },
   {
    "id": "plob-bound",
-   "title": "Without quantum repeaters, the rate of entanglement distribution, teleportation or secret key over a lossy channel of transmissivity η cannot exceed -log2(1-η), about 1.44η bits per use.",
+   "title": "Without quantum repeaters, the rate of entanglement distribution, teleportation or secret key over a lossy channel of transmissivity \\(\\eta\\) cannot exceed \\(-\\log_2(1-\\eta)\\), about \\(1.44\\eta\\) bits per use.",
    "label": "The repeaterless rate–loss bound",
    "status": "established",
    "category": "limits",
-   "known": "Takeoka, Guha and Wilde bounded secret-key rates by log2((1+η)/(1-η)) in 2014. Pirandola, Laurenza, Ottaviani and Banchi showed that the two-way assisted capacities of the pure-loss channel equal -log2(1-η). Twin-field QKD with an untrusted middle station exceeded this bound in 2019, and memory-enhanced communication beat loss-equivalent direct transmission in 2020.",
+   "known": "Takeoka, Guha and Wilde bounded secret-key rates by \\(\\log_2((1+\\eta)/(1-\\eta))\\) in 2014. Pirandola, Laurenza, Ottaviani and Banchi showed that the two-way assisted capacities of the pure-loss channel equal \\(-\\log_2(1-\\eta)\\). Twin-field QKD with an untrusted middle station exceeded this bound in 2019, and memory-enhanced communication beat loss-equivalent direct transmission in 2020.",
    "unknown": "Exact capacities for thermal-loss and amplifier channels are not fully closed, and beating the bound for teleportation rates in deployed networks has yet to be shown.",
    "papers": [
     "takeoka2014",
@@ -2023,7 +2023,7 @@
     "minder2019",
     "bhaskar2020"
    ],
-   "evidence": "Pure-loss channel capacity -log2(1-η) for repeaterless communication (Pirandola et al. 2017, abstract).",
+   "evidence": "Pure-loss channel capacity \\(-\\log_2(1-\\eta)\\) for repeaterless communication (Pirandola et al. 2017, abstract).",
    "related": [
     "quantum-repeater",
     "memory-assisted-advantage",
@@ -2056,7 +2056,7 @@
    "label": "No universal programmable processor",
    "status": "refuted",
    "category": "limits",
-   "known": "Nielsen and Chuang proved in 1997 that distinct unitaries require orthogonal program states, so no finite register can program all unitaries exactly and deterministically. Probabilistic processors and approximate ones, notably port-based teleportation, evade the theorem. Program size for error ε scales about as ((d^2-1)/2) log(1/ε) qubits at best.",
+   "known": "Nielsen and Chuang proved in 1997 that distinct unitaries require orthogonal program states, so no finite register can program all unitaries exactly and deterministically. Probabilistic processors and approximate ones, notably port-based teleportation, evade the theorem. Program size for error \\(\\varepsilon\\) scales about as \\(((d^2-1)/2) \\log(1/\\varepsilon)\\) qubits at best.",
    "unknown": "Exact optimal resource trade-offs between error, success probability and program size are not fully known for general dimensions.",
    "papers": [
     "nielsen-chuang1997",
@@ -2072,11 +2072,11 @@
   },
   {
    "id": "pbt-convergence",
-   "title": "The fidelity of port-based teleportation converges to one as the number of ports N grows, as 1 - Θ(1/N^2) with optimal resources and 1 - Θ(1/N) with maximally entangled ports.",
+   "title": "The fidelity of port-based teleportation converges to one as the number of ports \\(N\\) grows, as \\(1 - \\Theta(1/N^2)\\) with optimal resources and \\(1 - \\Theta(1/N)\\) with maximally entangled ports.",
    "label": "How fast port-based teleportation converges",
    "status": "partial",
    "category": "limits",
-   "known": "Fidelity and success probabilities are known for any dimension and port number via representation theory (2017), with jointly optimised schemes characterised in 2018. Christandl et al. proved optimal deterministic fidelity 1 - Θ(1/N^2) for fixed dimension. Multi-port variants improve performance per port.",
+   "known": "Fidelity and success probabilities are known for any dimension and port number via representation theory (2017), with jointly optimised schemes characterised in 2018. Christandl et al. proved optimal deterministic fidelity \\(1 - \\Theta(1/N^2)\\) for fixed dimension. Multi-port variants improve performance per port.",
    "unknown": "Exact constants and behaviour when dimension and port number grow together are not fully known, and efficient circuits for optimal schemes are still being developed.",
    "papers": [
     "studzinski2017",
@@ -2084,7 +2084,7 @@
     "christandl2021",
     "ishizaka2009"
    ],
-   "evidence": "Optimal fidelity 1 - Θ(1/N^2) for fixed dimension (Christandl et al. 2021, abstract).",
+   "evidence": "Optimal fidelity \\(1 - \\Theta(1/N^2)\\) for fixed dimension (Christandl et al. 2021, abstract).",
    "related": [
     "port-based-teleportation",
     "programmable-processor-no-go"
@@ -2092,11 +2092,11 @@
   },
   {
    "id": "cv-finite-squeezing",
-   "title": "In continuous-variable teleportation with finite squeezing r, coherent-state fidelity is limited to 1/(1 + e^(-2r)), so perfect teleportation needs infinite squeezing.",
+   "title": "In continuous-variable teleportation with finite squeezing \\(r\\), coherent-state fidelity is limited to \\(1/(1 + e^{-2r})\\), so perfect teleportation needs infinite squeezing.",
    "label": "Finite squeezing caps CV fidelity",
    "status": "established",
    "category": "limits",
-   "known": "Braunstein and Kimble derived the limit 1/(1 + e^(-2r)) for coherent states with ideal unity-gain teleportation. Exceeding 2/3 needs over about 3 dB of squeezing; 15 dB, detected in 2016, would allow about 0.97 in an ideal lossless setup. Experiments reached 0.58 (1998), 0.70 (2005) and 0.83 (2008).",
+   "known": "Braunstein and Kimble derived the limit \\(1/(1 + e^{-2r})\\) for coherent states with ideal unity-gain teleportation. Exceeding \\(2/3\\) needs over about 3 dB of squeezing; 15 dB, detected in 2016, would allow about 0.97 in an ideal lossless setup. Experiments reached 0.58 (1998), 0.70 (2005) and 0.83 (2008).",
    "unknown": "How far non-Gaussian operations such as photon subtraction can beat the finite-squeezing limit in practice, and whether such gains survive loss, remain open.",
    "papers": [
     "braunstein-kimble1998",
@@ -2104,7 +2104,7 @@
     "yukawa2008",
     "vahlbruch2016"
    ],
-   "evidence": "Coherent-state fidelity 0.83 ± 0.01 with high squeezing (Yukawa et al. 2008, abstract).",
+   "evidence": "Coherent-state fidelity 0.83 \\(\\pm 0.01\\) with high squeezing (Yukawa et al. 2008, abstract).",
    "related": [
     "cv-teleportation",
     "cv-fidelity-benchmark",
@@ -2156,11 +2156,11 @@
   },
   {
    "id": "free-space-teleportation",
-   "title": "Photonic qubits have been teleported over about 100 km and 143 km of free-space atmosphere with fidelity above the 2/3 classical limit.",
+   "title": "Photonic qubits have been teleported over about 100 km and 143 km of free-space atmosphere with fidelity above the \\(2/3\\) classical limit.",
    "label": "Teleportation over 100 km of free space",
    "status": "established",
    "category": "networks",
-   "known": "In 2012 Yin et al. teleported qubits across a 97 km free-space link over Qinghai Lake with average fidelity 80.4(9)% under 35-53 dB loss. Ma et al. teleported over 143 km between La Palma and Tenerife with real-time active feed-forward and average fidelity well above 2/3.",
+   "known": "In 2012 Yin et al. teleported qubits across a 97 km free-space link over Qinghai Lake with average fidelity 80.4(9)% under 35-53 dB loss. Ma et al. teleported over 143 km between La Palma and Tenerife with real-time active feed-forward and average fidelity well above \\(2/3\\).",
    "unknown": "Free-space links are limited by weather, daylight background and line of sight; continuous operation and integration with memories were not addressed.",
    "papers": [
     "yin2012",
@@ -2177,13 +2177,13 @@
    "label": "Ground-to-satellite teleportation",
    "status": "established",
    "category": "networks",
-   "known": "Ren et al. (2017) teleported single-photon qubits from the Ngari ground station to the Micius satellite through an up-link of 500-1400 km, with average fidelity 0.80 ± 0.01 for six states. The same satellite distributed entangled pairs to ground stations 1203 km apart.",
+   "known": "Ren et al. (2017) teleported single-photon qubits from the Ngari ground station to the Micius satellite through an up-link of 500-1400 km, with average fidelity 0.80 \\(\\pm 0.01\\) for six states. The same satellite distributed entangled pairs to ground stations 1203 km apart.",
    "unknown": "Satellite teleportation between two ground nodes with memories, at useful rates and with day-time operation, has not been demonstrated.",
    "papers": [
     "ren2017",
     "yin2017sat"
    ],
-   "evidence": "Six input states teleported with average fidelity 0.80 ± 0.01 (Ren et al., abstract).",
+   "evidence": "Six input states teleported with average fidelity 0.80 \\(\\pm 0.01\\) (Ren et al., abstract).",
    "related": [
     "free-space-teleportation",
     "quantum-internet-vision"
@@ -2231,7 +2231,7 @@
    "label": "Teleportation between non-neighbouring nodes",
    "status": "established",
    "category": "networks",
-   "known": "Hermans et al. (2022) teleported from Charlie to Alice in a three-node NV-centre network, heralding the teleporter by swapping at Bob and storing entanglement in a memory qubit. Teleportation fidelity was 0.702(11), above 2/3, even counting every attempt after heralding.",
+   "known": "Hermans et al. (2022) teleported from Charlie to Alice in a three-node NV-centre network, heralding the teleporter by swapping at Bob and storing entanglement in a memory qubit. Teleportation fidelity was 0.702(11), above \\(2/3\\), even counting every attempt after heralding.",
    "unknown": "Rates are low (about one teleportation every two minutes) and nodes are in one building; extension to more nodes and longer distances is open.",
    "papers": [
     "hermans2022",
@@ -2269,7 +2269,7 @@
    "label": "All-photonic repeaters",
    "status": "partial",
    "category": "networks",
-   "known": "Azuma, Tamaki and Lo (2015) showed that repeater graph states of photons, with loss-tolerant measurements and fast feed-forward, give polynomial scaling without matter memories. Li et al. (2019) demonstrated a simplified 2x2 version using a four-photon GHZ state and passive selective Bell measurement.",
+   "known": "Azuma, Tamaki and Lo (2015) showed that repeater graph states of photons, with loss-tolerant measurements and fast feed-forward, give polynomial scaling without matter memories. Li et al. (2019) demonstrated a simplified \\(2\\times2\\) version using a four-photon GHZ state and passive selective Bell measurement.",
    "unknown": "Full repeater graph states require many photons from efficient deterministic sources and very low loss; no all-photonic repeater has beaten direct transmission.",
    "papers": [
     "azuma2015",
@@ -2375,7 +2375,7 @@
     "wan2019",
     "main2025"
    ],
-   "evidence": "Main et al. teleported a controlled-Z between modules with 86% fidelity (Abstract).",
+   "evidence": "Main et al. teleported a controlled-\\(Z\\) between modules with 86% fidelity (Abstract).",
    "related": [
     "gate-teleportation",
     "trapped-ion-teleportation",

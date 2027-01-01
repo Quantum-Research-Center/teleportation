@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -16,15 +17,15 @@
 <header class="mast wrap">
 <div class="eyebrow">Protocols &amp; variants</div>
 <h1>High-dimensional (qudit) teleportation</h1>
-<p class="claim">Teleportation extends to d-level systems using a d-dimensional maximally entangled state and 2 log2 d classical bits, and qutrit teleportation has been demonstrated with photons.</p>
+<p class="claim">Teleportation extends to \(d\)-level systems using a \(d\)-dimensional maximally entangled state and 2 \(\log_2 d\) classical bits, and qutrit teleportation has been demonstrated with photons.</p>
 <div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
 <p class="lede">Many physical carriers have more than two levels, and teleporting a whole particle means teleporting all of them. The qudit protocol needs a high-dimensional Bell measurement, which for photons cannot be done deterministically with linear optics and needs auxiliary photons. Demonstrations so far stop at three dimensions.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>The 1993 paper already gives the qudit protocol. In 2019-2020 two experiments teleported photonic qutrits: one reported fidelity 0.75 over 12 states, above the qutrit classical limit 1/2 and the qubit-only bound 2/3, and another a process fidelity of 0.596 using a six-photon setup.</p>
-<blockquote>Luo et al. report qutrit teleportation fidelity 0.75(1), above the qutrit limit of 1/2 (Abstract).</blockquote>
+<p>The 1993 paper already gives the qudit protocol. In 2019-2020 two experiments teleported photonic qutrits: one reported fidelity 0.75 over 12 states, above the qutrit classical limit \(1/2\) and the qubit-only bound \(2/3\), and another a process fidelity of 0.596 using a six-photon setup.</p>
+<blockquote>Luo et al. report qutrit teleportation fidelity 0.75(1), above the qutrit limit of \(1/2\) (Abstract).</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
 <li>
@@ -32,7 +33,7 @@
 <div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
 <div class="body">
 <div class="stage">Origin · Established</div>
-<p>The original paper generalises teleportation to d-level systems with a d-dimensional entangled state and 2 log2 d bits.</p>
+<p>The original paper generalises teleportation to \(d\)-level systems with a \(d\)-dimensional entangled state and 2 \(\log_2 d\) bits.</p>
 <div class="src">Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</div>
 </div></li>
 <li>
@@ -62,25 +63,25 @@
 </ol>
 </section>
 <section id="open"><h2>What is open</h2>
-<p>High-dimensional Bell measurements in linear optics require ancilla photons and are inefficient, so scaling to d well above 3 with useful rates is open.</p>
-<p class="note"><span class="lbl">What would move it</span> Teleportation of d of 4 or more with fidelity well above 2/(d+1), or a matter-based qudit teleportation, would move the node.</p>
+<p>High-dimensional Bell measurements in linear optics require ancilla photons and are inefficient, so scaling to \(d\) well above 3 with useful rates is open.</p>
+<p class="note"><span class="lbl">What would move it</span> Teleportation of \(d\) of 4 or more with fidelity well above \(2/(d+1)\), or a matter-based qudit teleportation, would move the node.</p>
 </section>
 <section id="directions"><h2>Research directions</h2>
 <p class="lede">Scaling dimension requires more efficient high-dimensional Bell measurements and better multiphoton sources.</p>
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Teleport ququarts and beyond</h3><span class=kind>Experiment</span></div>
-<p>Extend the multiport-plus-ancilla scheme to d = 4 or 5 with brighter sources. Success would be fidelity clearly above 2/(d+1) and certified genuine dimensionality.</p>
+<p>Extend the multiport-plus-ancilla scheme to \(d = 4\) or 5 with brighter sources. Success would be fidelity clearly above \(2/(d+1)\) and certified genuine dimensionality.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.123.070505" target="_blank" rel="noopener">Qutrit teleportation (USTC)</a> (2019); <a href="https://doi.org/10.1103/PhysRevLett.125.230501" target="_blank" rel="noopener">Qutrit teleportation (USTC Hefei)</a> (2020)</div>
 </li>
 <li>
 <div class="dhead"><h3>Bound resources for high-dimensional Bell measurements</h3><span class=kind>Theory</span></div>
-<p>Determine the minimum number of ancilla photons and the best success probability for linear-optical d-dimensional Bell measurements. Tight bounds would tell experiments what scaling to expect.</p>
+<p>Determine the minimum number of ancilla photons and the best success probability for linear-optical \(d\)-dimensional Bell measurements. Tight bounds would tell experiments what scaling to expect.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.123.070505" target="_blank" rel="noopener">Qutrit teleportation (USTC)</a> (2019)</div>
 </li>
 <li>
 <div class="dhead"><h3>Use matter qudits</h3><span class=kind>Experiment</span></div>
-<p>Teleport qutrit states between trapped-ion or superconducting qudits, where complete d-dimensional Bell measurements are possible with gates. This would remove the linear-optics bottleneck.</p>
+<p>Teleport qutrit states between trapped-ion or superconducting qudits, where complete \(d\)-dimensional Bell measurements are possible with gates. This would remove the linear-optics bottleneck.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener">Original teleportation protocol</a> (1993); <a href="https://doi.org/10.1038/nature02570" target="_blank" rel="noopener">Innsbruck ion teleportation</a> (2004)</div>
 </li>
 </ol>
@@ -88,7 +89,7 @@
 <section><h2>Connected problems</h2><ul class="rel">
 <li><a href="../protocols-and-variants/standard-qubit-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Standard qubit teleportation</span><small>Protocols &amp; variants</small></a></li>
 <li><a href="../protocols-and-variants/multi-dof-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleporting several degrees of freedom</span><small>Protocols &amp; variants</small></a></li>
-<li><a href="../resources-and-benchmarks/classical-fidelity-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The 2/3 classical benchmark</span><small>Resources &amp; benchmarks</small></a></li>
+<li><a href="../resources-and-benchmarks/classical-fidelity-bound.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>The \(2/3\) classical benchmark</span><small>Resources &amp; benchmarks</small></a></li>
 </ul></section>
 <section><h2>Sources on the map</h2><ul class="srcs">
 <li>Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters (1993). <a href="https://doi.org/10.1103/PhysRevLett.70.1895" target="_blank" rel="noopener"><i>Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels</i></a>. Phys. Rev. Lett. 70, 1895 (1993)</li>

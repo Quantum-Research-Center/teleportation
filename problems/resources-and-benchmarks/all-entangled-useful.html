@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -23,7 +24,7 @@
 <section id="problem"><h2>The problem</h2>
 <p class="lede">Whether entanglement and teleportation usefulness coincide depends on what &#x27;useful&#x27; means. Measured by average fidelity alone, bound entangled states are useless; measured by activation or by full teleportation data, every entangled state helps. The node records this split and what remains unsettled.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>Bound entangled states cannot beat the classical fidelity 2/(d+1) on their own. Every entangled state can, however, raise the conclusive teleportation fidelity of some other state (Masanes 2006) and produces teleportation data no classical scheme can reproduce (Cavalcanti et al. 2017). Every entangled state also helps in some channel-discrimination task.</p>
+<p>Bound entangled states cannot beat the classical fidelity \(2/(d+1)\) on their own. Every entangled state can, however, raise the conclusive teleportation fidelity of some other state (Masanes 2006) and produces teleportation data no classical scheme can reproduce (Cavalcanti et al. 2017). Every entangled state also helps in some channel-discrimination task.</p>
 <blockquote>Every entangled state can implement a channel no classical scheme reproduces (Cavalcanti et al. 2017, abstract).</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
@@ -70,15 +71,15 @@
 </ol>
 </section>
 <section id="open"><h2>What is open</h2>
-<p>Which entangled states beat 2/(d+1) after optimal LOCC processing is not characterised in general, and the size of the advantage given by activation-type uses is not quantified.</p>
-<p class="note"><span class="lbl">What would move it</span> A criterion deciding which states beat 2/(d+1) after optimal LOCC preprocessing would settle the fidelity-based version of the question.</p>
+<p>Which entangled states beat \(2/(d+1)\) after optimal LOCC processing is not characterised in general, and the size of the advantage given by activation-type uses is not quantified.</p>
+<p class="note"><span class="lbl">What would move it</span> A criterion deciding which states beat \(2/(d+1)\) after optimal LOCC preprocessing would settle the fidelity-based version of the question.</p>
 </section>
 <section id="directions"><h2>Research directions</h2>
 <p class="lede">The qualitative answers are known; what is missing is a computable criterion for fidelity-useful states and a quantitative measure of activation gains.</p>
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Find a computable criterion for fidelity usefulness</h3><span class=kind>Theory</span></div>
-<p>Characterise the set of states whose LOCC-optimised singlet fraction exceeds 1/d, for instance with SDP relaxations of PPT or separable preprocessing. A tight, efficiently computable test would resolve the question for practical resource states.</p>
+<p>Characterise the set of states whose LOCC-optimised singlet fraction exceeds \(1/d\), for instance with SDP relaxations of PPT or separable preprocessing. A tight, efficiently computable test would resolve the question for practical resource states.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.60.1888" target="_blank" rel="noopener">Fidelity-singlet fraction relation</a> (1999); <a href="https://doi.org/10.1103/PhysRevLett.90.097901" target="_blank" rel="noopener">Optimal two-qubit teleportation</a> (2003)</div>
 </li>
 <li>
@@ -88,13 +89,13 @@
 </li>
 <li>
 <div class="dhead"><h3>Test teleportation witnesses on weakly entangled states</h3><span class=kind>Experiment</span></div>
-<p>Use photonic or trapped-ion resources with entanglement too weak to beat 2/3 and show a nonclassical teleportation witness. This would be the first demonstration of usefulness invisible to the fidelity benchmark.</p>
+<p>Use photonic or trapped-ion resources with entanglement too weak to beat \(2/3\) and show a nonclassical teleportation witness. This would be the first demonstration of usefulness invisible to the fidelity benchmark.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.119.110501" target="_blank" rel="noopener">Nonclassical teleportation witnesses</a> (2017)</div>
 </li>
 </ol>
 </section>
 <section><h2>Connected problems</h2><ul class="rel">
-<li><a href="../limits-and-no-go/bound-entanglement-limit.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Bound entanglement cannot beat 2/3</span><small>Limits &amp; no-go results</small></a></li>
+<li><a href="../limits-and-no-go/bound-entanglement-limit.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="M-3.2,-3.2L3.2,3.2M3.2,-3.2L-3.2,3.2" style="stroke:var(--ink);fill:none" stroke-width="1.8"/></svg><span>Bound entanglement cannot beat \(2/3\)</span><small>Limits &amp; no-go results</small></a></li>
 <li><a href="../resources-and-benchmarks/bell-violation-vs-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Teleportation without Bell violation</span><small>Resources &amp; benchmarks</small></a></li>
 <li><a href="../protocols-and-variants/probabilistic-teleportation.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Probabilistic teleportation with partial entanglement</span><small>Protocols &amp; variants</small></a></li>
 </ul></section>
